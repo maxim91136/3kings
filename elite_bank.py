@@ -41,16 +41,17 @@ def test(sym):
     q = load(PEND, {"queue": []}); c = row(sym) or dict(sym=sym, name=sym)
     mid = say(card(c, "Kronjuwelen: Aufnahme (TEST)") + "\n\nTest: Die Antwort ändert nichts.", btn(sym))
     q["current"] = dict(sym=sym, row=c, msg=mid, created=now(), reminded=False, test=True); save(PEND, q)
-def notify():
-    """Meldungen aus der Saisonprüfung privat senden (data/elite_notify.json). Räumt alte Test-Vorschläge mit Knöpfen ab."""
+def notify(texte=None):
+    """Meldungen aus der Saisonprüfung privat senden (data/elite_notify.json). Räumt alte Test-Vorschläge mit Knöpfen ab.
+    Mit texte (Liste) werden genau diese Texte gesendet und data/elite_notify.json bleibt unberührt (für test_notify.py)."""
     q = load(PEND, {}); cur = q.get("current")
     if cur:
         try: api("editMessageReplyMarkup", chat_id=USER, message_id=cur["msg"], reply_markup={"inline_keyboard": []})
         except Exception: pass
         q["current"] = None; save(PEND, q)
-    m = load("data/elite_notify.json", [])
+    m = load("data/elite_notify.json", []) if texte is None else texte
     for t in m: say(t)
-    if m: save("data/elite_notify.json", [])
+    if m and texte is None: save("data/elite_notify.json", [])
 def regeln(de, en):
     for f, t in (("REGELN.md", de), ("REGELN.en.md", en)):
         open(f, "a").write(t); open(f"site/{f}", "w").write(open(f).read())
