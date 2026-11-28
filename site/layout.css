@@ -1,0 +1,89 @@
+/* Layout 2026-11-28: wichtige Blöcke nach oben, Spalten im goldenen Schnitt (61,8 % : 38,2 %), ruhiger Stil. Schriftstufen und Abstände: 13, 21, 34, 55. */
+:root{--p:rgba(22,26,36,.66);--pl:rgba(255,255,255,.09);--r:22px}
+.panel,#cal,#news,#calc,#pl,#glance,#bhist,#reports{text-align:left}
+#cal,#news,#calc,#pl,#glance:not([hidden]){margin-top:0}
+#cal:not([hidden]),#news:not([hidden]),#calc,#pl:not([hidden]){background:var(--p);border:1px solid var(--pl);border-radius:var(--r);padding:21px 24px;-webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2)}
+/* Überschriften als ruhige Etiketten */
+#cal h4,#calc h4,#glance h4,#pl h4,#news h4{font:600 13px/1.2 var(--sans)!important;letter-spacing:.09em;text-transform:uppercase;color:var(--mute);margin:0 0 13px!important;text-align:left}
+#news>div:first-child{align-items:flex-start!important;text-align:left!important;border-bottom:1px solid var(--pl)!important;padding-bottom:13px!important;flex-direction:row!important;gap:13px;flex-wrap:wrap}
+#news>div:first-child svg{width:34px!important;height:34px!important;flex:none}
+#news>div:first-child h4{font-size:13px!important;margin:0!important}
+#news>div:first-child .mute{margin:0!important}
+/* Fazit */
+.verdict.hero{margin:0!important;text-align:left}
+.verdict.hero h2{font:600 clamp(26px,2.6vw,32px)/1.1 var(--sans)!important;letter-spacing:-.01em;margin:0 0 8px}
+.verdict.hero p{font-size:15.5px;line-height:1.5;color:#B9BDC8;max-width:40em;margin:0}
+.verdict.hero .joker{display:block;margin:8px 0 0;transform:none;font-size:15px;max-width:none;width:auto}
+/* Kurskarten */
+.cards{margin:0!important;gap:13px}
+.card{background:var(--p);border:1px solid var(--pl);border-top:1px solid var(--pl);border-radius:18px;padding:13px 16px 10px;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+.card{text-align:left}
+.card h3{display:flex;align-items:center;gap:8px;font-size:13px}
+.card h3::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+.card .px{font:600 24px/1.15 var(--sans);letter-spacing:-.01em;margin:4px 0 8px}
+#cardnote{margin:0!important;text-align:left;font-size:11.5px!important}
+/* Kalender kompakt: Saison, nächste vier Termine; alles Weitere hinter „Alle Termine“ */
+#cal>div:first-of-type>div.mute,#cal>.mute{display:none}
+#cal ol li:nth-child(n+5){display:none}
+#cal ol{margin-top:8px}
+#cal ol li{border-top:1px solid var(--pl)}
+#cal ol li:first-child{border-top:0}
+/* Rechner */
+#calc .money{justify-content:flex-start}
+#calc .money label{min-width:0;text-align:left}
+#calc .money input,#calc .weights input{border-radius:12px;background:rgba(255,255,255,.06);border-color:var(--pl)}
+#calc .weights label{align-items:flex-start}
+#calc .split b{font:600 22px var(--sans)}
+#calc #note{font-size:12.5px;line-height:1.5;text-align:left;margin-top:13px}
+/* Marktlage */
+#glance:not([hidden]){background:var(--p);border:1px solid var(--pl);border-radius:var(--r);padding:21px 24px}
+/* Kopf kompakter */
+.tagcol{flex-direction:row!important;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 13px}
+.tagcol .sticker{margin:0;transform:none;box-shadow:none;border-radius:999px;padding:6px 13px}
+.tagcol .disc{margin:0;border-width:1px;border-radius:999px;padding:5px 13px}
+.tagcol .tgbar{margin:0;padding:8px 18px;font-size:14px;box-shadow:none}
+.motto{margin:0 auto 13px!important;max-width:none!important;font-size:20px}
+.tagcol details.guide{margin:0;max-width:none;flex:0 1 auto}
+.tagcol details.guide[open]{flex-basis:100%}
+.tagcol details.guide>summary{padding:7px 14px;font-size:13px}
+details.guide{margin:13px auto 0;max-width:640px}
+.stamp{margin:13px 0 21px}
+.alert{margin:13px 0}
+/* Zwei Spalten ab 900 px */
+@media(min-width:900px){
+ main{max-width:1160px}
+ .schloss{width:280px;top:24px}
+ h1{font-size:56px!important;margin:30px 0 0!important}
+ .top{display:grid;grid-template-columns:1.618fr 1fr;gap:21px;align-items:start}
+ .top>.colL,.top>.colR{display:grid;gap:21px;align-content:start;min-width:0}
+ .top>.colL>#glance:not([hidden]){margin-top:0}
+ #glance .gg{grid-template-columns:repeat(3,1fr)}
+ #bhist,#pl,#reports{margin-top:21px}
+}
+/* Handy: Reihenfolge, Marktlage-Chart weit oben */
+@media(max-width:899px){
+ #app{display:flex;flex-direction:column;gap:13px}
+ #app>*{order:50}
+ #app>.lang,#app>.capbtn,#app>h1,#app>.motto,#app>.tagcol,#app>details.guide,#app>.stamp,#app>.alert{order:1}
+ .top,.top>.colL,.top>.colR,#glance:not([hidden]){display:contents}
+ #hero{order:10}#cards{order:11}#cardnote{order:12}
+ #cal{order:14}
+ #glance>h4,#glance>div:nth-child(2){order:13}
+ #calc{order:15}#news{order:16}
+ #glance>*:nth-child(n+3){order:17}
+ #pl{order:18}#reports{order:19}#bhist{order:19}
+ #glance>h4,#glance>div:nth-child(2){background:var(--p);border:1px solid var(--pl);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);text-align:left}
+ #glance>h4{border-bottom:0;border-radius:var(--r) var(--r) 0 0;padding:21px 24px 0;margin:0!important}
+ #glance>div:nth-child(2){border-top:0;border-radius:0 0 var(--r) var(--r);padding:13px 24px 21px;margin-top:-13px}
+ #glance>*:nth-child(n+3){text-align:left}
+ .verdict.hero{margin-top:8px!important}
+ .tagcol{gap:6px 8px}
+ .tagcol .sticker{font-size:11.5px;padding:5px 11px}
+ .tagcol .disc{font-size:11px;padding:4px 10px}
+ .tagcol .tgbar{font-size:13px;padding:7px 14px}
+ .tagcol details.guide>summary{font-size:12px;padding:5px 12px}
+ .motto{font-size:17px!important}
+ .stamp{margin:8px 0 13px}
+ .cal,#cal:not([hidden]){margin-top:0}
+}
+@media(max-width:480px){#cal:not([hidden]),#news:not([hidden]),#calc,#pl:not([hidden]){padding:18px 18px}.card{padding:13px 10px 10px}.card .px{font-size:18px}}
