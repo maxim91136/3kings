@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-11-29",
+   "published": "29.11., 06:47 Uhr",
+   "published_en": "Nov 29, 6:47 AM CET",
+   "move": false,
+   "headline": "Wochenende: Bitcoin ohne größere Bewegung",
+   "headline_en": "Weekend: No major Bitcoin move",
+   "lines": [
+    "Bitcoin 54.026 € (−3,8 % in 24 h, Stand 06:45 Uhr)"
+   ],
+   "lines_en": [
+    "Bitcoin €54,026 (−3.8 % in 24 h, as of 6:45 AM CET)"
+   ],
+   "sources": [
+    {
+     "title": "Kraken: BTC to EUR",
+     "url": "https://www.kraken.com/convert/btc/eur"
+    },
+    {
+     "title": "CoinMarketCap: BTC to EUR",
+     "url": "https://coinmarketcap.com/currencies/bitcoin/btc/eur/"
+    }
+   ]
+  },
+  {
    "date": "2026-11-27",
    "published": "28.11., 06:58 Uhr",
    "published_en": "Nov 28, 6:58 AM CET",
