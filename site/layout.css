@@ -57,7 +57,7 @@ details.guide{margin:13px auto 0;max-width:640px}
  .top{display:grid;grid-template-columns:1.618fr 1fr;gap:21px;align-items:start}
  .top>.colL,.top>.colR{display:grid;gap:21px;align-content:start;min-width:0}
  .top>.colL>#glance:not([hidden]){margin-top:0}
- #glance .gg{grid-template-columns:repeat(3,1fr)}
+ #glance .gg{grid-template-columns:repeat(4,1fr)}
  #bhist,#pl,#reports{margin-top:21px}
 }
 /* Handy: Reihenfolge, Marktlage-Chart weit oben */
@@ -244,3 +244,16 @@ footer{margin-top:24px}
 .sub{font:600 16px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold,#D9A63B);margin:6px auto 4px;text-align:center}
 @media(max-width:899px){.sub{font-size:12.5px;margin:4px auto 2px}}
 .tld{font-family:var(--sans);font-weight:700;font-size:.3em;letter-spacing:.04em;color:var(--gld,#D9A63B);margin-left:.15em;vertical-align:baseline;white-space:nowrap}
+
+/* #39: Marktlage und Bitcoin-Check kompakter */
+#glance .gg>.gt.dup{display:none}
+.gt{padding:6px 9px}.gt b{font-size:18px;margin-top:1px}
+.gt span{font-size:12.5px}
+.bh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 10px;margin:0 0 8px}
+.bh>svg,.bh>.mute{flex:0 0 100%}
+.bh .bhh{margin:0;text-align:left;font-size:16px}
+.bh .seg{margin:0}
+#pl details.plx{margin-top:6px}
+#pl details.plx>.mute{margin-top:6px}
+#pl table.pf{margin:4px 0 2px}
+#pl .verdict.small h2{font-size:16px}

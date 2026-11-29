@@ -81,4 +81,14 @@
   if(bau())return;
   var mo=new MutationObserver(function(){if(bau())mo.disconnect()});
   mo.observe(app,{childList:true});
+  /* #39: Marktlage und Bitcoin-Check kompakter */
+  function kompakt(){
+    var gg=document.querySelectorAll("#glance .gg>.gt");
+    gg.forEach(function(t){var sp=t.querySelector("span");if(sp&&/^(S&P 500|Bitcoin|Gold (je|per) .*)$/.test(sp.textContent.trim()))t.classList.add("dup")});
+    var s=g("pl");if(!s)return false;var m=s.querySelector(":scope>.mute");
+    if(m){var d=mk("details","more plx"),sm=mk("summary",null,T("Erklärung und Prüfregel","How it works and the rule"));d.appendChild(sm);s.insertBefore(d,m);d.appendChild(m)}
+    return !!s.querySelector(".plx")&&gg.length>0;
+  }
+  var ko=new MutationObserver(function(){if(kompakt())ko.disconnect()});
+  ko.observe(app,{childList:true,subtree:true});kompakt();
 })();
