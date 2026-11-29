@@ -73,7 +73,7 @@
   top.className="top";L.className="colL";R.className="colR";
   g("news").parentNode.insertBefore(top,g("news"));
   ["hero","cards","cardnote","glance"].forEach(function(i){if(g(i))L.appendChild(g(i))});
-  ["cal","calc","news"].forEach(function(i){if(g(i))R.appendChild(g(i))});
+  ["cal","calc","news","pl"].forEach(function(i){if(g(i))R.appendChild(g(i))});
   top.appendChild(L);top.appendChild(R);
   fragen();akten();kron();
   var gd=app.querySelector("details.more"),tc=app.querySelector(".tagcol");if(gd){gd.classList.add("guide");if(tc)tc.appendChild(gd)}
