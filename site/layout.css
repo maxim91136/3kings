@@ -64,7 +64,7 @@ details.guide{margin:13px auto 0;max-width:640px}
 @media(max-width:899px){
  #app{display:flex;flex-direction:column;gap:13px}
  #app>*{order:50}
- #app>.lang,#app>.capbtn,#app>h1,#app>.motto,#app>.tagcol,#app>details.guide,#app>.stamp,#app>.alert{order:1}
+ #app>.lang,#app>.capbtn,#app>h1,#app>.sub,#app>.motto,#app>.tagcol,#app>details.guide,#app>.stamp,#app>.alert{order:1}
  .top,.top>.colL,.top>.colR,#glance:not([hidden]){display:contents}
  #hero{order:10}#cards{order:11}#cardnote{order:12}
  #cal{order:13}
@@ -240,3 +240,7 @@ footer{margin-top:24px}
  .stamp{font-size:12.5px;margin:2px 0 6px}
 }
 @media(max-width:480px){table.pf{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+
+.sub{font:600 16px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold,#D9A63B);margin:6px auto 4px;text-align:center}
+@media(max-width:899px){.sub{font-size:12.5px;margin:4px auto 2px}}
+.tld{font-family:var(--sans);font-weight:700;font-size:.3em;letter-spacing:.04em;color:var(--gld,#D9A63B);margin-left:.15em;vertical-align:baseline;white-space:nowrap}
