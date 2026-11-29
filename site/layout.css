@@ -87,3 +87,55 @@ details.guide{margin:13px auto 0;max-width:640px}
  .cal,#cal:not([hidden]){margin-top:0}
 }
 @media(max-width:480px){#cal:not([hidden]),#news:not([hidden]),#calc,#pl:not([hidden]){padding:18px 18px}.card{padding:13px 10px 10px}.card .px{font-size:18px}}
+
+/* Karte Kronjuwelen gegen S&P 500 */
+.kc{background:var(--p);border:1px solid var(--pl);border-radius:var(--r);padding:21px 24px;text-align:left;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-top:2px solid var(--gld)}
+.kc-h{display:flex;align-items:center;gap:13px;flex-wrap:wrap}
+.kc-h svg{width:28px;height:28px;color:var(--gld);flex:none}
+.kc-h h4{margin:0!important;font:600 17px/1.2 var(--sans)!important;letter-spacing:0!important;text-transform:none!important;color:inherit!important}
+.kc-t{margin-left:auto;padding:3px 11px;border-radius:999px;border:1px solid var(--gld);color:var(--gld);font:600 11px/1.6 var(--sans);letter-spacing:.06em;text-transform:uppercase}
+.kc-m{margin:8px 0 13px!important;font-size:12.5px}
+.kc-g{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.kc-k{background:rgba(255,255,255,.04);border:1px solid var(--pl);border-radius:16px;padding:13px 16px}
+.kc-k h5{margin:0 0 8px;font:600 12px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.kc-z{display:flex;gap:21px;align-items:flex-end}
+.kc-z span{display:flex;flex-direction:column}
+.kc-z b{font:600 24px/1.1 var(--sans);letter-spacing:-.01em}
+.kc-z small{font:12px/1.4 var(--sans);color:var(--mute)}
+.kc-a b{color:var(--gld)}
+.kc-s b{color:#8fb0ee}
+.kc-k .mute{font-size:11.5px;margin-top:6px}
+.kc-f{display:flex;justify-content:space-between;align-items:baseline;gap:13px;flex-wrap:wrap;margin-top:13px;font-size:14px}
+.kc-link{color:var(--gld)}
+.kc-w{font-size:11.5px;margin-top:8px;line-height:1.45}
+@media(max-width:480px){.kc{padding:18px}.kc-z{gap:13px}.kc-z b{font-size:20px}.kc-g{gap:8px}.kc-k{padding:10px 12px}}
+@media(max-width:899px){.kc{order:12}}
+
+/* Fragen-Kasten mit Reitern */
+.fbox{background:var(--p);border:1px solid var(--pl);border-radius:var(--r);padding:21px 24px;text-align:left;margin-top:34px}
+.fbox>h4{margin:0 0 13px!important}
+.ftabs{display:flex;gap:6px;border-bottom:1px solid var(--pl);margin-bottom:13px;overflow-x:auto}
+.ft{font:600 14px/1 var(--sans);color:var(--mute);background:none;border:0;border-bottom:2px solid transparent;padding:10px 14px;cursor:pointer;white-space:nowrap}
+.ft[aria-selected="true"]{color:var(--gld);border-bottom-color:var(--gld)}
+.fh{font-size:12.5px;color:var(--mute);margin:0 0 6px}
+.fp[hidden]{display:none}
+
+/* Schlanke Zeilen (Fragen und Kron-Akten) */
+.alist{background:var(--p);border:1px solid var(--pl);border-radius:var(--r);padding:8px 24px;text-align:left}
+details.more.zl{margin:0;border-top:1px solid var(--pl)}
+details.more.zl:first-child{border-top:0}
+details.more.zl>summary{display:flex;align-items:center;gap:13px;padding:12px 2px;border:0!important;background:none!important;border-radius:0;font:500 15px/1.35 var(--sans);color:inherit}
+details.more.zl>summary::after{margin-left:6px;flex:none}
+details.more.zl[open]>summary{margin-bottom:4px}
+details.more.zl>summary .nm{flex:1;min-width:0}
+details.more.zl>summary .ic{flex:none;width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font:600 14px/1 Georgia,serif;color:#EDE6D6;background:var(--st,#3a3248)}
+details.more.zl>summary .dot{flex:none;width:9px;height:9px;border-radius:50%}
+details.more.zl>summary svg.sealk{display:none}
+#g-exp{margin:55px 0 8px}
+@media(max-width:480px){.fbox,.alist{padding:16px 16px}.alist{padding:4px 16px}}
+details.more.zl>summary{text-align:left}
+details.more.zl>summary .dot{position:static;inset:auto;animation:none;opacity:1;display:block}
+.fbox>h4{font:600 13px/1.2 var(--sans)!important;letter-spacing:.09em;text-transform:uppercase;color:var(--mute)}
+#cardnote{margin-bottom:0!important}
+@media(max-width:480px){.kc-z{gap:10px}.kc-z b{font-size:17px;white-space:nowrap}.kc-z small{font-size:11px;white-space:nowrap}.kc-k{padding:10px}
+ .seals{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;font-size:11px;justify-content:start;text-align:left}}
