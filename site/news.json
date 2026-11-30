@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-11-30",
+   "published": "30.11., 06:50 Uhr",
+   "published_en": "Nov 30, 6:50 AM CET",
+   "move": false,
+   "headline": "Wochenende: Bitcoin ohne größere Bewegung",
+   "headline_en": "Weekend: No major Bitcoin move",
+   "lines": [
+    "Bitcoin 55.426 € (+2,0 % in 24 h, Stand 06:50 Uhr)"
+   ],
+   "lines_en": [
+    "Bitcoin €55,426 (+2.0 % in 24 h, as of 6:50 AM CET)"
+   ],
+   "sources": [
+    {
+     "title": "CoinMarketCap: BTC to EUR",
+     "url": "https://coinmarketcap.com/currencies/bitcoin/btc/eur/"
+    },
+    {
+     "title": "CoinGlass: Bitcoin Price in EUR",
+     "url": "https://www.coinglass.com/currencies/BTC/eur"
+    }
+   ]
+  },
+  {
    "date": "2026-11-29",
    "published": "29.11., 06:47 Uhr",
    "published_en": "Nov 29, 6:47 AM CET",
