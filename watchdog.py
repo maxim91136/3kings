@@ -11,7 +11,7 @@ def last_commit(path):
 def hours(t): return None if t is None else (now - t).total_seconds() / 3600
 problems = []
 hb = last_commit("site/heartbeat.json"); h = hours(hb)
-lim = 60 if now.weekday() in (6, 0) else 26   # Datenlauf nur Di-Sa (nach US-Handelstagen): So/Mo längere Pause normal
+lim = 72 if now.weekday() in (6, 0) else 26   # Datenlauf nur Di-Sa (nach US-Handelstagen): So/Mo längere Pause normal. 72 h = Sa früh bis Di früh, auch wenn GitHub den Wächter spät startet
 if h is None or h > lim: problems.append(f"Nächtlicher Datenlauf: letzte Aktualisierung vor {'?' if h is None else round(h)} Stunden.")
 try:
     dd = json.load(open("site/heartbeat.json"))["data_date"]
