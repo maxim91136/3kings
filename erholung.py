@@ -233,44 +233,51 @@ def t1(Gx):
     return dict(rows=rows, n=len(done), earlier=sum(1 for r in done if r["spar"] < r["lump"]),
                 med_lump=round(st.median([r["lump"] for r in done])) if done else None,
                 med_spar=round(st.median([r["spar"] for r in done])) if done else None)
-def t23(Gx, Cx):
-    nb = {}
-    for X in (0.0, 0.2, 0.3, 0.5):
-        ent = []
-        for pk, _tr, rec in eps:
-            end = rec if rec is not None else len(p) - 1
-            t0 = pk if X == 0 else first_hit(p, pk, end, X)
-            if t0 is None: continue
-            e = simx(t0, t0 + H, {t0: 60.0}, Gx, Cx); s_ = simx(t0, t0 + H, {t0 + j: 1.0 for j in range(H)}, Gx, Cx)
-            if Gx is GE and e is None: continue
-            ent.append(dict(month=ms[t0], lump=None if e is None else round(e, 2), spar=None if s_ is None else round(s_, 2),
-                            lead=None if e is None or s_ is None else round((e - s_) / H, 3)))
-        b = block(ent); b["ci"] = cp(b["ahead"], b["n"]); nb[str(int(X * 100))] = b
-    m = nb["30"]; m["testable"] = m["n"] >= 5; m["confirmed"] = bool(m["testable"] and m["share"] >= 2 / 3)
+def _ende(rec): return rec if rec is not None else len(p) - 1
+def _nach_block(X, Gx, Cx):
+    """Einmalanlage gegen Sparplan ab dem ersten Rueckgang um X (0 = ab dem Hoch)."""
+    ent = []
+    for pk, _tr, rec in eps:
+        t0 = pk if X == 0 else first_hit(p, pk, _ende(rec), X)
+        if t0 is None: continue
+        e = simx(t0, t0 + H, {t0: 60.0}, Gx, Cx); s_ = simx(t0, t0 + H, {t0 + j: 1.0 for j in range(H)}, Gx, Cx)
+        if Gx is GE and e is None: continue
+        ent.append(dict(month=ms[t0], lump=None if e is None else round(e, 2), spar=None if s_ is None else round(s_, 2),
+                        lead=None if e is None or s_ is None else round((e - s_) / H, 3)))
+    b = block(ent); b["ci"] = cp(b["ahead"], b["n"])
+    return b
+def _stufen_werte(pk, end, t20, Gx, Cx):
+    """Endwerte aller Stufen-Strategien und der drei Vergleiche (R1 sofort, R2 bei -30 %, R3 Sparplan) fuer eine Episode."""
+    T = t20 + H; vals = {}
+    for k, (mk, ws) in STRAT.items():
+        bb = {}
+        for x, w in zip(mk, ws, strict=False):
+            i = first_hit(p, pk, end, x)
+            if i is not None and i <= T: add(bb, i, 60 * w)
+        vals[k] = simx(t20, T, bb, Gx, Cx)
+    vals["R1"] = simx(t20, T, {t20: 60.0}, Gx, Cx)
+    i30 = first_hit(p, pk, end, .3); vals["R2"] = simx(t20, T, {i30: 60.0} if i30 is not None and i30 <= T else {}, Gx, Cx)
+    vals["R3"] = simx(t20, T, {t20 + j: 1.0 for j in range(H)}, Gx, Cx)
+    return vals
+def _stufen(Gx, Cx):
     rs = {k: [] for k in list(STRAT) + ["R1", "R2", "R3"]}
     for pk, _tr, rec in eps:
-        end = rec if rec is not None else len(p) - 1
+        end = _ende(rec)
         t20 = first_hit(p, pk, end, .2)
         if t20 is None: continue
-        T = t20 + H; vals = {}
-        for k, (mk, ws) in STRAT.items():
-            bb = {}
-            for x, w in zip(mk, ws, strict=False):
-                i = first_hit(p, pk, end, x)
-                if i is not None and i <= T: add(bb, i, 60 * w)
-            vals[k] = simx(t20, T, bb, Gx, Cx)
-        vals["R1"] = simx(t20, T, {t20: 60.0}, Gx, Cx)
-        i30 = first_hit(p, pk, end, .3); vals["R2"] = simx(t20, T, {i30: 60.0} if i30 is not None and i30 <= T else {}, Gx, Cx)
-        vals["R3"] = simx(t20, T, {t20 + j: 1.0 for j in range(H)}, Gx, Cx)
+        vals = _stufen_werte(pk, end, t20, Gx, Cx)
         if any(v is None for v in vals.values()): continue
         for k in rs: rs[k].append(vals[k])
     nn = len(rs["R3"]); rows_ = {}
     for k, v in rs.items():
         if not v: continue
         rows_[k] = dict(vs_spar=sum(1 for a, b in zip(v, rs["R3"], strict=False) if a > b), med=round(st.median(v) / 60, 3), worst=round(min(v) / 60, 3))
-    sb = dict(n=nn, rows=rows_, ci=cp(rows_["S1"]["vs_spar"], nn) if nn else None, testable=nn >= 5,
-              confirmed=bool(nn >= 5 and rows_["S1"]["vs_spar"] / nn >= 2 / 3))
-    return nb, sb
+    return dict(n=nn, rows=rows_, ci=cp(rows_["S1"]["vs_spar"], nn) if nn else None, testable=nn >= 5,
+                confirmed=bool(nn >= 5 and rows_["S1"]["vs_spar"] / nn >= 2 / 3))
+def t23(Gx, Cx):
+    nb = {str(int(X * 100)): _nach_block(X, Gx, Cx) for X in (0.0, 0.2, 0.3, 0.5)}
+    m = nb["30"]; m["testable"] = m["n"] >= 5; m["confirmed"] = bool(m["testable"] and m["share"] >= 2 / 3)
+    return nb, _stufen(Gx, Cx)
 GN = [None] + [p[i] / p[i - 1] for i in range(1, len(p))]; CN = [None] + [1.0] * (len(p) - 1)
 out["ci"] = dict(nach30=cp(out["nach"]["30"]["ahead"], out["nach"]["30"]["n"]), stufen=cp(out["stufen"]["rows"]["S1"]["vs_spar"], out["stufen"]["n"]),
                  tr_nach30=cp(out["tr"]["nach"]["30"]["ahead"], out["tr"]["nach"]["30"]["n"]), tr_stufen=cp(out["tr"]["stufen"]["rows"]["S1"]["vs_spar"], out["tr"]["stufen"]["n"]))

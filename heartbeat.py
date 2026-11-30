@@ -86,6 +86,77 @@ def to_eur(dates, P):
     return P / np.array(out)[:, None]
 
 
+def _ausfuehren(state, last):
+    """Regel seit 2026-11-21: Signal zum Schlusskurs, Umsetzung erst zum Schlusskurs des NÄCHSTEN Handelstags.
+    Bucht ein offenes Signal von einem früheren Tag ein und gibt die ausgeführten Züge zurück."""
+    pend = state.get("pending")
+    if not (pend and pend["date"] < last):
+        return []
+    done = pend["moves"]
+    cost = sum(abs(m["delta"]) * team.COST.get(m["player"], 0.0005) for m in done)
+    state["shadow"] *= 1 - cost
+    for m in done:
+        state["held"][m["player"]] = m["auf"]
+    state["n_actions"] += 1
+    state["executed"] = dict(date=last, signal_date=pend["date"], moves=done)
+    state["pending"] = None
+    return done
+
+
+def _zuege(state, target):
+    """Abweichungen vom gehaltenen Soll ab BAND (gegen Zappelei)."""
+    moves = []
+    for p in PLAYERS:
+        d = target[p] - state["held"][p]
+        if abs(d) >= BAND:
+            moves.append(dict(player=p, name=LABEL[p], von=round(state["held"][p], 4), auf=target[p], delta=round(d, 4)))
+    return moves
+
+
+def _melden(moves, last):
+    """Private Telegram-Meldung (Simulation) in die Warteschlange data/elite_notify.json legen."""
+    pfad = os.path.join(DATA, "elite_notify.json")
+    q = json.load(open(pfad)) if os.path.exists(pfad) else []
+    verb = lambda m: "kaufen" if m["delta"] > 0 else "verkaufen"
+    q.append("🎯 <b>Taktikmodell 3 Könige (Simulation)</b>\nSignal zum Schlusskurs vom " + ".".join(reversed(last.split("-"))) + ":\n"
+             + "\n".join(f"{m['name']}: {m['von']*100:.0f} % → {m['auf']*100:.0f} % ({verb(m)})" for m in moves)
+             + "\nUmsetzung am nächsten Handelstag. Nur Prüfstand, keine Anlageberatung.")
+    json.dump(q, open(pfad, "w"), ensure_ascii=False)
+
+
+def _vormerken(state, moves, last, new_day):
+    """Neues Signal vormerken (einmal je Kurstag) und die heute gezeigten Züge zurückgeben."""
+    pend = state.get("pending")
+    if moves and not (pend and pend["date"] == last):
+        state["pending"] = pend = dict(date=last, moves=moves)
+        if new_day:
+            _melden(moves, last)
+    return pend["moves"] if pend and pend["date"] == last else []
+
+
+def _ledger(state, last, cash, done, shown):
+    os.makedirs(DATA, exist_ok=True)
+    path = os.path.join(DATA, "ledger.csv")
+    new = not os.path.exists(path)
+    with open(path, "a", newline="") as f:
+        w = csv.writer(f)
+        if new:
+            w.writerow(["date", "BTC", "SPY", "GLD", "cash", "shadow", "hold", "action"])
+        w.writerow([last] + [state["held"][p] for p in PLAYERS] + [cash, round(state["shadow"], 5),
+                                                                   round(state["hold"], 5),
+                                                                   "; ".join([f"ausgeführt {m['name']} {m['von']:.2f}->{m['auf']:.2f}" for m in done] + [f"Signal {m['name']} {m['von']:.2f}->{m['auf']:.2f}" for m in shown]) or "-"])
+    state["last_logged"] = last
+
+
+def _bericht(plan, season, state, last, cash, moves):
+    print(f"Kurstag {last} | Saisontag {season['day_in_season']}/{team.SEASON}, Wahl in {season['days_left']} Tagen")
+    for p in PLAYERS:
+        x = plan[p]
+        print(f"  {LABEL[p]:8s} Champion {x['champion']:18s} Ziel {x['target']*100:5.1f}% (gehalten {state['held'][p]*100:5.1f}%)")
+    print("  Cash", f"{cash*100:.1f}%", "|", "MODELL-SIGNAL: " + ", ".join(f"{m['name']} {m['von']*100:.0f}->{m['auf']*100:.0f}%" for m in moves) if moves else "| nichts tun")
+    print(f"  Schattenbuch {state['shadow']:.4f} vs Halten {state['hold']:.4f} (seit {state['start']})")
+
+
 def main():
     dates, names, P = lab.load_prices(os.path.join(DATA, "prices.csv"))
     P = to_eur(dates, P)                                            # Regel seit 2026-11-18: alles aus Sicht eines Euro-Anlegers
@@ -101,55 +172,19 @@ def main():
     elif last > state["last_date"]:
         advance(state, dates, P, names)
     new_day = first or (last > state.get("last_logged", ""))
-    # Regel seit 2026-11-21: Signal zum Schlusskurs, Umsetzung erst zum Schlusskurs des NÄCHSTEN Handelstags
-    done = []
-    pend = state.get("pending")
-    if pend and pend["date"] < last:
-        done = pend["moves"]
-        cost = sum(abs(m["delta"]) * team.COST.get(m["player"], 0.0005) for m in done)
-        state["shadow"] *= 1 - cost
-        for m in done:
-            state["held"][m["player"]] = m["auf"]
-        state["n_actions"] += 1
-        state["executed"] = dict(date=last, signal_date=pend["date"], moves=done)
-        state["pending"] = None
+    done = _ausfuehren(state, last)
 
-    target = {p: plan[p]["target"] for p in PLAYERS}
-    moves = []
-    for p in PLAYERS:
-        d = target[p] - state["held"][p]
-        if abs(d) >= BAND:
-            moves.append(dict(player=p, name=LABEL[p], von=round(state["held"][p], 4), auf=target[p], delta=round(d, 4)))
+    moves = _zuege(state, {p: plan[p]["target"] for p in PLAYERS})
     if first and moves:                                        # Start: sofort einbuchen
         for m in moves:
             state["held"][m["player"]] = m["auf"]
         moves = []
     cash = round(1 - sum(state["held"].values()), 4)
-    pend = state.get("pending")
-    if moves and not (pend and pend["date"] == last):
-        state["pending"] = pend = dict(date=last, moves=moves)
-        if new_day:   # private Telegram-Meldung (Simulation)
-            q = json.load(open(os.path.join(DATA, "elite_notify.json"))) if os.path.exists(os.path.join(DATA, "elite_notify.json")) else []
-            verb = lambda m: "kaufen" if m["delta"] > 0 else "verkaufen"
-            q.append("🎯 <b>Taktikmodell 3 Könige (Simulation)</b>\nSignal zum Schlusskurs vom " + ".".join(reversed(last.split("-"))) + ":\n"
-                     + "\n".join(f"{m['name']}: {m['von']*100:.0f} % → {m['auf']*100:.0f} % ({verb(m)})" for m in moves)
-                     + "\nUmsetzung am nächsten Handelstag. Nur Prüfstand, keine Anlageberatung.")
-            json.dump(q, open(os.path.join(DATA, "elite_notify.json"), "w"), ensure_ascii=False)
-    shown = pend["moves"] if pend and pend["date"] == last else []
+    shown = _vormerken(state, moves, last, new_day)
     state.pop("last_moves", None)
 
     if new_day:
-        os.makedirs(DATA, exist_ok=True)
-        path = os.path.join(DATA, "ledger.csv")
-        new = not os.path.exists(path)
-        with open(path, "a", newline="") as f:
-            w = csv.writer(f)
-            if new:
-                w.writerow(["date", "BTC", "SPY", "GLD", "cash", "shadow", "hold", "action"])
-            w.writerow([last] + [state["held"][p] for p in PLAYERS] + [cash, round(state["shadow"], 5),
-                                                                       round(state["hold"], 5),
-                                                                       "; ".join([f"ausgeführt {m['name']} {m['von']:.2f}->{m['auf']:.2f}" for m in done] + [f"Signal {m['name']} {m['von']:.2f}->{m['auf']:.2f}" for m in shown]) or "-"])
-        state["last_logged"] = last
+        _ledger(state, last, cash, done, shown)
     json.dump(state, open(os.path.join(DATA, "state.json"), "w"), indent=1)
 
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -158,13 +193,7 @@ def main():
                n_actions=state["n_actions"], band=BAND, ledger_tail=ledger_tail())
     os.makedirs(SITE, exist_ok=True)
     json.dump(out, open(os.path.join(SITE, "heartbeat.json"), "w"), indent=1)
-
-    print(f"Kurstag {last} | Saisontag {season['day_in_season']}/{team.SEASON}, Wahl in {season['days_left']} Tagen")
-    for p in PLAYERS:
-        x = plan[p]
-        print(f"  {LABEL[p]:8s} Champion {x['champion']:18s} Ziel {x['target']*100:5.1f}% (gehalten {state['held'][p]*100:5.1f}%)")
-    print("  Cash", f"{cash*100:.1f}%", "|", "MODELL-SIGNAL: " + ", ".join(f"{m['name']} {m['von']*100:.0f}->{m['auf']*100:.0f}%" for m in moves) if moves else "| nichts tun")
-    print(f"  Schattenbuch {state['shadow']:.4f} vs Halten {state['hold']:.4f} (seit {state['start']})")
+    _bericht(plan, season, state, last, cash, moves)
 
 
 if __name__ == "__main__":

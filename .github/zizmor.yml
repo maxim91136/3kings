@@ -1,0 +1,16 @@
+# Ausnahmen für das Code-Audit (zizmor), jede mit Begründung.
+# artipacked: Diese Workflows schreiben ihre Ergebnisse selbst ins Repo (git push) und brauchen dafür die Zugangsdaten
+# aus actions/checkout. Der Fund meint: Zugangsdaten könnten in hochgeladenen Artefakten landen. Kein Workflow lädt
+# Artefakte hoch oder nutzt einen Cache; der Test tests/test_workflows.py hält das fest. Workflows, die nichts ins
+# Repo schreiben, setzen persist-credentials: false und stehen deshalb nicht in dieser Liste.
+rules:
+  artipacked:
+    ignore:
+      - btclive.yml
+      - candidates.yml
+      - elitebank.yml
+      - ftse.yml
+      - heartbeat.yml
+      - spx.yml
+      - telegram.yml
+      - worldlong.yml

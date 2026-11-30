@@ -18,20 +18,74 @@ STRATS = ["Halten (Baseline)", "Trend SMA200 (Std.)", "Vol-Target 15% (Std.)"]
 COST = {"BTC": 0.0010}
 
 
+def _sharpe(x):
+    return x.mean() / max(x.std(ddof=1), 1e-12) * np.sqrt(lab.ANN)
+
+
+def _strategien(P, names, players, SP, R, ix, cost):
+    """Gewichte und Nettorenditen aller Kandidaten je Spieler; Halten wird immer mitgerechnet (Vergleich)."""
+    W, NET = {}, {}
+    for p in players:
+        fns = lab.build_strategies(names, cost[p])
+        for s in dict.fromkeys(SP[p] + [STRATS[0]]):
+            w = fns[s](P, ix[p])
+            W[p, s] = w
+            NET[p, s] = lab.backtest(w, R[:, ix[p]], cost[p])
+    return W, NET
+
+
+def _champion(NET, p, kandidaten, amtsinhaber, t):
+    """Champion-Wahl am Saisonende (nur Daten bis t): Herausforderer muss um MARGIN besser sein."""
+    sc = {s: _sharpe(NET[p, s][t - LOOK + 1: t + 1]) for s in kandidaten}
+    best = max(sc, key=sc.get)
+    return best if sc[best] > sc[amtsinhaber] + MARGIN else amtsinhaber
+
+
+def _deckeln(a, players, cap):
+    """Obergrenzen je Spieler anwenden und den Rest anteilig verteilen (nur fuer Tests, Standard: aus)."""
+    for _ in range(10):
+        over = [k for k, p in enumerate(players) if cap and p in cap and a[k] > cap[p] + 1e-9]
+        if not over:
+            break
+        for k in over:
+            a[k] = cap[players[k]]
+        free = [k for k in range(len(players)) if k not in over and not (cap and players[k] in cap and a[k] >= cap[players[k]] - 1e-9)]
+        if not free:
+            break
+        fest = [k for k in range(len(players)) if k not in free]          # alle gedeckelten, auch aus frueheren Runden
+        a[free] *= (1 - a[fest].sum()) / a[free].sum()
+    return a
+
+
+def _anteile(R, ix, players, t, tilt, cap):
+    """Kapitalverteilung zum Saisonanfang t: inverse Volatilitaet der letzten 63 Tage, optional tilt/cap."""
+    vol = np.array([R[t - 62: t + 1, ix[p]].std(ddof=1) for p in players])
+    a = (1 / vol) * np.array([(tilt or {}).get(p, 1.0) for p in players])   # tilt/cap nur fuer Tests (Standard: aus)
+    return _deckeln(a / a.sum(), players, cap)
+
+
+def _ergebnis(wd, alloc, R, ix, players, cost, bounds):
+    """Nettorendite und Investitionsgrad des Teams, inklusive Umschichtungskosten an den Saisongrenzen."""
+    T = len(R)
+    net = np.zeros(T)
+    expo = np.zeros(T)
+    prev = np.zeros(len(players))
+    for k, p in enumerate(players):
+        net += alloc[:, k] * lab.backtest(wd[p], R[:, ix[p]], cost[p])
+        expo += alloc[:, k] * wd[p]
+    for t in bounds:                                              # Umschichtungskosten des Teams
+        net[t + 1 if t + 1 < T else t] -= 0.0005 * np.abs(alloc[t] - prev).sum()
+        prev = alloc[t]
+    return net[lab.WARM:], expo[lab.WARM:]
+
+
 def run_team(P, names, players, cost_mult=1.0, strats=None, tilt=None, cap=None):
     SP = {p: (strats or {}).get(p, STRATS) for p in players}      # Kandidaten je Spieler (Standard: STRATS)
     R = lab.returns(P)
     T = len(P)
     ix = {n: i for i, n in enumerate(names)}
     cost = {p: COST.get(p, 0.0005) * cost_mult for p in players}
-    W, NET = {}, {}
-    for p in players:                                                 # alle Strategien je Spieler
-        fns = lab.build_strategies(names, cost[p])
-        for s in dict.fromkeys(SP[p] + [STRATS[0]]):            # Halten immer mitrechnen (Vergleich)
-            w = fns[s](P, ix[p])
-            W[p, s] = w
-            NET[p, s] = lab.backtest(w, R[:, ix[p]], cost[p])
-    sh = lambda x: x.mean() / max(x.std(ddof=1), 1e-12) * np.sqrt(lab.ANN)
+    W, NET = _strategien(P, names, players, SP, R, ix, cost)
 
     bounds = list(range(lab.WARM, T - 1, SEASON))                     # Saisonanfaenge
     champ = {p: SP[p][0] for p in players}
@@ -41,39 +95,12 @@ def run_team(P, names, players, cost_mult=1.0, strats=None, tilt=None, cap=None)
     history = {p: [] for p in players}
     for t in bounds:
         end = min(t + SEASON, T - 1)
-        for p in players:                                             # Champion-Wahl (nur Daten bis t)
-            sc = {s: sh(NET[p, s][t - LOOK + 1: t + 1]) for s in SP[p]}
-            best = max(sc, key=sc.get)
-            if sc[best] > sc[champ[p]] + MARGIN:
-                champ[p] = best
+        for p in players:
+            champ[p] = _champion(NET, p, SP[p], champ[p], t)
             history[p].append(champ[p])
             w_real[p][t: end + 1] = W[p, champ[p]][t: end + 1]
-        vol = np.array([R[t - 62: t + 1, ix[p]].std(ddof=1) for p in players])
-        a = (1 / vol) * np.array([(tilt or {}).get(p, 1.0) for p in players])   # tilt/cap nur fuer Tests (Standard: aus)
-        a = a / a.sum()
-        for _ in range(10):
-            over = [k for k, p in enumerate(players) if cap and p in cap and a[k] > cap[p] + 1e-9]
-            if not over:
-                break
-            for k in over:
-                a[k] = cap[players[k]]
-            free = [k for k in range(len(players)) if k not in over and not (cap and players[k] in cap and a[k] >= cap[players[k]] - 1e-9)]
-            if not free:
-                break
-            a[free] *= (1 - a[over].sum()) / a[free].sum()
-        alloc[t: end + 1] = a
-    out = {}
-    for tag, wd in (("team", w_real), ("halten", w_hold)):
-        net = np.zeros(T)
-        expo = np.zeros(T)
-        prev = np.zeros(len(players))
-        for k, p in enumerate(players):
-            net += alloc[:, k] * lab.backtest(wd[p], R[:, ix[p]], cost[p])
-            expo += alloc[:, k] * wd[p]
-        for t in bounds:                                              # Umschichtungskosten des Teams
-            net[t + 1 if t + 1 < T else t] -= 0.0005 * np.abs(alloc[t] - prev).sum()
-            prev = alloc[t]
-        out[tag] = (net[lab.WARM:], expo[lab.WARM:])
+        alloc[t: end + 1] = _anteile(R, ix, players, t, tilt, cap)
+    out = {tag: _ergebnis(wd, alloc, R, ix, players, cost, bounds) for tag, wd in (("team", w_real), ("halten", w_hold))}
     out["history"], out["bounds"], out["alloc"] = history, bounds, alloc
     return out
 

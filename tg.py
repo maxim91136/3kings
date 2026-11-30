@@ -26,39 +26,47 @@ st_path = "data/tg_sent.json"
 TEST = len(sys.argv) > 1 and sys.argv[1] == "test"
 st = {} if TEST else (json.load(open(st_path)) if os.path.exists(st_path) else {})
 SEP = "\n\n━━━━━━━━━━\n🇬🇧 English\n\n"
+def _feld(x, name, en):
+    """Englisches Feld, wenn gewünscht und vorhanden, sonst das deutsche."""
+    return x.get(name + "_en") if en and x.get(name + "_en") else x.get(name, "" if name != "lines" else [])
+def _kopf(x, en):
+    from datetime import date as _d
+    y_, m_, d_ = map(int, str(x.get("date", "2000-01-01")).split("-"))
+    dt = _d(y_, m_, d_)
+    wd = (["Mo.", "Di.", "Mi.", "Do.", "Fr.", "Sa.", "So."] if not en else ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"])[dt.weekday()]
+    weekend = str(x.get("headline", "")).startswith("Wochenende")
+    if en: return f"📜 Court Report · {'Bitcoin weekend' if weekend else 'Trading day'} {wd}, {dt.strftime('%b')} {dt.day}, {dt.year}"
+    return f"📜 Hofbericht · {'Bitcoin am Wochenende' if weekend else 'Börsentag'} {wd}, {dt:%d.%m.%Y}"
+def _news(en, res):
+    if not os.path.exists("site/news.json"): return
+    it = json.load(open("site/news.json")).get("items", [])
+    if not it: return
+    x = it[0]; key = f"{x.get('date')}|{str(x.get('headline','')).startswith('Wochenende')}"
+    if st.get("news") == key or (en and not (x.get("headline_en") and x.get("lines_en"))): return
+    hl, ln = _feld(x, "headline", en), _feld(x, "lines", en)
+    icon = "🔶" if x.get("move") else "👑"
+    src = "\n".join(f'<a href="{esc(s["url"])}">{esc(s["title"])}</a>' for s in x.get("sources", [])[:3])
+    res[("news", key)] = f"<i>{_kopf(x, en)}</i>\n{icon} <b>{esc(hl)}</b>\n\n" + "\n\n".join(esc(l) for l in ln if public(l)), src
+def _art(x, en):
+    if en: return "Annual report" if x.get("type") == "year" else "Monthly report"
+    return "Jahresbericht" if x.get("type") == "year" else "Monatsbericht"
+def _reports(en, res):
+    if not os.path.exists("site/reports.json"): return
+    for x in ([] if TEST else reversed(json.load(open("site/reports.json")).get("items", [])[:2])):
+        key = f"{x.get('type')}|{x.get('period')}|{x.get('published')}"
+        if key in st.get("reports", []): continue
+        if en and not x.get("lines_en"): continue
+        ti, ln = _feld(x, "title", en), _feld(x, "lines", en)
+        body = "\n".join(f"\n<b>{esc(l[2:])}</b>" if l.startswith("# ") else esc(l) for l in ln if public(l) and not l.startswith(("# Elite", "# Schattenb", "# Shadow", "# Chronik", "# Chronicle")))
+        res[("report", key)] = f"📊 <b>{_art(x, en)} {esc(ti)}</b>\n{body}", ""
 def build(lang):
     """Baut die Nachrichten in einer Sprache. Gibt {kind-key: (kind, key, text, sources)} zurück."""
     global LANG
     LANG = lang
     en = lang == "en"
     res = {}
-    if os.path.exists("site/news.json"):
-        it = json.load(open("site/news.json")).get("items", [])
-        if it:
-            x = it[0]; key = f"{x.get('date')}|{str(x.get('headline','')).startswith('Wochenende')}"
-            if st.get("news") != key and (not en or (x.get("headline_en") and x.get("lines_en"))):
-                hl = x.get("headline_en") if en and x.get("headline_en") else x.get("headline", "")
-                ln = x.get("lines_en") if en and x.get("lines_en") else x.get("lines", [])
-                icon = "🔶" if x.get("move") else "👑"
-                from datetime import date as _d
-                y_, m_, d_ = map(int, str(x.get("date", "2000-01-01")).split("-"))
-                dt = _d(y_, m_, d_)
-                wd = (["Mo.", "Di.", "Mi.", "Do.", "Fr.", "Sa.", "So."] if not en else ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"])[dt.weekday()]
-                weekend = str(x.get("headline", "")).startswith("Wochenende")
-                if en: head = f"📜 Court Report · {'Bitcoin weekend' if weekend else 'Trading day'} {wd}, {dt.strftime('%b')} {dt.day}, {dt.year}"
-                else: head = f"📜 Hofbericht · {'Bitcoin am Wochenende' if weekend else 'Börsentag'} {wd}, {dt:%d.%m.%Y}"
-                src = "\n".join(f'<a href="{esc(s["url"])}">{esc(s["title"])}</a>' for s in x.get("sources", [])[:3])
-                res[("news", key)] = f"<i>{head}</i>\n{icon} <b>{esc(hl)}</b>\n\n" + "\n\n".join(esc(l) for l in ln if public(l)), src
-    if os.path.exists("site/reports.json"):
-        for x in ([] if TEST else reversed(json.load(open("site/reports.json")).get("items", [])[:2])):
-            key = f"{x.get('type')}|{x.get('period')}|{x.get('published')}"
-            if key in st.get("reports", []): continue
-            if en and not x.get("lines_en"): continue
-            ti = x.get("title_en") if en and x.get("title_en") else x.get("title", "")
-            ln = x.get("lines_en") if en and x.get("lines_en") else x.get("lines", [])
-            kind = ("Annual report" if x.get("type") == "year" else "Monthly report") if en else ("Jahresbericht" if x.get("type") == "year" else "Monatsbericht")
-            body = "\n".join(f"\n<b>{esc(l[2:])}</b>" if l.startswith("# ") else esc(l) for l in ln if public(l) and not l.startswith(("# Elite", "# Schattenb", "# Shadow", "# Chronik", "# Chronicle")))
-            res[("report", key)] = f"📊 <b>{kind} {esc(ti)}</b>\n{body}", ""
+    _news(en, res)
+    _reports(en, res)
     return res
 out = []
 if LANG in ("de", "en"):  # einzelne Sprache erzwungen
