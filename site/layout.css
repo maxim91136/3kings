@@ -243,7 +243,7 @@ footer{margin-top:24px}
 
 .sub{font:600 16px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold,#D9A63B);margin:6px auto 4px;text-align:center}
 @media(max-width:899px){.sub{font-size:12.5px;margin:4px auto 2px}}
-.tld{font-family:var(--sans);font-weight:700;font-size:.3em;letter-spacing:.04em;color:var(--gld,#D9A63B);margin-left:.15em;vertical-align:baseline;white-space:nowrap}
+.tld{font-family:var(--sans);font-weight:700;font-size:.3em;letter-spacing:.04em;color:var(--gld,#D9A63B);margin-left:.15em;vertical-align:baseline;white-space:nowrap;position:absolute}
 
 /* #39: Marktlage und Bitcoin-Check kompakter */
 #glance .gg>.gt.dup{display:none}
@@ -272,7 +272,7 @@ details.more.zl>summary .ic.s-eingestellt{background-image:url(img/siegel-einges
 @media(max-width:480px){.kav{width:26px;height:26px}.card h3{gap:6px}.jok{width:52px;height:52px;margin:2px 0 4px 10px}}
 
 /* Kopf: drei Throne und der Joker mit der Schriftrolle statt drei Schlösser (Kulisse hinter Narrenkappe und Logo) */
-.saal{top:0;width:min(470px,100vw);height:auto;opacity:.82;-webkit-mask-image:radial-gradient(ellipse 56% 50% at 50% 46%,#000 50%,transparent 100%);mask-image:radial-gradient(ellipse 56% 50% at 50% 46%,#000 50%,transparent 100%)}
-.saalj{top:62px;left:calc(50% + 118px);transform:none;width:170px;height:auto;opacity:1;z-index:1;-webkit-mask-image:radial-gradient(ellipse 52% 52% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 52% 52% at 50% 50%,#000 55%,transparent 100%)}
+.saal{top:-5px;width:min(470px,100vw);height:auto;opacity:.82;transform:translateX(-46.8%);-webkit-mask-image:radial-gradient(ellipse 56% 50% at 46.8% 46%,#000 50%,transparent 100%);mask-image:radial-gradient(ellipse 56% 50% at 46.8% 46%,#000 50%,transparent 100%)}
+.saalj{top:62px;left:calc(50% + 138px);transform:none;width:180px;height:auto;opacity:1;z-index:1;-webkit-mask-image:radial-gradient(ellipse 52% 52% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 52% 52% at 50% 50%,#000 55%,transparent 100%)}
 body.nacht .saal{opacity:.9}
-@media(max-width:899px){.saal{width:350px;top:-2px}.saalj{width:128px;top:86px;left:calc(50% + 58px)}}
+@media(max-width:899px){.saal{width:350px;top:-2px}.saalj{width:128px;top:86px;left:calc(50% + 68px)}}
