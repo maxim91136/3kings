@@ -128,7 +128,7 @@ details.more.zl>summary{display:flex;align-items:center;gap:13px;padding:12px 2p
 details.more.zl>summary::after{margin-left:6px;flex:none}
 details.more.zl[open]>summary{margin-bottom:4px}
 details.more.zl>summary .nm{flex:1;min-width:0}
-details.more.zl>summary .ic{flex:none;width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font:600 16px/1 Georgia,serif;color:#EDE6D6;background:var(--st,#3a3248)}
+details.more.zl>summary .ic{flex:none;width:30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font:600 16px/1 Georgia,serif;color:#EDE6D6;background:var(--st,#3a3248)}
 details.more.zl>summary .dot{flex:none;width:9px;height:9px;border-radius:50%}
 details.more.zl>summary svg.sealk{display:none}
 #g-exp{margin:55px 0 8px}
@@ -257,3 +257,22 @@ footer{margin-top:24px}
 #pl details.plx>.mute{margin-top:6px}
 #pl table.pf{margin:4px 0 2px}
 #pl .verdict.small h2{font-size:16px}
+
+/* Bilder: Könige in den Kurskarten, Joker im Fazit, Wachssiegel in den Kron-Akten */
+.card h3::before{display:none}
+.card h3{gap:9px}
+.kav{flex:none;width:30px;height:30px;border-radius:50%;object-fit:cover;border:2px solid var(--c);background:#120D17}
+#hero{position:relative}
+.jok{float:right;margin:2px 0 6px 14px;width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid var(--gld,#D9A63B);background:#120D17}
+details.more.zl>summary .ic.sg{background-color:transparent;background-size:contain;background-repeat:no-repeat;background-position:center;width:30px;height:30px;color:transparent;font-size:0}
+details.more.zl>summary .ic.s-laufend{background-image:url(img/siegel-laufend.webp)}
+details.more.zl>summary .ic.s-offen{background-image:url(img/siegel-offen.webp)}
+details.more.zl>summary .ic.s-aufgeklaert{background-image:url(img/siegel-aufgeklaert.webp)}
+details.more.zl>summary .ic.s-eingestellt{background-image:url(img/siegel-eingestellt.webp)}
+@media(max-width:480px){.kav{width:26px;height:26px}.card h3{gap:6px}.jok{width:52px;height:52px;margin:2px 0 4px 10px}}
+
+/* Kopf: drei Throne und der Joker mit der Schriftrolle statt drei Schlösser (Kulisse hinter Narrenkappe und Logo) */
+.saal{top:0;width:min(470px,100vw);height:auto;opacity:.82;-webkit-mask-image:radial-gradient(ellipse 56% 50% at 50% 46%,#000 50%,transparent 100%);mask-image:radial-gradient(ellipse 56% 50% at 50% 46%,#000 50%,transparent 100%)}
+.saalj{top:62px;left:calc(50% + 118px);transform:none;width:170px;height:auto;opacity:1;z-index:1;-webkit-mask-image:radial-gradient(ellipse 52% 52% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 52% 52% at 50% 50%,#000 55%,transparent 100%)}
+body.nacht .saal{opacity:.9}
+@media(max-width:899px){.saal{width:350px;top:-2px}.saalj{width:128px;top:86px;left:calc(50% + 58px)}}

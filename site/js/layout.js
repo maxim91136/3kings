@@ -7,11 +7,15 @@
   function mk(tag,cls,html){var e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e}
   function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
   /* Siegel als kleines Symbol plus Status-Punkt */
+  /* Wachssiegel nach Stand der Akte: laufend (blau), offen (violett), aufgeklärt (gold), eingestellt (grau); sonst bleibt der einfache Kreis */
+  var STAND={"#3e5c9a":"s-laufend","#7b4bb8":"s-offen","#d9a63b":"s-aufgeklaert","#6b7080":"s-eingestellt"};
+  function siegel(hex){return STAND[String(hex||"").trim().toLowerCase()]||""}
   function zeile(d){
     var sm=d.querySelector("summary");if(!sm||sm.querySelector(".ic"))return;
     var pg=sm.querySelector("svg.sealk polygon"),tx=sm.querySelectorAll("svg.sealk text"),col=pg?pg.getAttribute("fill"):"#8d8399",
         gl=tx[0]?tx[0].textContent:"▤",lab=tx[1]?tx[1].textContent.toLowerCase():"";
     var ic=mk("span","ic");ic.textContent=gl;ic.style.setProperty("--st",col);
+    var sg=siegel(col);if(sg){ic.textContent="";ic.className="ic sg "+sg}
     sm.insertBefore(ic,sm.firstChild);
     var dot=mk("i","dot");dot.style.background=col;dot.title=lab;dot.setAttribute("aria-label",lab);
     var nm=mk("span","nm");while(ic.nextSibling){if(ic.nextSibling.nodeName&&ic.nextSibling.nodeName.toLowerCase()==="svg"){sm.removeChild(ic.nextSibling);continue}nm.appendChild(ic.nextSibling)}

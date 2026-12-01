@@ -8,7 +8,7 @@ const pct=x=>Math.round(x*100);
 const fmtDay=s=>{const[a,b,c]=s.split("-");return EN?new Date(+a,+b-1,+c).toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"}):c+"."+b+"."+a};
 const eur0=x=>new Intl.NumberFormat(LOC,{style:"currency",currency:"EUR",maximumFractionDigits:0}).format(x);
 const sgn=(x,d=1)=>(x>0?"+":x<0?"−":"±")+fx(Math.abs(x*100),d)+" %";
-const KINGS={SPY:{name:"S&P 500",c:"var(--spy)"},BTC:{name:"Bitcoin",c:"var(--btc)"},GLD:{name:T("Gold","Gold"),c:"var(--gld)"}};
+const KINGS={SPY:{name:"S&P 500",c:"var(--spy)",img:"spx"},BTC:{name:"Bitcoin",c:"var(--btc)",img:"btc"},GLD:{name:T("Gold","Gold"),c:"var(--gld)",img:"gold"}};
 const why=v=>v.champion.startsWith("Trend")?(x=>T(`Kurs ${Math.abs(x)<0.01?fx(Math.abs(x)*100,1):Math.abs(Math.round(x*100))} % ${x<0?"unter":"über"} dem ${v.line_n||200}-Tage-Schnitt`,`Price ${Math.abs(x)<0.01?fx(Math.abs(x)*100,1):Math.abs(Math.round(x*100))} % ${x<0?"below":"above"} the ${v.line_n||200}-day average`))(v.vs_line??v.vs_sma200):
  v.champion.startsWith("Vol")?T("Anteil nach Schwankung","Weight by volatility"):T("voll dabei","fully in");
 function chart(rows,la=T("Modell-Signale","Signals"),lb=T("Halten","Hold")){
@@ -63,7 +63,7 @@ fetch("heartbeat.json?"+Date.now()).then(r=>r.json()).then(h=>{
  <section id="cal" class="cal" hidden></section>
  <section id="pl" hidden></section>
  <section id="reports" hidden style="margin-top:18px"></section>
- <div class="verdict hero" id="hero"><h2 class="buy">${T("Kaufen","Buy")}</h2><p>${T("<b>Testergebnis:</b> Neues Geld sofort investieren, sobald es da ist. Bei S&amp;P 500 (seit 1929), Gold (seit 1975), Bitcoin (seit 2013) und 138 Einzelaktien schnitt Warten auf Rücksetzer, günstigere Bewertung oder Angst in keinem Test besser ab. Vergangenheit, keine Garantie, keine Anlageberatung.","<b>Test result:</b> invest new money as soon as it is available. On the S&amp;P 500 (since 1929), gold (since 1975), bitcoin (since 2013) and 138 single stocks, waiting for dips, cheaper valuations or fear did not do better in any test. Past results, no guarantee, not investment advice.")}</p><span class="joker v6">${T("Ich rate nichts. Die Tests reden. Ha.","I advise nothing. The tests talk. Ha.")}</span></div>
+ <div class="verdict hero" id="hero"><img class="jok" src="img/joker-k.webp" alt="" width="64" height="64"><h2 class="buy">${T("Kaufen","Buy")}</h2><p>${T("<b>Testergebnis:</b> Neues Geld sofort investieren, sobald es da ist. Bei S&amp;P 500 (seit 1929), Gold (seit 1975), Bitcoin (seit 2013) und 138 Einzelaktien schnitt Warten auf Rücksetzer, günstigere Bewertung oder Angst in keinem Test besser ab. Vergangenheit, keine Garantie, keine Anlageberatung.","<b>Test result:</b> invest new money as soon as it is available. On the S&amp;P 500 (since 1929), gold (since 1975), bitcoin (since 2013) and 138 single stocks, waiting for dips, cheaper valuations or fear did not do better in any test. Past results, no guarantee, not investment advice.")}</p><span class="joker v6">${T("Ich rate nichts. Die Tests reden. Ha.","I advise nothing. The tests talk. Ha.")}</span></div>
  <div class="cards" id="cards"></div><div class="mute" id="cardnote" style="font-size:12.5px;margin-top:8px"></div>
  <section class="first" id="calc"><h4>${T("Rechner: neues Geld aufteilen","Calculator: split new money")}</h4><div class="money"><label for="amt" class="mute">${T("Neues Geld","New money")}</label><input id="amt" type="number" inputmode="numeric" min="0" step="100" value="1000"><span class="mute">€</span></div>
  <div class="weights">${Object.entries(KINGS).map(([k,K],i)=>`<label style="--c:${K.c}"><span>${K.name}</span><input type="number" inputmode="numeric" min="0" max="100" step="5" data-k="${k}" value="${i===0?34:33}"><em>%</em></label>`).join("")}</div>
@@ -179,7 +179,7 @@ fetch("heartbeat.json?"+Date.now()).then(r=>r.json()).then(h=>{
   document.getElementById("cards").innerHTML=["SPY","BTC","GLD"].filter(k=>A[k]).map(k=>{const a=A[k],K=KINGS[k];
    const px=a.price==null?"–":a.unit==="pts"?Math.round(a.price).toLocaleString(LOC)+T(" Pkt."," pts"):eur0(a.price)+(a.unit==="eur_oz"?"/oz":"");
    const col=x=>x>0?"var(--ok)":x<0?"var(--bad)":"var(--mute)";
-   return `<div class="card" style="--c:${K.c}"><h3>${K.name}</h3><div class="px">${px}</div><dl>
+   return `<div class="card" style="--c:${K.c}"><h3><img class="kav" src="img/${K.img}-k.webp" alt="" width="30" height="30">${K.name}</h3><div class="px">${px}</div><dl>
     <dt>${T("Tag","Day")}</dt><dd style="color:${col(a.chg1d)}">${sgn(a.chg1d)}</dd>
     <dt>${T("1 Jahr","1 year")}</dt><dd style="color:${col(a.chg1y)}">${a.chg1y==null?"–":sgn(a.chg1y,0)}</dd>
     <dt>${T("Hoch","High")}</dt><dd>${a.dd_ath<0.005?T("am Hoch","at high"):"−"+fx(a.dd_ath*100,0)+" %"}</dd></dl></div>`}).join("");
