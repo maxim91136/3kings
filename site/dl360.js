@@ -1,12 +1,14 @@
 /* Dreier-Labs-360-Siegel im Fuß der Seite. Einheitlich für alle Projekte von Dreier Labs (Vorgabe: dreierlabs, audit/MARKE.md).
    Kein Tracking, keine fremde Verbindung: Das Siegelbild liegt als /dl360.svg auf dieser Seite und wird einmal täglich
    von einem GitHub-Workflow (.github/workflows/dl360.yml) mit dreierlabs.com abgeglichen. Der Link führt zur Zeile der Seite
-   auf dreierlabs.com/audit. Datei unverändert übernehmen; die Adresse steht im Script-Tag (data-domain). */
+   auf dreierlabs.com/audit. Datei unverändert übernehmen; die Adresse steht im Script-Tag (data-domain), ein eigener Ort im Fuß optional in data-ziel. */
 (function () {
   "use strict";
   var d = document, s = d.currentScript, dom = (s && s.getAttribute("data-domain")) || location.hostname.replace(/^www\./, "");
   function en() { return (d.documentElement.lang || "de").slice(0, 2) === "en"; }
   function ziel() {
+    var sel = s && s.getAttribute("data-ziel");  /* eigener Ort im Fuß, falls die Seite kein <footer> hat */
+    if (sel && d.querySelector(sel)) return d.querySelector(sel);
     var f = d.querySelector("footer");
     if (f) return f;
     var a = d.querySelector('a[href*="dreierlabs.com/datenschutz"],a[href*="dreierlabs.com/impressum"]');
