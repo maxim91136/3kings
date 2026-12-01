@@ -243,7 +243,7 @@ footer{margin-top:24px}
 
 .sub{font:600 16px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold,#D9A63B);margin:6px auto 4px;text-align:center}
 @media(max-width:899px){.sub{font-size:12.5px;margin:4px auto 2px}}
-.tld{font-family:var(--sans);font-weight:700;font-size:.3em;letter-spacing:.04em;color:var(--gld,#D9A63B);margin-left:.15em;vertical-align:baseline;white-space:nowrap;position:absolute}
+.tld{font-family:var(--sans);font-weight:700;font-size:.3em;letter-spacing:.04em;color:var(--gld,#D9A63B);margin:0;vertical-align:baseline;white-space:nowrap;display:inline-block;width:0;overflow:visible;position:relative;left:3px}
 
 /* #39: Marktlage und Bitcoin-Check kompakter */
 #glance .gg>.gt.dup{display:none}
