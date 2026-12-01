@@ -1,1 +1,97 @@
-{"items":[]}
+{
+ "items": [
+  {
+   "type": "month",
+   "period": "2026-11",
+   "title": "November 2026",
+   "title_en": "November 2026",
+   "published": "01.12.2026",
+   "lines": [
+    "# Assets",
+    "S&P 500: 7.344,73 Pkt. bzw. 6.718 € · Monat −0,9 % (in Punkten −3,1 %) · seit Jahresbeginn +15,3 % (in Punkten +7,3 %) · Spanne 6.299–6.861 € (6.910–7.689 Pkt.) · 4,0 % unter dem Hoch vom 12.10.2026 (in Punkten 6,1 % unter 7.818,93 vom 06.10.2026)",
+    "Bitcoin: 54.459 € · Monat −21,1 % · seit Jahresbeginn −27,7 % · Spanne 53.614–71.574 € · 49,1 % unter dem Hoch vom 07.10.2025",
+    "Gold: 3.353 € je Unze · Monat −3,8 % · seit Jahresbeginn −9,3 % · Spanne 3.205–3.691 € · 25,8 % unter dem Hoch vom 02.03.2026",
+    "# Power-Law-Check Bitcoin",
+    "Monatsschluss 59.540 $ – UNTER der Untergrenze von 68.385 $ (0,37 × Mittellinie 162.822 $). Untergrenze gebrochen, 1. Monat in Folge.",
+    "Monatsschlüsse unter der Untergrenze seit 2015: Juni 2026, November 2026.",
+    "# Kronjuwelen",
+    "9 Werte · Monat +2,3 % gleich gewichtet gegen S&P 500 −0,9 % (in €)",
+    "Bester Wert Mastercard +6,4 %, schwächster Wert Microsoft −4,3 % (in €)",
+    "Keine Saisonprüfung im November (erste Saisonprüfung Ende Januar 2027). Neustart nach Dauerläufer-Regeln am 20.11.2026: neu aufgenommen Apple, ausgeschieden keiner, verwarnt keiner.",
+    "# Chroniken",
+    "Kronjuwelen Einmalanlage (seit 17.11.2026, Stand 27.11.): 1,018 gegen S&P 500 0,997",
+    "Kronjuwelen Sparplan (100 € eingezahlt, Stand 27.11.): 1,027 je Euro gegen S&P-Sparplan 0,997",
+    "Taktikmodell 3 Könige (seit 16.11.2026): 0,998 gegen Halten 0,950 · derzeit 49 % S&P 500, 51 % Bargeld · 40 Handelstage bis Saisonende",
+    "Sparplan S&P 500 (100 € eingezahlt): nach Regel 100,66 € · immer sofort 100,66 €",
+    "Einmalanlage S&P 500 (seit 20.11.2026, Wert je Euro): sofort 1,066 · in 12 Raten 1,006 · Warten auf −20 %: 1,000, noch nicht gekauft (Abstand zum Hoch −3,9 %)",
+    "# Marktlage",
+    "Shiller-KGV 36,4 (Stand 20.11.; 01.11.: 39,8)",
+    "VIX 22,0 (Ende Oktober 19,4)",
+    "Fear & Greed Aktien 29, Angst (Ende Oktober 26) · Krypto 19, extreme Angst (Ende Oktober 30)",
+    "Zinskurve 10J–2J +0,19 % (Ende Oktober +0,38 %)",
+    "# Wichtigste Ereignisse",
+    "18.11.: Gold auf tiefstem Stand seit über einem Jahr; Märkte rechnen mit einer US-Zinserhöhung um 0,25 Prozentpunkte im Dezember.",
+    "20.11.: Ausverkauf bei KI- und Technologieaktien: S&P 500 auf Sieben-Monats-Tief, Bitcoin zeitweise unter 60.000 $ (tiefster Stand seit über zwei Jahren), Gold auf Zwölfmonatstief.",
+    "23.11.: Stärkster Tagesgewinn des S&P 500 seit April 2025 (+4,7 % in €) nach Rückkehr von Jensen Huang an die Nvidia-Spitze; Nvidia +31 %.",
+    "Keine Zinssitzung der US-Notenbank im November; am 28.10. blieb der Leitzins bei 3,75–4,00 %, nächste Sitzung im Dezember.",
+    "Testergebnis unverändert: Kaufen, sobald Geld da ist. Keine Anlageberatung."
+   ],
+   "lines_en": [
+    "# Assets",
+    "S&P 500: 7,344.73 pts or €6,718 · month −0.9 % (in points −3.1 %) · year to date +15.3 % (in points +7.3 %) · range €6,299–6,861 (6,910–7,689 pts) · 4.0 % below the high of Oct 12, 2026 (in points 6.1 % below 7,818.93 of Oct 6, 2026)",
+    "Bitcoin: €54,459 · month −21.1 % · year to date −27.7 % · range €53,614–71,574 · 49.1 % below the high of Oct 7, 2025",
+    "Gold: €3,353 per ounce · month −3.8 % · year to date −9.3 % · range €3,205–3,691 · 25.8 % below the high of Mar 2, 2026",
+    "# Bitcoin power law check",
+    "Monthly close $59,540 – BELOW the floor of $68,385 (0.37 × midline $162,822). Floor broken, month 1 in a row.",
+    "Monthly closes below the floor since 2015: June 2026, November 2026.",
+    "# Crown Jewels",
+    "9 stocks · month +2.3 % equal-weighted vs S&P 500 −0.9 % (in €)",
+    "Best Mastercard +6.4 %, weakest Microsoft −4.3 % (in €)",
+    "No season review in November (first season review end of January 2027). Restart under long-runner rules on Nov 20, 2026: added Apple, removed none, warned none.",
+    "# Chronicles",
+    "Crown Jewels lump sum (since Nov 17, 2026, as of Nov 27): 1.018 vs S&P 500 0.997",
+    "Crown Jewels savings plan (€100 paid in, as of Nov 27): 1.027 per euro vs S&P savings plan 0.997",
+    "Tactical model 3 Kings (since Nov 16, 2026): 0.998 vs hold 0.950 · currently 49 % S&P 500, 51 % cash · 40 trading days to season end",
+    "Savings plan S&P 500 (€100 paid in): by rule €100.66 · always immediately €100.66",
+    "Lump sum S&P 500 (since Nov 20, 2026, value per euro): immediately 1.066 · in 12 instalments 1.006 · wait for −20 %: 1.000, not yet bought (distance to high −3.9 %)",
+    "# Market conditions",
+    "Shiller P/E 36.4 (as of Nov 20; Nov 1: 39.8)",
+    "VIX 22.0 (end of October 19.4)",
+    "Fear & Greed stocks 29, fear (end of October 26) · crypto 19, extreme fear (end of October 30)",
+    "Yield curve 10y–2y +0.19 % (end of October +0.38 %)",
+    "# Key events",
+    "Nov 18: Gold at its lowest in more than a year; markets expect a 0.25 percentage point US rate hike in December.",
+    "Nov 20: Sell-off in AI and tech stocks: S&P 500 at a seven-month low, Bitcoin briefly below $60,000 (lowest in more than two years), gold at a twelve-month low.",
+    "Nov 23: Best S&P 500 day since April 2025 (+4.7 % in €) after Jensen Huang returned as Nvidia CEO; Nvidia +31 %.",
+    "No US Federal Reserve rate meeting in November; on Oct 28 the policy rate was held at 3.75–4.00 %, next meeting in December.",
+    "Test result unchanged: buy as soon as there is money. Not investment advice."
+   ],
+   "sources": [
+    {
+     "title": "USAGOLD: Gold Breaks Below $3,800 As Fed Hike Odds Lift The Dollar",
+     "url": "https://www.usagold.com/daily-precious-metals-market-report-november-18-2026/"
+    },
+    {
+     "title": "Forbes: S&P 500 Falls To 7-Month Low As Tech And AI Concerns Fuel Sell-Off",
+     "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/11/20/sp-500-falls-to-7-month-low-as-tech-and-ai-concerns-fuel-sell-off/"
+    },
+    {
+     "title": "Bloomberg: Bitcoin Falls to More than Two-Year Low as Global Markets Sink",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-20/bitcoin-falls-to-more-than-two-year-low-as-global-markets-sink"
+    },
+    {
+     "title": "CNBC: Gold's slide deepens as AI rout, rate hike bets hurt bullion",
+     "url": "https://www.cnbc.com/2026/11/20/gold-federal-reserve-price-dollar-metals.html"
+    },
+    {
+     "title": "Yahoo Finance: Dow, S&P 500, Nasdaq post best day since April 2025 as Nvidia stock soars 31% on Jensen Huang's return",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-23-dow-sp-500-nasdaq-091118583.html"
+    },
+    {
+     "title": "Stock Analysis: Fed holds rates steady at 3.75% to 4.00% in a 10-2 vote",
+     "url": "https://stockanalysis.com/news/fed-holds-rates-steady-oct-2026/"
+    }
+   ]
+  }
+ ]
+}
