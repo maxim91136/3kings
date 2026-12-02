@@ -7,7 +7,7 @@
   "hit": 0.877,
   "hit_all": 0.808,
   "start": "1990-01-02",
-  "end": "2025-11-28",
+  "end": "2025-12-01",
   "pass": true,
   "note": "VIX über 30 als Ersatz; Angst und Gier Aktien liegt erst seit 2025 vor"
  },
@@ -61,7 +61,7 @@
  },
  "pct": {
   "vix": {
-   "p": 0.723,
+   "p": 0.593,
    "since": 1990
   },
   "cfng": {
@@ -83,5 +83,5 @@
   "D": true,
   "btc_vs_mid": -0.597
  },
- "date": "2026-12-01"
+ "date": "2026-12-02"
 }
