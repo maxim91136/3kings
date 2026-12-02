@@ -39,7 +39,7 @@ try:
 except Exception: pass
 msg = None
 if problems: msg = "🚨 <b>3Kings: Wächter</b>\n" + "\n".join("• " + p for p in problems) + "\nDie Seite zeigt so lange den letzten Stand."
-elif now.weekday() == 6 or "--test" in sys.argv: msg = "✅ <b>3Kings: Wächter</b>\nAlles läuft: Datenlauf, Kurse und News sind aktuell." + (" (Test)" if "--test" in sys.argv else "")
+elif now.weekday() == 6 or "--test" in sys.argv: msg = "🦉 <b>3Kings: Wächter</b>\nAlles läuft: Datenlauf, Kurse und News sind aktuell." + (" (Test)" if "--test" in sys.argv else "")
 print(msg or "alles ok, keine Meldung")
 tok, ids = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID", "")
 user = next((c.strip() for c in ids.split(",") if c.strip() and not c.strip().startswith("-")), None)

@@ -44,7 +44,7 @@ def _news(en, res):
     x = it[0]; key = f"{x.get('date')}|{str(x.get('headline','')).startswith('Wochenende')}"
     if st.get("news") == key or (en and not (x.get("headline_en") and x.get("lines_en"))): return
     hl, ln = _feld(x, "headline", en), _feld(x, "lines", en)
-    icon = "🔶" if x.get("move") else "👑"
+    icon = "🔶" if x.get("move") else "🃏"
     src = "\n".join(f'<a href="{esc(s["url"])}">{esc(s["title"])}</a>' for s in x.get("sources", [])[:3])
     res[("news", key)] = f"<i>{_kopf(x, en)}</i>\n{icon} <b>{esc(hl)}</b>\n\n" + "\n\n".join(esc(l) for l in ln if public(l)), src
 def _art(x, en):
