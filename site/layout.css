@@ -64,7 +64,7 @@ details.guide{margin:13px auto 0;max-width:640px}
 @media(max-width:899px){
  #app{display:flex;flex-direction:column;gap:13px}
  #app>*{order:50}
- #app>.lang,#app>.capbtn,#app>h1,#app>.sub,#app>.motto,#app>.tagcol,#app>details.guide,#app>.stamp,#app>.alert{order:1}
+ #app>.lang,#app>.capbtn,#app>h1,#app>.sub,#app>.motto,#app>.intro,#app>.tagcol,#app>details.guide,#app>.stamp,#app>.alert{order:1}
  .top,.top>.colL,.top>.colR,#glance:not([hidden]){display:contents}
  #hero{order:10}#cards{order:11}#cardnote{order:12}
  #cal{order:13}
@@ -292,3 +292,6 @@ body.nacht .saal{opacity:.9}
 .stamp.warn .eule{border-color:#E0473C;box-shadow:0 0 0 3px rgba(224,71,60,.25)}
 .stamp.warn span{color:#F08A80}
 @media(max-width:899px){#app .tagcol{margin-top:20px}#app .tagcol::before{margin-bottom:8px}#app .stamp{margin:10px auto 14px}}
+
+/* Laien-Einstieg und Grundtext ohne JavaScript 2026-12-03 */
+.intro{max-width:34em;margin:10px auto 14px;font-size:16px;line-height:1.5;color:var(--text)}
