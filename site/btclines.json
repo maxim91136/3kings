@@ -1,14 +1,14 @@
 {
  "start": "2026-11-20",
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "rows": [
   {
    "name": "Halten",
-   "fwd": 0.0219,
+   "fwd": 0.011,
    "w_now": 1.0,
-   "cagr": 0.425,
+   "cagr": 0.423,
    "mdd": 0.827,
-   "sharpe": 0.87,
+   "sharpe": 0.86,
    "switches": 0.0
   },
   {
@@ -36,7 +36,7 @@
    "cagr": 0.364,
    "mdd": 0.672,
    "sharpe": 0.84,
-   "switches": 7.0
+   "switches": 6.9
   },
   {
    "name": "Linie 300",
