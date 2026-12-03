@@ -654,3 +654,6 @@ The Monday edition (Sunday to Monday, bitcoin only) was labelled "Weekend …" a
 
 ## 2026-11-25: Traffic-light history counts trading days
 The line under the history said "Today … recorded since Nov 20, 3 days" although more calendar days had passed. The history has one entry per US trading day (date of the latest S&P 500 close); weekends and holidays are skipped. The display now says "per trading day", names the date of the latest entry instead of "today" and counts "trading days". Display only, no rules or data changed.
+
+## 2026-12-03: Clarification on the floor (wording only, no calculation rule changed)
+Reason: the November 2026 monthly close is below the floor, and different providers draw their floor in different places. Clarification on the page: the line is our own definition (since Nov 21, 2026). "Broken" only means: monthly close below it, not: model refuted. The line, the month-end check and the consequence (information only, buy rule untouched) stay as set on Nov 21, 2026. We do not give a verdict on whether the model is refuted.
