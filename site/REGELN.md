@@ -654,3 +654,6 @@ Die Montagsausgabe (Sonntag bis Montag, nur Bitcoin) hieß „Wochenende …", o
 
 ## 2026-11-25: Verlauf der Ampel zählt Börsentage
 Die Zeile unter dem Verlauf sagte „Heute … Aufzeichnung seit 20.11., 3 Tage", obwohl seitdem mehr Kalendertage vergangen waren. Der Verlauf hat je US-Börsentag einen Eintrag (Datum des letzten S&P-500-Schlusses); Wochenenden und Feiertage entfallen. Die Anzeige sagt jetzt „Je Börsentag", nennt das Datum des letzten Eintrags statt „Heute" und zählt „Börsentage". Nur Anzeige, keine Regeln und Daten geändert.
+
+## 2026-12-03: Klarstellung zur Untergrenze (nur Wortlaut, keine Rechenregel geändert)
+Auslöser: Der Monatsschluss 11.2026 liegt unter der Untergrenze, und verschiedene Anbieter ziehen ihre Untergrenze an anderer Stelle. Klarstellung auf der Seite: Die Linie ist unsere eigene Festlegung (seit 21.11.2026). „Gebrochen“ heißt nur: Monatsschluss darunter, nicht: Modell widerlegt. Linie, Prüfung am Monatsschluss und Folge (nur Information, Kaufregel unberührt) bleiben wie am 21.11.2026 festgelegt. Eine Bewertung, ob das Modell damit widerlegt ist, geben wir nicht ab.
