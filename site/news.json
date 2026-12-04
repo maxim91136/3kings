@@ -1,6 +1,46 @@
 {
  "items": [
   {
+   "date": "2026-12-03",
+   "published": "04.12., 06:44 Uhr",
+   "published_en": "Dec 4, 6:44 AM CET",
+   "move": true,
+   "headline": "Bitcoin −10,3 % auf 48.647 €: Warnung vor Risiken für die Verschlüsselung",
+   "headline_en": "Bitcoin −10.3 % to €48,647: warning about risks to encryption",
+   "lines": [
+    "S&P 500 7.406 Pkt. (+0,2 % in €) · Bitcoin 48.647 € (−10,3 %) · Gold 3.477 € je Unze (+2,3 %)",
+    "Chronik: Kronjuwelen 1,018 · S&P 500 1,022 (Einmalanlage, in €, seit 17.11.2026)",
+    "Bitcoin fiel um 10,3 % auf 48.647 € und erreichte zeitweise den tiefsten Stand seit August 2024. Auslöser war eine Anweisung des US-Geheimdienstes NSA, wegen neuer Erkenntnisse von KI-Firmen schneller auf Verschlüsselung umzustellen, die auch gegen künftige Quantencomputer sicher ist; große Technologiekonzerne unterstützten die Warnung. Das weckte Sorgen um die Sicherheit von Bitcoin, obwohl Bitcoin in den Mitteilungen nicht genannt wurde; zusätzlich belasteten ein starker Dollar und Spekulationen über eine Zinserhöhung der US-Notenbank.",
+    "Der S&P 500 schloss fast unverändert bei 7.406 Punkten (+0,2 % in €). Die Kurse schwankten, während der Chef von Nvidia vor dem US-Senat befragt wurde; Aktien von Sicherheitsfirmen wie Cloudflare stiegen kräftig, Krypto-Aktien fielen.",
+    "Gold stieg um 2,3 % auf 3.477 € je Unze und setzte die Erholung nach den Verlusten im November fort. Gestützt wurde der Preis durch wieder steigende Nachfrage von Anlegern, Spannungen nach einer gemeldeten Tanker-Explosion in der Straße von Hormus und gemischte Daten vom US-Arbeitsmarkt."
+   ],
+   "lines_en": [
+    "S&P 500 7,406 pts (+0.2 % in €) · Bitcoin €48,647 (−10.3 %) · Gold €3,477 per ounce (+2.3 %)",
+    "Chronicle: Crown Jewels 1.018 · S&P 500 1.022 (lump sum, in €, since Nov 17, 2026)",
+    "Bitcoin fell 10.3 % to €48,647, briefly reaching its lowest level since August 2024. The trigger was an instruction from the US National Security Agency to speed up the switch to encryption that is safe even against future quantum computers, after AI companies reported new findings; major technology companies backed the warning. This raised concerns about Bitcoin's security, although Bitcoin was not named in the statements; a strong dollar and speculation about a US Federal Reserve rate hike added pressure.",
+    "The S&P 500 closed almost unchanged at 7,406 points (+0.2 % in €). Prices swung as Nvidia's chief executive was questioned by the US Senate; shares of security firms such as Cloudflare rose sharply, while crypto stocks fell.",
+    "Gold rose 2.3 % to €3,477 per ounce, extending its recovery after November's losses. The price was supported by renewed investor demand, tensions after a reported tanker explosion in the Strait of Hormuz, and mixed US labor market data."
+   ],
+   "sources": [
+    {
+     "title": "Yahoo Finance: Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm",
+     "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html"
+    },
+    {
+     "title": "CoinDesk: Bitcoin below $57,000 as Fed rate hike talk returns",
+     "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
+    },
+    {
+     "title": "AP via Yahoo Finance: How major US stock indexes fared Thursday 12/3/2026",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html"
+    },
+    {
+     "title": "Kitco: Gold and silver rally as weak services hiring offsets resilient U.S. growth",
+     "url": "https://www.kitco.com/news/article/2026-12-03/gold-and-silver-rally-weak-services-hiring-offsets-resilient-us-growth"
+    }
+   ]
+  },
+  {
    "date": "2026-12-02",
    "published": "03.12., 06:44 Uhr",
    "published_en": "Dec 3, 6:44 AM CET",
