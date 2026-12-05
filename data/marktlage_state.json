@@ -7,14 +7,12 @@
   "cpi_ez": "r",
   "fng": "y",
   "cfng": "r",
-  "vix": "g",
+  "vix": "y",
   "cape": "r",
   "buffett": "r",
   "curve": "y"
  },
- "pend": {
-  "vix": "y"
- },
+ "pend": {},
  "daily_date": "2026-12-04",
  "pl_below": true,
  "pl_m": "2026-11"
