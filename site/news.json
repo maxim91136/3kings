@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "date": "2026-12-04",
+   "published": "05.12., 06:46 Uhr",
+   "published_en": "Dec 5, 6:46 AM CET",
+   "move": true,
+   "headline": "Bitcoin −13,6 % auf 42.026 €: Sorgen um Verschlüsselung und Zwangsverkäufe",
+   "headline_en": "Bitcoin −13.6 % to €42,026: encryption worries and forced selling",
+   "lines": [
+    "S&P 500 7.297 Pkt. (−1,2 % in €) · Bitcoin 42.026 € (−13,6 %) · Gold 3.499 € je Unze (+1,5 %)",
+    "Chronik: Kronjuwelen 1,018 · S&P 500 1,022 (Einmalanlage, in €, seit 17.11.2026)",
+    "Bitcoin fiel um 13,6 % auf 42.026 € und lag zeitweise erstmals seit rund zwei Jahren unter 50.000 Dollar; vom Rekordhoch ist der Kurs rund 60 % entfernt. Weiter belasteten Sorgen, Fortschritte bei künstlicher Intelligenz könnten die Verschlüsselung von Bitcoin gefährden, nachdem die NSA zur Umstellung auf quantensichere Verfahren gedrängt hatte; ein solcher Angriff ist bisher nur theoretisch. Verstärkt wurde der Rückgang durch automatische Zwangsverkäufe bei Anlegern, die mit geliehenem Geld auf steigende Kurse gesetzt hatten.",
+    "Der S&P 500 schloss mit 7.297 Punkten 1,5 % tiefer (−1,2 % in €). Belastet haben ein Bericht, wonach OpenAI seine Umsatzziele deutlich verfehlt, ein Kurssturz der Nvidia-Aktie um 7,8 % sowie ein unerwartet schwacher US-Arbeitsmarktbericht: Im November gingen 6.000 Stellen verloren, erwartet war ein Plus von rund 90.000.",
+    "Gold stieg um 1,5 % auf 3.499 € je Unze. Nach anfänglichen Verlusten drehte der Preis ins Plus, weil die schwachen Arbeitsmarktdaten die Renditen von US-Staatsanleihen und den Dollar drückten."
+   ],
+   "lines_en": [
+    "S&P 500 7,297 pts (−1.2 % in €) · Bitcoin €42,026 (−13.6 %) · Gold €3,499 per ounce (+1.5 %)",
+    "Chronicle: Crown Jewels 1.018 · S&P 500 1.022 (lump sum, in €, since Nov 17, 2026)",
+    "Bitcoin fell 13.6 % to €42,026, dropping below 50,000 dollars for the first time in about two years; it is now roughly 60 % below its record high. Worries continued that advances in artificial intelligence could threaten Bitcoin's encryption, after the NSA urged a switch to quantum-safe methods; such an attack remains theoretical so far. The decline was amplified by automatic forced sales among investors who had bet on rising prices with borrowed money.",
+    "The S&P 500 closed 1.5 % lower at 7,297 points (−1.2 % in €). It was weighed down by a report that OpenAI is falling well short of its revenue targets, a 7.8 % drop in Nvidia shares and an unexpectedly weak US jobs report: 6,000 jobs were lost in November, against an expected gain of about 90,000.",
+    "Gold rose 1.5 % to €3,499 per ounce. After early losses the price turned higher as the weak jobs data pushed down US government bond yields and the dollar."
+   ],
+   "sources": [
+    {
+     "title": "CoinDesk: Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+     "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
+    },
+    {
+     "title": "Yahoo Finance: Stock market today, Friday, December 4",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    },
+    {
+     "title": "Kitco: Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals",
+     "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "published": "04.12., 06:44 Uhr",
    "published_en": "Dec 4, 6:44 AM CET",
