@@ -295,3 +295,9 @@ body.nacht .saal{opacity:.9}
 
 /* Laien-Einstieg und Grundtext ohne JavaScript 2026-12-03 */
 .intro{max-width:34em;margin:10px auto 14px;font-size:16px;line-height:1.5;color:var(--text)}
+
+/* Lesbarkeit: kurze Absätze, begrenzte Zeilenlänge, ruhiger Zeilenabstand (js/lesen.js gliedert die langen Texte) */
+.lesen{max-width:70ch;line-height:1.65}
+.lesen .pp{display:block;margin:0 0 .7em}
+.lesen .pp:last-child{margin-bottom:0}
+.lesen .lbl{color:#EFE9F6;font-weight:700}

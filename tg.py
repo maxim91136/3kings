@@ -37,6 +37,10 @@ def _kopf(x, en):
     weekend = str(x.get("headline", "")).startswith("Wochenende")
     if en: return f"📜 Court Report · {'Bitcoin weekend' if weekend else 'Trading day'} {wd}, {dt.strftime('%b')} {dt.day}, {dt.year}"
     return f"📜 Hofbericht · {'Bitcoin am Wochenende' if weekend else 'Börsentag'} {wd}, {dt:%d.%m.%Y}"
+def _zeilen(l):
+    """Marktzeile mit mehreren Werten (a · b · c) wird untereinander gesetzt, damit sie in Telegram lesbar bleibt."""
+    teile = str(l).split(" · ")
+    return "\n".join(esc(t) for t in teile) if len(teile) >= 3 else esc(l)
 def _news(en, res):
     if not os.path.exists("site/news.json"): return
     it = json.load(open("site/news.json")).get("items", [])
@@ -46,7 +50,7 @@ def _news(en, res):
     hl, ln = _feld(x, "headline", en), _feld(x, "lines", en)
     icon = "🔶" if x.get("move") else "🃏"
     src = "\n".join(f'<a href="{esc(s["url"])}">{esc(s["title"])}</a>' for s in x.get("sources", [])[:3])
-    res[("news", key)] = f"<i>{_kopf(x, en)}</i>\n{icon} <b>{esc(hl)}</b>\n\n" + "\n\n".join(esc(l) for l in ln if public(l)), src
+    res[("news", key)] = f"<i>{_kopf(x, en)}</i>\n{icon} <b>{esc(hl)}</b>\n\n" + "\n\n".join(_zeilen(l) for l in ln if public(l)), src
 def _art(x, en):
     if en: return "Annual report" if x.get("type") == "year" else "Monthly report"
     return "Jahresbericht" if x.get("type") == "year" else "Monatsbericht"
