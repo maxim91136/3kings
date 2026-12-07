@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "date": "2026-12-07",
+   "published": "07.12., 06:49 Uhr",
+   "published_en": "Dec 7, 6:49 AM CET",
+   "move": true,
+   "headline": "Wochenende: Bitcoin +8,1 % auf 43.946 €: Entwarnung von KI-Firmen zur Verschlüsselung",
+   "headline_en": "Weekend: Bitcoin +8.1 % to €43,946: AI companies ease encryption fears",
+   "lines": [
+    "Bitcoin 43.946 € (+8,1 % in 24 h, Stand 06:44 Uhr)",
+    "Bitcoin erholte sich nach dem tiefsten Stand seit Anfang 2024 am Samstag. Die KI-Firmen Anthropic und OpenAI erklärten, die zuletzt bekannt gewordenen Schwachstellen in Verschlüsselungsverfahren seien keine unmittelbare Gefahr für die Öffentlichkeit; das dämpfte die Sorgen um die Sicherheit von Bitcoin. Verstärkt wurde der Anstieg durch automatische Zwangskäufe bei Anlegern, die auf fallende Kurse gesetzt hatten. Am Mittwoch entscheidet die US-Notenbank über die Zinsen; erwartet wird eine Erhöhung."
+   ],
+   "lines_en": [
+    "Bitcoin €43,946 (+8.1 % in 24 h, as of 6:44 AM CET)",
+    "Bitcoin recovered after hitting its lowest level since early 2024 on Saturday. AI companies Anthropic and OpenAI said the recently reported weaknesses in encryption methods are not an immediate threat to the public, easing concerns about Bitcoin's security. The rise was amplified by automatic forced purchases among investors who had bet on falling prices. The US Federal Reserve announces its interest rate decision on Wednesday; a hike is expected."
+   ],
+   "sources": [
+    {
+     "title": "CoinMarketCap: BTC to EUR",
+     "url": "https://coinmarketcap.com/currencies/bitcoin/btc/eur/"
+    },
+    {
+     "title": "Bitcoin Magazine: Bitcoin price rebounds above $47,000 a day after flirting with $40,000",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000"
+    },
+    {
+     "title": "The Motley Fool: Crypto market today, Dec. 6: Crypto rally as OpenAI and Anthropic calm crypto security fears",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/06/crypto-market-today-dec-6-crypto-rally-as-openai-and-anthropic-calm-crypto-security-fears/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-06",
    "published": "06.12., 06:49 Uhr",
    "published_en": "Dec 6, 6:49 AM CET",
