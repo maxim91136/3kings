@@ -657,3 +657,6 @@ The line under the history said "Today … recorded since Nov 20, 3 days" althou
 
 ## 2026-12-03: Clarification on the floor (wording only, no calculation rule changed)
 Reason: the November 2026 monthly close is below the floor, and different providers draw their floor in different places. Clarification on the page: the line is our own definition (since Nov 21, 2026). "Broken" only means: monthly close below it, not: model refuted. The line, the month-end check and the consequence (information only, buy rule untouched) stay as set on Nov 21, 2026. We do not give a verdict on whether the model is refuted.
+
+## 2026-12-07: Page split into three tabs (presentation only, no rules, data or texts changed)
+Reason: the page was overloaded (about 6,600 px on a phone, 62 collapsible sections). The home page now has three tabs: Today (Buy, three cards, crown-jewels experiment, review calendar, court report), Market & evidence (market overview with traffic light and tiles, calculator, Bitcoin power law, reports, questions and answers) and Case files. Order and content inside the tabs stay; links to a section open the matching tab. Also: long texts are split into short paragraphs (readability), and the owl checks data freshness with the watchdog's weekday logic (Sun to Tue up to 80 hours pause, otherwise 36 hours).
