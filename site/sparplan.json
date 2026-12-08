@@ -1,10 +1,10 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-07",
  "currency": "EUR",
- "dd_ath": -0.0343,
+ "dd_ath": -0.0443,
  "others": {
-  "BTC": -0.6054,
-  "GLD": -0.2301
+  "BTC": -0.5888,
+  "GLD": -0.2319
  },
  "signal": "kaufen",
  "regel_signal": "kaufen",
@@ -12,12 +12,12 @@
  "start": "2026-11-17",
  "plans": {
   "regel": {
-   "value": 201.11,
+   "value": 199.02,
    "cash": 0.0,
    "paid": 200.0
   },
   "sofort": {
-   "value": 200.26,
+   "value": 198.19,
    "cash": 0.0,
    "paid": 200.0
   }
@@ -99,6 +99,12 @@
    "date": "2026-12-04",
    "regel": 201.11,
    "sofort": 200.26,
+   "paid": 200.0
+  },
+  {
+   "date": "2026-12-07",
+   "regel": 199.02,
+   "sofort": 198.19,
    "paid": 200.0
   }
  ]

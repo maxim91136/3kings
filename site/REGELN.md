@@ -657,3 +657,6 @@ Die Zeile unter dem Verlauf sagte „Heute … Aufzeichnung seit 20.11., 3 Tage"
 
 ## 2026-12-03: Klarstellung zur Untergrenze (nur Wortlaut, keine Rechenregel geändert)
 Auslöser: Der Monatsschluss 11.2026 liegt unter der Untergrenze, und verschiedene Anbieter ziehen ihre Untergrenze an anderer Stelle. Klarstellung auf der Seite: Die Linie ist unsere eigene Festlegung (seit 21.11.2026). „Gebrochen“ heißt nur: Monatsschluss darunter, nicht: Modell widerlegt. Linie, Prüfung am Monatsschluss und Folge (nur Information, Kaufregel unberührt) bleiben wie am 21.11.2026 festgelegt. Eine Bewertung, ob das Modell damit widerlegt ist, geben wir nicht ab.
+
+## 2026-12-07: Seite in drei Registerkarten (nur Darstellung, keine Regeln, Daten oder Texte geändert)
+Anlass: Die Seite war überladen (Handy rund 6.600 px, 62 aufklappbare Bereiche). Die Startseite zeigt jetzt drei Reiter: Heute (Kaufen, drei Karten, Kronjuwelen-Experiment, Prüfkalender, Hofbericht), Markt & Belege (Marktlage mit Ampel und Kacheln, Rechner, Bitcoin Power Law, Berichte, Fragen und Antworten) und Kron-Akten. Reihenfolge und Inhalt innerhalb der Reiter bleiben, Sprünge per Link öffnen den passenden Reiter. Dazu: lange Texte werden in kurze Absätze gegliedert (Lesbarkeit), die Eule prüft die Frische der Daten mit der Wochentagslogik des Wächters (So bis Di bis 80 Stunden Pause, sonst 36 Stunden).
