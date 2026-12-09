@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T05:44:18Z",
+ "generated_at": "2026-12-09T11:53:47Z",
  "data_date": "2026-12-08",
  "players": {
   "BTC": {
@@ -7,10 +7,10 @@
    "strat_weight": 0.0,
    "alloc": 0.2806,
    "target": 0.0,
-   "price": 43499.19043238271,
+   "price": 43495.18903504738,
    "line_n": 100,
-   "vs_line": -0.3224,
-   "dd_high": -0.4776,
+   "vs_line": -0.3225,
+   "dd_high": -0.4777,
    "dd_ath": -0.5916
   },
   "SPY": {
@@ -18,22 +18,22 @@
    "strat_weight": 1.0,
    "alloc": 0.4914,
    "target": 0.4914,
-   "price": 666.3845308187673,
+   "price": 666.3232315334377,
    "line_n": 200,
-   "vs_line": 0.0414,
-   "dd_high": -0.0442,
-   "dd_ath": -0.0442
+   "vs_line": 0.0413,
+   "dd_high": -0.0443,
+   "dd_ath": -0.0443
   },
   "GLD": {
    "champion": "Trend SMA200",
    "strat_weight": 0.0,
    "alloc": 0.228,
    "target": 0.0,
-   "price": 317.0285050597976,
+   "price": 316.99934228681815,
    "line_n": 200,
    "vs_line": -0.0882,
-   "dd_high": -0.2392,
-   "dd_ath": -0.2392
+   "dd_high": -0.2393,
+   "dd_ath": -0.2393
   }
  },
  "season": {
