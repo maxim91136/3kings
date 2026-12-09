@@ -1,6 +1,23 @@
 {
  "items": [
   {
+   "date": "2026-12-08",
+   "published": "09.12., 06:46 Uhr",
+   "published_en": "Dec 9, 6:46 AM CET",
+   "move": false,
+   "headline": "Keine größeren Bewegungen",
+   "headline_en": "No major moves",
+   "lines": [
+    "S&P 500 7.257 Pkt. (0,0 % in €) · Bitcoin 43.495 € (−0,7 %) · Gold 3.493 € je Unze (−1,0 %)",
+    "Chronik: Kronjuwelen 1,022 · S&P 500 1,001 (Einmalanlage, in €, seit 17.11.2026)"
+   ],
+   "lines_en": [
+    "S&P 500 7,257 pts (0.0 % in €) · Bitcoin €43,495 (−0.7 %) · Gold €3,493 per ounce (−1.0 %)",
+    "Chronicle: Crown Jewels 1.022 · S&P 500 1.001 (lump sum, in €, since Nov 17, 2026)"
+   ],
+   "sources": []
+  },
+  {
    "date": "2026-12-07",
    "published": "08.12., 06:45 Uhr",
    "published_en": "Dec 8, 6:45 AM CET",
