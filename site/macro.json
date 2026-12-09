@@ -1,22 +1,22 @@
 {
  "oil": {
-  "date": "2026-12-08",
-  "usd": 89.8,
-  "eur": 82.61,
-  "chg1m": -0.0566,
-  "chg1y": 0.5388
+  "date": "2026-12-09",
+  "usd": 88.41,
+  "eur": 81.37,
+  "chg1m": -0.0202,
+  "chg1y": 0.5293
  },
  "us10y": {
   "date": "2026-12-08",
-  "value": 4.98,
-  "chg1m": 0.12,
-  "chg1y": 0.81
+  "value": 5.0,
+  "chg1m": 0.14,
+  "chg1y": 0.83
  },
  "eurusd": {
-  "date": "2026-12-08",
-  "value": 1.087,
-  "chg1m": -0.0319,
-  "chg1y": -0.0662
+  "date": "2026-12-09",
+  "value": 1.0865,
+  "chg1m": -0.0253,
+  "chg1y": -0.0667
  },
  "cpi_us": {
   "month": "2026-09",
@@ -35,6 +35,6 @@
   "stale": true
  },
  "errors": {
-  "ecb": "The read operation timed out"
+  "ecb": "HTTP Error 503: Service Temporarily Unavailable"
  }
 }
