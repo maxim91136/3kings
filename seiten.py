@@ -108,7 +108,7 @@ T = {
 T["de"]["css"] = "/seite.css"
 NM = {"de": {"BTC": "Bitcoin", "SPY": "S&amp;P 500 (SPY)", "GLD": "Gold (GLD)"},
       "en": {"BTC": "Bitcoin", "SPY": "S&amp;P 500 (SPY)", "GLD": "Gold (GLD)"}}
-KOPF = ('<!DOCTYPE html>\n<html lang="{html}"><head><meta name="tdm-reservation" content="1"><meta charset="utf-8">\n'
+KOPF = ('<!DOCTYPE html>\n<html lang="{html}"><head><meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
         '<meta name="robots" content="index,follow"><meta name="theme-color" content="#120D17">'
         '<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml">'

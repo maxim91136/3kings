@@ -1,12 +1,7 @@
 # CLAUDE.md – 3Kings
 
-Dieses Repo ist öffentlich. Keine Schlüssel, nichts Privates, keine internen Inhalte hier ablegen.
+Dieses Repo ist öffentlich. Keine Schlüssel, Zugangsdaten oder Privates hier ablegen.
 
-## Zu Sitzungsbeginn
+Vor der Arbeit: `git fetch` und auf den neuesten Stand von `main` gehen.
 
-- `git fetch` und auf den neuesten Stand von `main` gehen. Nur `main` zählt; alte Branches nicht als aktuellen Stand lesen.
-- Die internen Arbeitsregeln dieses Projekts stehen im privaten Repo `maxim91136/dreierlabs` unter `post/projekte/3kings.md`. Vor jeder Änderung lesen; sie gelten zusätzlich.
-
-## Projekt
-
-Siehe README.md, REGELN.md und SICHERHEIT.md. Tests: `python3 -m unittest discover -s tests`.
+Tests: `python3 -m unittest discover -s tests`.
