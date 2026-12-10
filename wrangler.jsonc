@@ -3,5 +3,6 @@
   "compatibility_date": "2026-11-01",
   "workers_dev": true,
   "preview_urls": false,
-  "assets": { "directory": "./site" }
+  "assets": { "directory": "./site" },
+  "previews": {}
 }
