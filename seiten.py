@@ -3,7 +3,6 @@
 Die Zahlen kommen direkt aus accumulate.py (Daten data/prices.csv), nichts ist von Hand eingetragen.
 Aufruf: python3 seiten.py   (Test: tests/test_seiten.py prüft, dass die Dateien zum Rechenstand passen)
 """
-import os
 import sys
 from pathlib import Path
 
