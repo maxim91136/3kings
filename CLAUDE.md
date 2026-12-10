@@ -5,8 +5,8 @@ Dieses Repo ist öffentlich. Keine Schlüssel, nichts Privates, keine internen I
 ## Zu Sitzungsbeginn
 
 - `git fetch` und auf den neuesten Stand von `main` gehen. Nur `main` zählt; alte Branches nicht als aktuellen Stand lesen.
-- Die internen Arbeitsregeln dieses Projekts stehen im privaten Repo `maxim91136/dreierlabs` unter `post/projekte/3kings.md`. Vor jeder Änderung lesen; sie gelten zusätzlich.
+- Weitere Arbeitsregeln gelten außerhalb dieses Repos; hier steht nichts davon.
 
 ## Projekt
 
-Siehe README.md, REGELN.md und SICHERHEIT.md. Tests: `python3 -m unittest discover -s tests`.
+Siehe README.md, REGELN.md und SICHERHEIT.md. Tests: `python3 -m unittest discover -s tests`. Lizenz: siehe LICENSE.

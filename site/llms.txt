@@ -1,0 +1,15 @@
+# 3Kings
+
+> Der Langzeitmarktmonitor: zeigt täglich, wie es dem S&P 500, Bitcoin und Gold geht, und prüft Anlageregeln an Jahrzehnten alter Kurse. Ein Experiment, keine Anlageberatung. / The long-term market monitor: shows daily how the S&P 500, Bitcoin and gold are doing and tests investing rules against decades of past prices. An experiment, not investment advice.
+
+Texte und Grafiken stehen unter CC BY 4.0, Code unter MIT. Kursdaten stammen von Dritten. Alle Angaben mit Stand; Rückblicke sind keine Prognose.
+
+## Seiten
+- [Einmalanlage oder Nachkaufen? Rückblick-Test](https://3kings.dev/nachkaufen.html): Bitcoin, S&P 500, Gold, drei Jahre Frist, mit Grenzen
+- [Lump sum or buy more later? (English)](https://3kings.dev/en/dip-buying.html)
+- [English overview](https://3kings.dev/en/)
+- [Startseite: Signale, Charts, Marktlage](https://3kings.dev/)
+- [Regelbuch](https://3kings.dev/regeln.html): was heute gilt
+- [Protokoll](https://3kings.dev/protokoll.html): jede Entscheidung, jeder Test, jede Änderung mit Datum
+- [Archiv](https://3kings.dev/archiv.html): tägliche Berichte
+- [Feed „Was ist neu“](https://3kings.dev/feed.xml)

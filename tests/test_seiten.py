@@ -47,6 +47,20 @@ class Seiten(unittest.TestCase):
             r = self.d["spieler"][nm]["rows"]
             self.assertTrue(r["C"][0] < r["A"][0] and r["D"][0] < r["A"][0], f"{nm}: Text zu Sparplan prüfen")
 
+    def test_offen_fuer_ki_und_lizenz(self):
+        robots = (SITE / "robots.txt").read_text(encoding="utf-8")
+        self.assertNotIn("Disallow: /", robots)
+        self.assertTrue((SITE / "llms.txt").exists())
+        heads = (SITE / "_headers").read_text(encoding="utf-8")
+        self.assertNotIn("noai", heads)
+        self.assertNotIn("tdm-reservation", heads)
+        for f in SITE.glob("**/*.html"):
+            self.assertNotIn("tdm-reservation", f.read_text(encoding="utf-8"), f.name)
+        lic = (ROOT / "LICENSE").read_text(encoding="utf-8")
+        self.assertIn("MIT", lic)
+        self.assertIn("CC BY 4.0", lic)
+        self.assertNotIn("dreierlabs", (ROOT / "CLAUDE.md").read_text(encoding="utf-8"))
+
     def test_sitemap_nennt_die_seiten(self):
         sm = (SITE / "sitemap.xml").read_text(encoding="utf-8")
         for u in ("nachkaufen.html", "en/", "en/dip-buying.html"):
