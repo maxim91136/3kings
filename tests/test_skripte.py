@@ -10,6 +10,8 @@ Ohne numpy wird das Modul übersprungen (die Rechenskripte brauchen numpy).
 """
 import contextlib
 import copy
+import datetime
+import json
 import hashlib
 import io
 import os
@@ -47,7 +49,7 @@ VOLATIL = {"site/fragen.json", "site/heartbeat.json", "site/macro.json", "site/w
            "data/elite_neustart.json", "data/elite_retro.json"}
 
 
-ARGUMENTE = {"lookup.py": ["SPY"]}
+ARGUMENTE = {"lookup.py": ["SPY"], "tg.py": ["test"]}
 SCHREIBT_NEBEN_DATEI = {"feed.py", "seiten.py"}
 
 
@@ -83,6 +85,17 @@ def _kurse_testdaten(sym):
     return {t: float(k) for t, k in zip(tage, kurs, strict=True)}
 
 
+def _abruf_testdaten(adresse, *_a, **_k):
+    """Ersetzt fetch_prices.get: Yahoo-Chart-Antworten aus den festen Testkursen, alles andere ist nicht erreichbar."""
+    if "finance.yahoo.com/v8/finance/chart/" not in adresse:
+        raise OSError("netz gesperrt")
+    reihe = _kurse_testdaten(adresse.split("chart/")[1].split("?")[0])
+    stempel = [int(datetime.datetime.fromisoformat(t + "T12:00:00+00:00").timestamp()) for t in reihe]
+    preise = list(reihe.values())
+    return json.dumps({"chart": {"result": [{"timestamp": stempel, "events": {"dividends": {}},
+                                             "indicators": {"quote": [{"close": preise}], "adjclose": [{"adjclose": preise}]}}]}})
+
+
 def _mitglieder_testdaten():
     """Kleine feste Liste statt der Wikipedia-Tabelle."""
     return [dict(sym=s, name=s + " Inc.", sector=sek, sub=sub) for s, sek, sub in (
@@ -93,6 +106,9 @@ def _mitglieder_testdaten():
 
 class _Basis(unittest.TestCase):
     mit_testdaten = False
+    nur = None          # nur diese Skripte laufen lassen
+    umgebung = {}       # Umgebungsvariablen für den Lauf
+    netz_antwort = None  # feste Antwort für netz.oeffne (JSON-Text), sonst bleibt das Netz gesperrt
 
     @classmethod
     def setUpClass(cls):
@@ -104,7 +120,7 @@ class _Basis(unittest.TestCase):
         cls.ergebnis = {}
         sys.path[:0] = [str(ROOT), str(ROOT / "core")]
         for name in SKRIPTE:
-            if cls.mit_testdaten and name in OFFLINE:
+            if (cls.mit_testdaten and name in OFFLINE) or (cls.nur and name not in cls.nur):
                 continue
             cls.ergebnis[name] = cls._lauf(name)
 
@@ -134,8 +150,14 @@ class _Basis(unittest.TestCase):
         if cls.mit_testdaten:
             import fetch_prices
             import universe
-            alt_netz = (fetch_prices.yahoo, universe.sp500)
-            fetch_prices.yahoo, universe.sp500 = _kurse_testdaten, _mitglieder_testdaten
+            alt_netz = (fetch_prices.yahoo, universe.sp500, fetch_prices.get)
+            fetch_prices.yahoo, universe.sp500, fetch_prices.get = _kurse_testdaten, _mitglieder_testdaten, _abruf_testdaten
+        alt_env = {k: os.environ.get(k) for k in cls.umgebung}
+        os.environ.update(cls.umgebung)
+        if cls.netz_antwort is not None:
+            import netz
+            alt_oeffne = netz.oeffne
+            netz.oeffne = lambda *_a, **_k: io.BytesIO(cls.netz_antwort.encode())
         try:
             with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
                 exec(code, glob)  # nosec B102 - eigener Code des Repos, Netz gesperrt, Kopie der Daten
@@ -146,8 +168,15 @@ class _Basis(unittest.TestCase):
         finally:
             socket.socket.connect, socket.getaddrinfo, time.sleep, sys.argv = alt
             os.chdir(cls.alt_cwd)
+            for k, v in alt_env.items():
+                if v is None:
+                    os.environ.pop(k, None)
+                else:
+                    os.environ[k] = v
+            if cls.netz_antwort is not None:
+                netz.oeffne = alt_oeffne
             if cls.mit_testdaten:
-                fetch_prices.yahoo, universe.sp500 = alt_netz
+                fetch_prices.yahoo, universe.sp500, fetch_prices.get = alt_netz
             _kern_zurueck(kern)
             for rel in VOLATIL:  # die nächsten Skripte rechnen wieder mit dem Stand aus dem Repo
                 shutil.copyfile(ROOT / rel, Path(cls.tmp) / rel)
@@ -198,6 +227,16 @@ class SkripteMitTestdaten(_Basis):
             with self.subTest(skript=name):
                 f = self.ergebnis[name]
                 self.assertNotIsInstance(f, (SyntaxError, ImportError, AttributeError, TypeError, KeyError, IndexError), repr(f))
+
+
+class Telegram(_Basis):
+    """tg.py im Testmodus: Nachrichten werden gebaut und an eine feste Antwort statt an Telegram „gesendet“ (keine echten Zugangsdaten)."""
+    nur = {"tg.py"}
+    umgebung = {"TELEGRAM_BOT_TOKEN": "test", "TELEGRAM_CHAT_ID": "1", "TG_LANG": "both"}
+    netz_antwort = '{"ok": true, "result": []}'
+
+    def test_laeuft_im_testmodus_durch(self):
+        self.assertIsNone(self.ergebnis["tg.py"], repr(self.ergebnis["tg.py"]))
 
 
 if __name__ == "__main__":
