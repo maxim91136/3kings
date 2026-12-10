@@ -1,0 +1,243 @@
+"""Die Rechen- und Abrufskripte im Hauptordner laufen offline auf dem festgeschriebenen Stand und ändern nichts, was nicht aus den Daten folgt.
+
+Jedes Skript läuft mit gesperrtem Netz in einer Kopie von data/ und site/ (das echte Repo bleibt unberührt, das wird geprüft).
+Danach gilt:
+- Skripte, die ohne Netz auskommen, laufen ohne Fehler durch.
+- Skripte, die Daten abrufen, scheitern ohne Netz sauber und lassen die alten Daten unverändert (das versprechen ihre Meldungen).
+- Alle Dateien, die aus den Daten folgen, stimmen nach dem Lauf mit dem eingecheckten Stand überein (Rechnung reproduzierbar).
+  Ausgenommen sind Dateien, die von der Uhrzeit oder von Live-Quellen abhängen (VOLATIL).
+Ohne numpy wird das Modul übersprungen (die Rechenskripte brauchen numpy).
+"""
+import contextlib
+import copy
+import datetime
+import json
+import hashlib
+import io
+import os
+import random
+import shutil
+import socket
+import sys
+import tempfile
+import time
+import zlib
+import unittest
+from pathlib import Path
+
+try:
+    import numpy
+except ImportError as e:  # pragma: no cover
+    raise unittest.SkipTest("numpy fehlt, Rechenskripte nicht prüfbar") from e
+
+ROOT = Path(__file__).resolve().parent.parent
+SKRIPTE = sorted(p.name for p in ROOT.glob("*.py") if not p.name.startswith("test_"))
+
+# Laufen ohne Netz durch. Alles andere ruft Daten ab und muss ohne Netz sauber scheitern.
+OFFLINE = {
+    "accumulate.py", "admit.py", "archive_news.py", "assets.py", "ath.py", "auswertung.py", "barometer.py", "btclines.py",
+    "calendar_.py", "einmal.py", "elite_neustart.py", "eliteretro.py", "fetch_candidates.py", "elite_review.py", "elite_steady.py", "elitecheck.py", "elitescreen.py", "erholung.py",
+    "eurtest.py", "feed.py", "fragen.py", "fragen10.py", "fragen2.py", "fragen3.py", "fragen4.py", "fragen5.py", "fragen6.py",
+    "fragen7.py", "fragen8.py", "fragen9.py", "fragenbasis.py", "fragenbasis2.py", "fragenbasis8.py", "fragenbasis9.py",
+    "fundamentals.py", "goldtest.py", "goldvs.py", "heartbeat.py", "horizon.py", "horizonlong.py", "indicators.py",
+    "longchart.py", "longtest.py", "macro.py", "marktlage.py", "netz.py", "powerlaw.py", "review.py", "run_dip.py",
+    "run_sma100.py", "scout.py", "seiten.py", "sparplan.py", "staged.py", "strength.py", "thesen.py", "tilt.py",
+    "totalreturn.py", "valuation.py", "watch.py", "watchdog.py",
+}
+# Dateien, die von der Uhrzeit oder von Live-Quellen abhängen.
+VOLATIL = {"site/fragen.json", "site/heartbeat.json", "site/macro.json", "site/watch.json", "data/candidates.csv",
+           "data/elite_neustart.json", "data/elite_retro.json"}
+
+
+ARGUMENTE = {"lookup.py": ["SPY"], "tg.py": ["test"]}
+SCHREIBT_NEBEN_DATEI = {"feed.py", "seiten.py"}
+
+
+def _hash_baum(wurzel):
+    out = {}
+    for ordner in ("data", "site"):
+        for p in sorted((Path(wurzel) / ordner).rglob("*")):
+            if p.is_file():
+                out[p.relative_to(wurzel).as_posix()] = hashlib.sha256(p.read_bytes()).hexdigest()
+    return out
+
+
+def _kern_sichern():
+    """Einige Skripte ändern Listen im Rechenkern (run_dip: team.STRATS). Das darf nicht in andere Tests durchschlagen."""
+    return {n: {k: (copy.copy(v) if isinstance(v, (list, dict, set)) else v) for k, v in vars(sys.modules[n]).items()} for n in ("lab", "team") if n in sys.modules}
+
+
+def _kern_zurueck(kern):
+    for n, stand in kern.items():
+        vars(sys.modules[n]).update(stand)
+
+
+def _netz_gesperrt(*_a, **_k):
+    raise OSError("netz gesperrt")
+
+
+def _kurse_testdaten(sym):
+    """Künstliche, aber feste Tagesreihe ab 2000 (ersetzt den Abruf bei Yahoo)."""
+    rng = numpy.random.default_rng(zlib.crc32(sym.encode()))
+    tage = numpy.arange(numpy.datetime64("2000-01-03"), numpy.datetime64("2026-11-20"))
+    tage = [str(t) for t in tage if numpy.is_busday(t)]
+    kurs = 100 * numpy.cumprod(1 + rng.normal(0.0003, 0.01, len(tage)))
+    return {t: float(k) for t, k in zip(tage, kurs, strict=True)}
+
+
+def _abruf_testdaten(adresse, *_a, **_k):
+    """Ersetzt fetch_prices.get: Yahoo-Chart-Antworten aus den festen Testkursen, alles andere ist nicht erreichbar."""
+    if "finance.yahoo.com/v8/finance/chart/" not in adresse:
+        raise OSError("netz gesperrt")
+    reihe = _kurse_testdaten(adresse.split("chart/")[1].split("?")[0])
+    stempel = [int(datetime.datetime.fromisoformat(t + "T12:00:00+00:00").timestamp()) for t in reihe]
+    preise = list(reihe.values())
+    return json.dumps({"chart": {"result": [{"timestamp": stempel, "events": {"dividends": {}},
+                                             "indicators": {"quote": [{"close": preise}], "adjclose": [{"adjclose": preise}]}}]}})
+
+
+def _mitglieder_testdaten():
+    """Kleine feste Liste statt der Wikipedia-Tabelle."""
+    return [dict(sym=s, name=s + " Inc.", sector=sek, sub=sub) for s, sek, sub in (
+        ("AAPL", "Information Technology", "Technology Hardware"), ("MSFT", "Information Technology", "Systems Software"),
+        ("JNJ", "Health Care", "Pharmaceuticals"), ("KO", "Consumer Staples", "Soft Drinks"), ("V", "Financials", "Transaction Processing"),
+        ("XOM", "Energy", "Integrated Oil"), ("CAT", "Industrials", "Construction Machinery"), ("MCD", "Consumer Discretionary", "Restaurants"))]
+
+
+class _Basis(unittest.TestCase):
+    mit_testdaten = False
+    nur = None          # nur diese Skripte laufen lassen
+    umgebung = {}       # Umgebungsvariablen für den Lauf
+    netz_antwort = None  # feste Antwort für netz.oeffne (JSON-Text), sonst bleibt das Netz gesperrt
+
+    @classmethod
+    def setUpClass(cls):
+        cls.tmp = tempfile.mkdtemp(prefix="skripte-")
+        for ordner in ("data", "site"):
+            shutil.copytree(ROOT / ordner, Path(cls.tmp) / ordner)
+        cls.echt_vorher = _hash_baum(ROOT)
+        cls.alt_cwd = os.getcwd()
+        cls.ergebnis = {}
+        sys.path[:0] = [str(ROOT), str(ROOT / "core")]
+        for name in SKRIPTE:
+            if (cls.mit_testdaten and name in OFFLINE) or (cls.nur and name not in cls.nur):
+                continue
+            cls.ergebnis[name] = cls._lauf(name)
+
+    @classmethod
+    def tearDownClass(cls):
+        os.chdir(cls.alt_cwd)
+        for p in (str(ROOT), str(ROOT / "core")):
+            if p in sys.path:
+                sys.path.remove(p)
+        shutil.rmtree(cls.tmp, ignore_errors=True)
+
+    @classmethod
+    def _lauf(cls, name):
+        """Führt das Skript als __main__ aus, mit dem Arbeitsordner in der Kopie der Daten."""
+        quelle = (ROOT / name).read_text(encoding="utf-8")
+        code = compile(quelle, str(ROOT / name), "exec")
+        # Coverage ordnet Zeilen über __file__ zu. feed.py und seiten.py schreiben relativ zu __file__ und bekommen daher den Pfad in der Kopie.
+        ort = Path(cls.tmp) / name if name in SCHREIBT_NEBEN_DATEI else ROOT / name
+        glob = {"__name__": "__main__", "__file__": str(ort), "__builtins__": __builtins__}
+        alt = (socket.socket.connect, socket.getaddrinfo, time.sleep, sys.argv)
+        os.chdir(cls.tmp)
+        socket.socket.connect, socket.getaddrinfo, time.sleep = _netz_gesperrt, _netz_gesperrt, lambda *_a, **_k: None
+        sys.argv = [name] + ARGUMENTE.get(name, [])
+        zufall = (random.getstate(), numpy.random.get_state())
+        kern = _kern_sichern()
+        fehler = None
+        if cls.mit_testdaten:
+            import fetch_prices
+            import universe
+            alt_netz = (fetch_prices.yahoo, universe.sp500, fetch_prices.get)
+            fetch_prices.yahoo, universe.sp500, fetch_prices.get = _kurse_testdaten, _mitglieder_testdaten, _abruf_testdaten
+        alt_env = {k: os.environ.get(k) for k in cls.umgebung}
+        os.environ.update(cls.umgebung)
+        if cls.netz_antwort is not None:
+            import netz
+            alt_oeffne = netz.oeffne
+            netz.oeffne = lambda *_a, **_k: io.BytesIO(cls.netz_antwort.encode())
+        try:
+            with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                exec(code, glob)  # nosec B102 - eigener Code des Repos, Netz gesperrt, Kopie der Daten
+        except SystemExit as e:
+            fehler = None if e.code in (None, 0) else e
+        except Exception as e:  # noqa: BLE001 - jeder Fehler wird unten bewertet
+            fehler = e
+        finally:
+            socket.socket.connect, socket.getaddrinfo, time.sleep, sys.argv = alt
+            os.chdir(cls.alt_cwd)
+            for k, v in alt_env.items():
+                if v is None:
+                    os.environ.pop(k, None)
+                else:
+                    os.environ[k] = v
+            if cls.netz_antwort is not None:
+                netz.oeffne = alt_oeffne
+            if cls.mit_testdaten:
+                fetch_prices.yahoo, universe.sp500, fetch_prices.get = alt_netz
+            _kern_zurueck(kern)
+            for rel in VOLATIL:  # die nächsten Skripte rechnen wieder mit dem Stand aus dem Repo
+                shutil.copyfile(ROOT / rel, Path(cls.tmp) / rel)
+            random.setstate(zufall[0])
+            numpy.random.set_state(zufall[1])
+
+        return fehler
+
+    def test_echtes_repo_bleibt_unberuehrt(self):
+        self.assertEqual(_hash_baum(ROOT), self.echt_vorher)
+
+
+class Skripte(_Basis):
+    def test_offline_skripte_laufen_durch(self):
+        for name in sorted(OFFLINE & set(self.ergebnis)):
+            with self.subTest(skript=name):
+                self.assertIsNone(self.ergebnis[name], repr(self.ergebnis[name]))
+
+    def test_abrufskripte_scheitern_ohne_netz_sauber(self):
+        for name in sorted(set(self.ergebnis) - OFFLINE):
+            with self.subTest(skript=name):
+                f = self.ergebnis[name]
+                # Entweder sauber beendet, oder mit einem Fehler (Netz, fehlende Eingabe) — nie mit einem Programmierfehler.
+                self.assertNotIsInstance(f, (NameError, SyntaxError, ImportError, AttributeError), repr(f))
+
+    def test_rechnung_ist_reproduzierbar(self):
+        nachher = _hash_baum(self.tmp)
+        for rel, h in sorted(self.echt_vorher.items()):
+            if rel in VOLATIL:
+                continue
+            with self.subTest(datei=rel):
+                self.assertEqual(nachher.get(rel), h, "weicht vom eingecheckten Stand ab")
+
+    def test_alte_daten_bleiben_ohne_netz(self):
+        # Die Abrufskripte melden „alte Daten bleiben unverändert“: Preisreihen müssen nach dem Lauf gleich sein.
+        nachher = _hash_baum(self.tmp)
+        for rel in ("data/prices.csv", "data/spx_long.csv", "data/gold_spot.csv"):
+            if rel in self.echt_vorher:
+                self.assertEqual(nachher[rel], self.echt_vorher[rel], rel)
+
+
+class SkripteMitTestdaten(_Basis):
+    """Die Abrufskripte rechnen mit festen künstlichen Kursen statt mit dem Netz (fetch_prices.yahoo und universe.sp500 ersetzt)."""
+    mit_testdaten = True
+
+    def test_rechenwege_der_abrufskripte_ohne_programmierfehler(self):
+        for name in sorted(self.ergebnis):
+            with self.subTest(skript=name):
+                f = self.ergebnis[name]
+                self.assertNotIsInstance(f, (SyntaxError, ImportError, AttributeError, TypeError, KeyError, IndexError), repr(f))
+
+
+class Telegram(_Basis):
+    """tg.py im Testmodus: Nachrichten werden gebaut und an eine feste Antwort statt an Telegram „gesendet“ (keine echten Zugangsdaten)."""
+    nur = {"tg.py"}
+    umgebung = {"TELEGRAM_BOT_TOKEN": "test", "TELEGRAM_CHAT_ID": "1", "TG_LANG": "both"}
+    netz_antwort = '{"ok": true, "result": []}'
+
+    def test_laeuft_im_testmodus_durch(self):
+        self.assertIsNone(self.ergebnis["tg.py"], repr(self.ergebnis["tg.py"]))
+
+
+if __name__ == "__main__":
+    unittest.main()
