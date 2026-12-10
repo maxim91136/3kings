@@ -29,6 +29,7 @@
 - Dip-Nachkauf liegt fast gleichauf (besser als Halten in 33-41 % der Starts), Rückgang bei SPY/GLD etwas kleiner.
 - Sparplan und Kombination kosten Rendite, weil Geld länger in Cash liegt.
 - Offen: andere Schwellen und längere Zeiträume (nur vorab festlegen), dann in die Mannschaft/das Turnier einbauen.
+- Neu gerechnet 2026-12-10 (Daten bis 09.12.): Bitcoin 3,60 / 3,64 / 3,31 / 3,27 (A/B/C/D), also Dip-Nachkauf praktisch gleichauf; S&P 500 und Gold Einmalanlage vorn. Veröffentlicht als site/nachkaufen.html (gebaut von seiten.py). Die älteren Zahlen oben sind überholt.
 
 ## Zeithorizonte (wichtig, Ausbau nach und nach)
 - Welche Linie? SMA 50/100/200/300, evtl. EMA. Welcher Rückblick fürs Turnier (252/504/756 Tage)? Welche Saisonlänge?
