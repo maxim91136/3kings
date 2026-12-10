@@ -67,6 +67,10 @@ class Frisch(unittest.TestCase):
         js = (SITE / "frisch.js").read_text(encoding="utf-8")
         self.assertIsNone(re.search(r"https?://|sendBeacon|XMLHttpRequest|localStorage|cookie", js))
 
+    def test_sina_name_enthaelt_sichtbaren_text(self):
+        js = (SITE / "js" / "index-11.js").read_text(encoding="utf-8")
+        self.assertIn('setAttribute("aria-label",t?nm+": "+t:nm)', js)
+
 
 if __name__ == "__main__":
     unittest.main()
