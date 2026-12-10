@@ -56,6 +56,8 @@ class Kopfzeilen(unittest.TestCase):
         for f in SITE.glob("*.html"):
             html = f.read_text(encoding="utf-8")
             for m in re.finditer(r"<script([^>]*)>", html):
+                if 'type="application/ld+json"' in m.group(1):
+                    continue  # Datenblock, wird nicht ausgeführt (siehe test_feed.py)
                 self.assertIn("src=", m.group(1), f.name + ": Inline-Skript")
             self.assertEqual(re.findall(r"\son[a-z]+\s*=\s*[\"']", html), [], f.name)
             for s in re.findall(r'<script src="([^"]+)"', html):

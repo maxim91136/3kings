@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+<title>3Kings: Was ist neu</title>
+<id>https://3kings.dev/</id>
+<link rel="self" href="https://3kings.dev/feed.xml"/>
+<link rel="alternate" href="https://3kings.dev/"/>
+<updated>2026-12-09T00:00:00Z</updated>
+<entry>
+<title>Marktlage 9.12.: Bitcoin +6,7 % auf 46.419 €</title>
+<id>https://3kings.dev/archiv.html#2026-12-09</id>
+<link href="https://3kings.dev/archiv.html"/>
+<updated>2026-12-09T00:00:00Z</updated>
+<summary>Die tägliche Marktlage mit Kursen, Chronik und Einordnung steht im Archiv.</summary>
+</entry>
+<entry>
+<title>3Kings ist öffentlich</title>
+<id>https://3kings.dev/#2026-11-26</id>
+<link href="https://3kings.dev/"/>
+<updated>2026-11-26T00:00:00Z</updated>
+<summary>Die Seite ist ohne Zugangsschutz erreichbar; sie bleibt ein Experiment und keine Anlageberatung.</summary>
+</entry>
+<entry>
+<title>Chronik gestartet</title>
+<id>https://3kings.dev/protokoll.html#2026-11-17</id>
+<link href="https://3kings.dev/protokoll.html"/>
+<updated>2026-11-17T00:00:00Z</updated>
+<summary>Seit dem 17.11.2026 wird der Vergleich der Modelle gegen die Einmalanlage fortlaufend festgehalten.</summary>
+</entry>
+</feed>
