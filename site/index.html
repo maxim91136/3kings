@@ -226,11 +226,11 @@ body.nacht .schloss path[fill="#F6E3A8"]{filter:drop-shadow(0 0 2px #FFD25A)}bod
 body:has(#nav:not([hidden])) .lamp{z-index:0;pointer-events:none}
 .lamp svg{transform-origin:6px 8px}
 .lamp .ey{transform-box:fill-box;transform-origin:center}
-.lamp.flynn svg{animation:fsway 2.8s ease-in-out 1}
-.lamp.flynn .ey{animation:fglow 1.1s ease-in-out 2}
+.lamp.vesper svg{animation:fsway 2.8s ease-in-out 1}
+.lamp.vesper .ey{animation:fglow 1.1s ease-in-out 2}
 @keyframes fsway{0%,100%{transform:rotate(0)}15%{transform:rotate(7deg)}40%{transform:rotate(-6deg)}65%{transform:rotate(4deg)}85%{transform:rotate(-2deg)}}
 @keyframes fglow{0%,100%{fill:#D9A63B;transform:scale(1);filter:none}35%,65%{fill:#FFF0B0;transform:scale(2.8);filter:drop-shadow(0 0 5px #FFD25A) drop-shadow(0 0 9px #FFC73A)}}
-@media(prefers-reduced-motion:reduce){.lamp.flynn svg,.lamp.flynn .ey{animation:none}}
+@media(prefers-reduced-motion:reduce){.lamp.vesper svg,.lamp.vesper .ey{animation:none}}
 .lamp:focus-visible{outline:2px solid var(--gld);outline-offset:4px;border-radius:10px}
 .lamp svg{width:100%;height:100%;display:block;overflow:visible}
 .lamp .glow{opacity:0;transition:opacity 1.2s ease}.lamp.lit .glow{opacity:1}
