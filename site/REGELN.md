@@ -678,3 +678,6 @@ Unter dem Kopfbild stehen nur noch der Hinweis „Experiment · Keine Anlagebera
 
 ## 2026-12-11: Umsetzung der Prüfung DL 04 (Brief #253, nur Wortlaut und Hinweise)
 Neu im Seitenfuß: Offenlegung (Ersteller, Simulationen und Rückblicke, keine Vergütung oder Zusammenarbeit, keine Anlageberatung, möglicher Interessenkonflikt durch private Bestände ohne Einzelangaben), verlinkt an der Kronjuwelen-Karte und an der Simulation des Taktikmodells. Kronjuwelen: beschrieben als „Index nach festen Regeln, Rückblick und laufende Messung“; feste Eurobeträge („100 € pro Monat, … € eingezahlt“) ersetzt durch „Wert je eingezahltem Euro“, ebenso im Vergleich mit dem FTSE All-World. Zwei Joker-Sprüche ohne „kaufe ich“ und „funktioniert“. Hinweis „keine Empfehlung zum Kauf oder Verkauf“ statt „keine Kaufempfehlung für einzelne Werte“. Englische Startseite: „simulation“ statt „signal“. Kurz-Erklärung: Die Messung ist auf viele Jahre angelegt und hat kein Enddatum. Im Eintrag zum Namen „Bruce“ lautet die Begründung jetzt „kurz und leicht auszusprechen“.
+
+## 2026-12-11: Kronjuwelen-Index (nur Wortlaut)
+Die Kronjuwelen heißen in Überschriften, Menü, Karte und Chronik-Übersicht „Kronjuwelen-Index“, damit sofort klar ist, dass es ein Index nach festen Regeln ist. Regeln und Mitglieder bleiben unverändert.

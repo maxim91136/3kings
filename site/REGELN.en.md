@@ -675,3 +675,6 @@ Below the header art there are now only the note "Experiment · Not investment a
 
 ## 2026-12-11: Implementing the DL 04 review (letter #253, wording and notes only)
 New in the footer: disclosure (creator, simulations and look-backs, no payment or cooperation, not investment advice, possible conflict of interest from private holdings without details), linked from the Crown Jewels card and the tactical model simulation. Crown Jewels: described as "index under fixed rules, look-back and ongoing measurement"; fixed euro amounts ("€100 per month, € … paid in") replaced by "value per euro paid in", also in the comparison with the FTSE All-World. Two joker lines without "I buy" and "works". Note "no recommendation to buy or sell" instead of "not a recommendation to buy any single security". English home page: "simulation" instead of "signal". Quick guide: the measurement is designed for many years and has no end date. In the entry on the name "Bruce" the reason now reads "short and easy to say".
+
+## 2026-12-11: Crown Jewels Index (wording only)
+In headings, menu, card and chronicle overview the Crown Jewels are now called "Crown Jewels Index", so that it is immediately clear it is an index under fixed rules. Rules and members are unchanged.
