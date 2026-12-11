@@ -22,6 +22,14 @@
     sm.appendChild(nm);sm.appendChild(dot);
     d.classList.add("zl");d.classList.remove("big");
   }
+  /* Legende zu den Symbolen vor den Zeilen */
+  function legende(box){
+    if(!box||box.querySelector(".zleg"))return;
+    var L=mk("div","zleg"),E=[["doc",T("Rückblick-Test, abgeschlossen","Look-back test, completed")],["s-offen",T("Fall offen: Vorwärtstest läuft, Ergebnis steht aus","Case open: forward test running, result pending")],["s-laufend",T("Laufende Akte: wird dauerhaft fortgeschrieben","Standing file: continued permanently")],["s-aufgeklaert",T("Aufgeklärt: Vorwärtstest ausgewertet","Solved: forward test evaluated")],["s-eingestellt",T("Eingestellt: Test beendet","Closed: test ended")]];
+    L.appendChild(mk("b",null,T("Legende","Legend")));
+    E.forEach(function(e){var x=mk("span","zli"),i=mk("i","zic "+e[0]);if(e[0]==="doc")i.textContent="▤";x.appendChild(i);x.appendChild(document.createTextNode(e[1]));L.appendChild(x)});
+    box.appendChild(L);
+  }
   /* Fragen: ein Kasten mit drei Reitern */
   function fragen(){
     var a=g("g-bel"),z=g("g-exp");if(!a||!z||g("fbox"))return;
@@ -39,6 +47,7 @@
     bar.addEventListener("click",function(ev){var b=ev.target.closest(".ft");if(!b)return;
       [].forEach.call(bar.children,function(x){x.setAttribute("aria-selected",x===b?"true":"false")});
       [].forEach.call(box.querySelectorAll(".fp"),function(p,i){p.hidden=String(i)!==b.dataset.p})});
+    legende(box);
     a.parentNode.insertBefore(box,a);
     nodes.forEach(function(x){if(x.classList.contains("grp-h")&&x.parentNode)x.parentNode.removeChild(x)});
   }
@@ -48,7 +57,7 @@
     var L=mk("div","alist panel");L.id="alist";var n=z.nextElementSibling,mv=[];
     while(n){if(n.tagName==="DETAILS"&&n.id&&/^d-/.test(n.id))mv.push(n);else if(n.tagName==="FOOTER")break;n=n.nextElementSibling}
     if(!mv.length)return;
-    mv[0].parentNode.insertBefore(L,mv[0]);mv.forEach(function(d){zeile(d);L.appendChild(d)});
+    mv[0].parentNode.insertBefore(L,mv[0]);mv.forEach(function(d){zeile(d);L.appendChild(d)});legende(L);
   }
   /* Karte: Kronjuwelen gegen S&P 500 */
   function kron(){
