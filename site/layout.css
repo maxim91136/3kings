@@ -335,3 +335,6 @@ details.more.zl>summary .ic.s-rueckblick{background-image:url(img/siegel-rueckbl
 .seals i.r{background-image:url(img/siegel-rueckblick.webp)!important}
 .seals.fl{justify-content:flex-start;margin:14px 0 0;padding-top:12px;border-top:1px solid var(--pl)}
 @media(max-width:600px){.seals{display:flex!important;flex-direction:column;align-items:flex-start!important;gap:8px!important}}
+/* Telegram-Hinweis im Hofbericht: ruhige Pille statt großer Knopf */
+#news .tgbar{display:inline-flex;align-items:center;gap:6px;width:auto;min-height:30px;box-sizing:border-box;padding:5px 14px;margin:0;border-radius:999px;font:600 13px/1.2 var(--sans);background:rgba(217,166,59,.14);color:var(--gld,#D9A63B);border:1px solid rgba(217,166,59,.55);box-shadow:none;text-decoration:none;white-space:nowrap}
+#news .tgbar:hover{background:rgba(217,166,59,.24)}

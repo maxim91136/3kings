@@ -669,3 +669,6 @@ The site should read as research, not as instructions. Wording only: the box "Bu
 
 ## 2026-12-11: New name for the court detective
 The bat at the lantern is now called "Court Detective Bruce" (a bat next to the Joker, an easy name to say). Only the name changes; the figure, its tasks and the rules stay.
+
+## 2026-12-11: Header area slimmed down (layout and wording only)
+Below the header art there are now only the note "Experiment · Not investment advice", "What is 3Kings? A quick guide" and the owl. The intro text now sits in the quick guide, without "Made for anyone who invests long term". The pill "Rules first, then compute" is dropped (it is a paragraph in the quick guide). The Telegram note sits in the Court Report. Further sentences no longer address the reader as an investor: "Every decision is yours" is dropped, "for euro investors" becomes "measured in euros", bitcoin and gold are "test subjects" instead of "satellites" in the idea.

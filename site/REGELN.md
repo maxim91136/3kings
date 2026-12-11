@@ -672,3 +672,6 @@ Die Seite soll als Forschung lesen, nicht als Anleitung. Geändert nur im Wortla
 
 ## 2026-12-11: Neuer Name für den Hofdetektiv
 Die Fledermaus an der Laterne heißt ab jetzt „Hofdetektiv Bruce“ (eine Fledermaus neben dem Joker, ein leicht aussprechbarer Name). Nur der Name ändert sich, Figur, Aufgaben und Regeln bleiben.
+
+## 2026-12-11: Kopfbereich entschlackt (nur Aufbau und Wortlaut)
+Unter dem Kopfbild stehen nur noch der Hinweis „Experiment · Keine Anlageberatung“, „Was ist 3Kings? Kurz erklärt“ und die Eule. Der Einleitungstext steht jetzt in der Kurz-Erklärung, ohne „Gedacht für alle, die langfristig anlegen“. Die Pille „Regeln zuerst, dann rechnen“ entfällt (steht als Absatz in der Kurz-Erklärung). Der Telegram-Hinweis steht im Hofbericht. Weitere Sätze ohne Ansprache als Anleger: „Jede Entscheidung liegt bei dir“ entfällt, „Für Euro-Anleger“ wird „In Euro gerechnet“, Bitcoin und Gold heißen in der Idee „Prüflinge“ statt „Beimischung“.
