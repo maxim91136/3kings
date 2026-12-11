@@ -18,11 +18,12 @@ jobs:
       - run: pip install numpy
       - run: python fetch_prices.py --out data/prices.csv
       - run: python heartbeat.py
-      - run: python btclines.py || true
       - run: timeout 600 python trend16.py || true
       - run: python fetch_indicators.py || true
         timeout-minutes: 3
         continue-on-error: true
+      - run: python btclines.py || true   # nach fetch_indicators: braucht den aktuellen EUR/USD-Kurs
+      - run: python seiten.py || true     # Seite Einmalanlage/Nachkaufen (de/en), sonst bleibt das Stand-Datum stehen
       - run: python indicators.py || true
       - run: python sparplan.py || true
       - run: python einmal.py || true

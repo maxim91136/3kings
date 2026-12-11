@@ -4,9 +4,9 @@
  "rows": [
   {
    "name": "Halten",
-   "fwd": -0.1876,
+   "fwd": -0.1971,
    "w_now": 1.0,
-   "cagr": 0.389,
+   "cagr": 0.387,
    "mdd": 0.827,
    "sharpe": 0.83,
    "switches": 0.0
