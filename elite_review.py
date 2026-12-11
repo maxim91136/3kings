@@ -45,9 +45,9 @@ en = (f"\n## {d}: Crown Jewels season review (season {n - 1} ended, automatic)\n
 open("REGELN.md", "a").write(de); open("REGELN.en.md", "a").write(en)
 nowm = json.load(open("data/elite_members.json"))
 msg = [f"💎 <b>Kronjuwelen: Saisonprüfung {d}</b>"]
-msg += [f"➕ Neu: {nm(k)} → Sparplan starten" for k in cand] + [f"➖ Raus: {nm(k)} → Sparplan stoppen, NICHT verkaufen" for k in out]
+msg += [f"➕ Neu im Index: {nm(k)} (Regelprüfung bestanden)" for k in cand] + [f"➖ Aus dem Index: {nm(k)} (Regelprüfung nicht bestanden, Beobachtungsportfolio ohne Kapitaleinsatz)" for k in out]
 msg += [f"⚠️ Verwarnt: {nm(k)} (raus, wenn die nächste Prüfung wieder klar verfehlt wird)" for k in warn]
-msg += (["Keine Änderung. Sparpläne bleiben, wie sie sind."] if not (cand or out) else [f"Jetzt {len(nowm)} Werte, Rate gleich verteilt (je 1/{len(nowm)}): {', '.join(nm(k) for k in nowm)}"])
+msg += (["Keine Änderung im Index."] if not (cand or out) else [f"Jetzt {len(nowm)} Werte, gleich gewichtet (je 1/{len(nowm)}): {', '.join(nm(k) for k in nowm)}"])
 json.dump(["\n".join(msg)], open("data/elite_notify.json", "w"), ensure_ascii=False)
 rv["last_season"] = n; rv["reviews"].append({"date": d, "season": n - 1, "out": out, "warn": warn, "ready": cand})
 json.dump(rv, open("data/elite_reviews.json", "w"), indent=1)

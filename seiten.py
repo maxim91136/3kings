@@ -17,8 +17,8 @@ import lab  # noqa: E402
 
 HORIZON, STEP = 756, 21
 NAMES = {"BTC": "Bitcoin", "SPY": "S&amp;P 500 (SPY)", "GLD": {"de": "Gold (GLD)", "en": "Gold (GLD)"}}
-VAR = {"de": {"A": "Einmalanlage (Halten)", "B": "Dip-Nachkauf", "C": "Sparplan 12 Monate", "D": "Kombination"},
-       "en": {"A": "Lump sum (hold)", "B": "Buy the dip", "C": "12-month plan", "D": "Combination"}}
+VAR = {"de": {"A": "Einmalanlage (Halten)", "B": "Gestaffelter Dip-Einstieg", "C": "Ratenplan 12 Monate", "D": "Kombination"},
+       "en": {"A": "Lump sum (hold)", "B": "Staged dip entry", "C": "12-month instalments", "D": "Combination"}}
 
 
 def rechnen():
@@ -44,25 +44,25 @@ def zahl(x, d, sprache):
 
 T = {
  "de": {
-  "html": "de", "titel": "Einmalanlage oder Nachkaufen? Rückblick-Test mit Bitcoin, S&P 500 und Gold · 3Kings",
-  "desc": "Rückblick-Test über 3 Jahre: Einmalanlage gegen Dip-Nachkauf, Sparplan und Kombination bei Bitcoin, S&P 500 und Gold. Zahlen mit Stand, Grenzen und Nachrechnen. Keine Anlageberatung.",
-  "h1": "Einmalanlage oder Nachkaufen?", "back": "← Zur Übersicht",
+  "html": "de", "titel": "Einmalanlage oder gestaffelter Einstieg? Rückblick-Test mit Bitcoin, S&P 500 und Gold · 3Kings",
+  "desc": "Rückblick-Test über 3 Jahre: Einmalanlage gegen gestaffelten Dip-Einstieg, Ratenplan und Kombination bei Bitcoin, S&P 500 und Gold. Zahlen mit Stand, Grenzen und Nachrechnen. Keine Anlageberatung.",
+  "h1": "Einmalanlage oder gestaffelter Einstieg?", "back": "← Zur Übersicht",
   "lead": "Rückblick-Test mit Bitcoin, S&amp;P 500 und Gold. Experiment, keine Anlageberatung.",
   "cols": ["Variante", "Endwert (Median)", "besser als Einmalanlage", "schlechtester Start", "größter Rückgang (Median)", "investiert (Mittel)", "Käufe (Median)"],
-  "frage": "Frage", "fragetext": "Lohnt es sich, nicht alles auf einmal anzulegen, sondern nachzukaufen? Jede Variante startet mit 1,0 Kapital und derselben Frist von 3 Jahren (756 Handelstage). Was bis zum Ende nicht investiert ist, bleibt Bargeld ohne Zins; dieser Nachteil wird mitgemessen.",
+  "frage": "Frage", "fragetext": "Was zeigt der Rückblick: schneidet eine Variante, die nicht alles auf einmal anlegt, besser ab als die Einmalanlage? Jede Variante startet mit 1,0 Kapital und derselben Frist von 3 Jahren (756 Handelstage). Was bis zum Ende nicht investiert ist, bleibt Bargeld ohne Zins; dieser Nachteil wird mitgemessen.",
   "vh": "Die vier Varianten",
   "vl": ["<b>A, Einmalanlage:</b> alles am Start, dann halten.",
-         "<b>B, Dip-Nachkauf:</b> 70 % am Start; je 10 % nachkaufen bei 10, 20 und 30 % Rückgang vom 252-Tage-Hoch.",
-         "<b>C, Sparplan:</b> ein Zwölftel pro Monat über 12 Monate.",
-         "<b>D, Kombination:</b> 20 % am Start, 50 % als Sparplan über 12 Monate, 30 % als Dip-Reserve wie bei B."],
-  "vfuss": "Es wird nie verkauft, nur aufgestockt. Kosten je Kauf: Bitcoin 0,10 %, ETFs 0,05 %. Alle Parameter wurden vorab festgelegt und nicht optimiert.",
+         "<b>B, gestaffelter Dip-Einstieg:</b> 70 % am Start; je weitere 10 % bei 10, 20 und 30 % Rückgang vom 252-Tage-Hoch.",
+         "<b>C, Ratenplan:</b> ein Zwölftel pro Monat über 12 Monate.",
+         "<b>D, Kombination:</b> 20 % am Start, 50 % als Ratenplan über 12 Monate, 30 % als Dip-Reserve wie bei B."],
+  "vfuss": "In der Rechnung wird nie verkauft, nur aufgestockt. Kosten je Kauf: Bitcoin 0,10 %, ETFs 0,05 %. Alle Parameter wurden vorab festgelegt und nicht optimiert.",
   "rh": "Ergebnis (Stand {bis})",
   "cap": "{nm}: {n} Startpunkte, erster Start {first}, letzter Start {last}",
   "lesart_h": "Wie das zu lesen ist",
-  "lesart": ["Bei Bitcoin liegt der Dip-Nachkauf im Median bei {b} gegen {a} bei der Einmalanlage, also praktisch gleichauf; besser war er nur in {pb} % der Starts.",
-             "Beim S&amp;P 500 und bei Gold liegt die Einmalanlage im Median vorn (S&amp;P 500: {sa} gegen {sb} beim Dip-Nachkauf; Gold: {ga} gegen {gb}).",
-             "Sparplan und Kombination liegen bei allen drei Werten im Median unter der Einmalanlage, weil Geld länger als Bargeld liegt. Dafür ist der Rückgang bei S&amp;P 500 und Gold etwas kleiner.",
-             "Einen klaren Sieger gibt es nicht. Die Unterschiede zwischen Einmalanlage und Dip-Nachkauf sind klein."],
+  "lesart": ["Bei Bitcoin liegt der gestaffelte Dip-Einstieg im Median bei {b} gegen {a} bei der Einmalanlage, also praktisch gleichauf; besser war er nur in {pb} % der Starts.",
+             "Beim S&amp;P 500 und bei Gold liegt die Einmalanlage im Median vorn (S&amp;P 500: {sa} gegen {sb} beim gestaffelten Dip-Einstieg; Gold: {ga} gegen {gb}).",
+             "Ratenplan und Kombination liegen bei allen drei Werten im Median unter der Einmalanlage, weil Geld länger als Bargeld liegt. Dafür ist der Rückgang bei S&amp;P 500 und Gold etwas kleiner.",
+             "Einen klaren Sieger gibt es nicht. Die Unterschiede zwischen Einmalanlage und gestaffeltem Dip-Einstieg sind klein."],
   "gr_h": "Grenzen",
   "gr": ["Die Startfenster überlappen sich (Start alle 21 Handelstage, Frist 756). Die Zahl der Starts täuscht Sicherheit vor; unabhängige Fenster sind es deutlich weniger.",
          "Die Kursreihen beginnen {von}; der letzte Start liegt {last}. Bei Bitcoin deckt die Reihe nur wenige Marktzyklen ab; längere Bitcoin-Reihen sind hier nicht ausgewertet.",
@@ -74,25 +74,25 @@ T = {
   "css": "/seite.css", "home": "/",
  },
  "en": {
-  "html": "en", "titel": "Lump sum or buy more later? Backtest with Bitcoin, S&P 500 and gold · 3Kings",
-  "desc": "Three-year backtest: lump sum against buying the dip, a 12-month plan and a combination, for Bitcoin, the S&P 500 and gold. Figures with date, limits and how to recompute. Not investment advice.",
-  "h1": "Lump sum or buy more later?", "back": "← Overview",
+  "html": "en", "titel": "Lump sum or staged entry? Backtest with Bitcoin, S&P 500 and gold · 3Kings",
+  "desc": "Three-year backtest: lump sum against a staged dip entry, a 12-month instalment plan and a combination, for Bitcoin, the S&P 500 and gold. Figures with date, limits and how to recompute. Not investment advice.",
+  "h1": "Lump sum or staged entry?", "back": "← Overview",
   "lead": "Backtest with Bitcoin, the S&amp;P 500 and gold. An experiment, not investment advice.",
   "cols": ["Variant", "End value (median)", "better than lump sum", "worst start", "largest drawdown (median)", "invested (mean)", "buys (median)"],
-  "frage": "Question", "fragetext": "Is it worth investing in steps instead of all at once? Every variant starts with 1.0 of capital and the same horizon of 3 years (756 trading days). Whatever is not invested by the end stays in cash at zero interest; that drawback is counted.",
+  "frage": "Question", "fragetext": "What does the look-back show: does a variant that does not invest everything at once do better than the lump sum? Every variant starts with 1.0 of capital and the same horizon of 3 years (756 trading days). Whatever is not invested by the end stays in cash at zero interest; that drawback is counted.",
   "vh": "The four variants",
   "vl": ["<b>A, lump sum:</b> everything at the start, then hold.",
-         "<b>B, buy the dip:</b> 70 % at the start; buy 10 % more at 10, 20 and 30 % below the 252-day high.",
-         "<b>C, plan:</b> one twelfth per month over 12 months.",
-         "<b>D, combination:</b> 20 % at the start, 50 % as a 12-month plan, 30 % as a dip reserve as in B."],
+         "<b>B, staged dip entry:</b> 70 % at the start; a further 10 % at 10, 20 and 30 % below the 252-day high.",
+         "<b>C, instalments:</b> one twelfth per month over 12 months.",
+         "<b>D, combination:</b> 20 % at the start, 50 % as 12-month instalments, 30 % as a dip reserve as in B."],
   "vfuss": "Nothing is ever sold, only added to. Cost per purchase: Bitcoin 0.10 %, ETFs 0.05 %. All parameters were fixed in advance and not optimised.",
   "rh": "Result (as of {bis})",
   "cap": "{nm}: {n} start points, first start {first}, last start {last}",
   "lesart_h": "How to read this",
-  "lesart": ["For Bitcoin, buying the dip has a median end value of {b} against {a} for the lump sum, so practically level; it was better in only {pb} % of the starts.",
-             "For the S&amp;P 500 and gold the lump sum leads in the median (S&amp;P 500: {sa} against {sb} for buying the dip; gold: {ga} against {gb}).",
-             "The plan and the combination are below the lump sum in the median for all three, because money sits in cash for longer. In return the drawdown is a little smaller for the S&amp;P 500 and gold.",
-             "There is no clear winner. The differences between lump sum and buying the dip are small."],
+  "lesart": ["For Bitcoin, the staged dip entry has a median end value of {b} against {a} for the lump sum, so practically level; it was better in only {pb} % of the starts.",
+             "For the S&amp;P 500 and gold the lump sum leads in the median (S&amp;P 500: {sa} against {sb} for the staged dip entry; gold: {ga} against {gb}).",
+             "The instalment plan and the combination are below the lump sum in the median for all three, because money sits in cash for longer. In return the drawdown is a little smaller for the S&amp;P 500 and gold.",
+             "There is no clear winner. The differences between lump sum and the staged dip entry are small."],
   "gr_h": "Limits",
   "gr": ["The start windows overlap (a start every 21 trading days, horizon 756). The number of starts suggests more certainty than there is; the independent windows are far fewer.",
          "The price series begin {von}; the last start is {last}. For Bitcoin the series covers only a few market cycles; longer Bitcoin series are not evaluated here.",
@@ -160,7 +160,7 @@ EN_INDEX = KOPF.format(html="en", titel="3Kings: the long-term market monitor fo
 </ul>
 <h2>Where to start</h2>
 <ul>
-<li><a href="/en/dip-buying.html">Lump sum or buy more later?</a> A three-year backtest with Bitcoin, the S&amp;P 500 and gold.</li>
+<li><a href="/en/dip-buying.html">Lump sum or staged entry?</a> A three-year backtest with Bitcoin, the S&amp;P 500 and gold.</li>
 <li><a href="/?lang=en">Today’s simulation, charts and daily market report</a> (live page).</li>
 <li><a href="/regeln.html?lang=en">Rule book</a>: what applies today.</li>
 <li><a href="/protokoll.html?lang=en">Log</a>: every decision, test and change with its date.</li>
