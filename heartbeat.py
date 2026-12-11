@@ -117,7 +117,7 @@ def _melden(moves, last):
     """Private Telegram-Meldung (Simulation) in die Warteschlange data/elite_notify.json legen."""
     pfad = os.path.join(DATA, "elite_notify.json")
     q = json.load(open(pfad)) if os.path.exists(pfad) else []
-    verb = lambda m: "kaufen" if m["delta"] > 0 else "verkaufen"
+    verb = lambda m: "Anteil steigt" if m["delta"] > 0 else "Anteil sinkt"
     q.append("🎯 <b>Taktikmodell 3 Könige (Simulation)</b>\nSignal zum Schlusskurs vom " + ".".join(reversed(last.split("-"))) + ":\n"
              + "\n".join(f"{m['name']}: {m['von']*100:.0f} % → {m['auf']*100:.0f} % ({verb(m)})" for m in moves)
              + "\nUmsetzung am nächsten Handelstag. Nur Prüfstand, keine Anlageberatung.")

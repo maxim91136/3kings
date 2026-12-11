@@ -322,3 +322,5 @@ body[data-tab="akten"] [data-tab="heute"],body[data-tab="akten"] [data-tab="mark
 #neu li span{display:block;font-size:13.5px;opacity:.85;margin-top:2px}
 #neu p{margin:6px 0 0;font-size:13px}
 @media(max-width:899px){#neu{order:21;margin-top:0}}
+.verdict.hero h2.res{color:var(--gld);font-size:40px}
+@media(max-width:600px){.verdict.hero h2.res{font-size:34px}}

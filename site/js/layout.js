@@ -25,7 +25,7 @@
   /* Fragen: ein Kasten mit drei Reitern */
   function fragen(){
     var a=g("g-bel"),z=g("g-exp");if(!a||!z||g("fbox"))return;
-    var kurz=[T("Fundament","Foundation"),T("Gold & Bitcoin","Gold & Bitcoin"),T("Umgang","Handling")],grp=[],cur=null,n=a;
+    var kurz=[T("Maßstab","Benchmark"),T("Gold & Bitcoin","Gold & Bitcoin"),T("Zeitpunkt","Timing")],grp=[],cur=null,n=a;
     var nodes=[];while(n&&n!==z){nodes.push(n);n=n.nextElementSibling}
     nodes.forEach(function(x){if(x.classList.contains("grp-h")){cur={t:x.textContent.trim(),d:[]};grp.push(cur)}else if(cur&&x.tagName==="DETAILS")cur.d.push(x)});
     if(grp.length<2)return;

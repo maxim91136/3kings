@@ -12,9 +12,9 @@ ind = {i["key"]: i for i in json.load(open("site/indicators.json")).get("indicat
 msgs = []
 import sys
 TEST = "--test" in sys.argv
-if TEST: msgs.append("🧪 <b>TEST Sparplan S&P 500</b>\nSo sieht eine Signalmeldung aus, z. B. „Neues Geld jetzt SAMMELN“ oder die seltene Lage „günstig plus extreme Angst“. Nur ein Test.")
+if TEST: msgs.append("🧪 <b>TEST Sparplan S&P 500</b>\nSo sieht eine Meldung aus, z. B. „Testregel: Zustand SAMMELN“ oder die seltene Lage „günstig plus extreme Angst“. Nur ein Test.")
 if st.get("signal") and st["signal"] != s["signal"]:
-    msgs.append(f"📈 <b>Sparplan S&P 500</b>\nNeues Geld jetzt {s['signal'].upper()}. S&P 500 {abs(s['dd_ath'])*100:.1f} % unter dem Allzeithoch ({s['currency']}).")
+    msgs.append(f"📈 <b>Sparplan S&P 500</b>\nTestregel „nicht am Hoch“: Zustand wechselt auf {s['signal'].upper()}. Nur Chronik, keine Empfehlung. S&P 500 {abs(s['dd_ath'])*100:.1f} % unter dem Allzeithoch ({s['currency']}).")
 cheap_fear = ind.get("cape", {}).get("light") not in (None, "rot") and ind.get("fng", {}).get("light") == "gruen"
 if cheap_fear and not st.get("cheap_fear"):
     msgs.append("📈 <b>Sparplan S&P 500</b>\nSeltene Lage: Bewertung nicht mehr teuer und extreme Angst im Markt.")
