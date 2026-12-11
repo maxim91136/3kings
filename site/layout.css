@@ -341,3 +341,6 @@ details.more.zl>summary .ic.s-rueckblick{background-image:url(img/siegel-rueckbl
 footer .offen{max-width:46em;margin:0 auto 14px;font-size:12.5px;line-height:1.5;color:var(--mute);text-align:left}
 footer .offen b{color:var(--text)}
 .kc-f .offl{color:var(--gld)}
+.bax{display:flex;width:100%;box-sizing:border-box;align-self:stretch;justify-content:space-between;font-size:12px;color:var(--mute);margin:4px 0 0}
+.bnote{font-size:13px;line-height:1.55;color:var(--mute);text-align:left;margin-top:8px}
+.bnote b{color:var(--text);font-weight:600}
