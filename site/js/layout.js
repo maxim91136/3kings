@@ -8,11 +8,11 @@
   function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
   /* Siegel als kleines Symbol plus Status-Punkt */
   /* Wachssiegel nach Stand der Akte: laufend (blau), offen (violett), aufgeklärt (gold), eingestellt (grau); sonst bleibt der einfache Kreis */
-  var STAND={"#3e5c9a":"s-laufend","#7b4bb8":"s-offen","#d9a63b":"s-aufgeklaert","#6b7080":"s-eingestellt"};
+  var STAND={"#3e5c9a":"s-laufend","#7b4bb8":"s-offen","#d9a63b":"s-aufgeklaert","#6b7080":"s-eingestellt","#2e8c62":"s-rueckblick"};
   function siegel(hex){return STAND[String(hex||"").trim().toLowerCase()]||""}
   function zeile(d){
     var sm=d.querySelector("summary");if(!sm||sm.querySelector(".ic"))return;
-    var pg=sm.querySelector("svg.sealk polygon"),tx=sm.querySelectorAll("svg.sealk text"),col=pg?pg.getAttribute("fill"):"#8d8399",
+    var pg=sm.querySelector("svg.sealk polygon"),tx=sm.querySelectorAll("svg.sealk text"),col=pg?pg.getAttribute("fill"):"#2e8c62",
         gl=tx[0]?tx[0].textContent:"▤",lab=tx[1]?tx[1].textContent.toLowerCase():"";
     var ic=mk("span","ic");ic.textContent=gl;ic.style.setProperty("--st",col);
     var sg=siegel(col);if(sg){ic.textContent="";ic.className="ic sg "+sg}
@@ -22,12 +22,11 @@
     sm.appendChild(nm);sm.appendChild(dot);
     d.classList.add("zl");d.classList.remove("big");
   }
-  /* Legende zu den Symbolen vor den Zeilen */
+  /* Legende im Fragen-Kasten: nur die Zeichen, die dort vorkommen */
   function legende(box){
-    if(!box||box.querySelector(".zleg"))return;
-    var L=mk("div","zleg"),E=[["doc",T("Rückblick-Test, abgeschlossen","Look-back test, completed")],["s-offen",T("Fall offen: Vorwärtstest läuft, Ergebnis steht aus","Case open: forward test running, result pending")],["s-laufend",T("Laufende Akte: wird dauerhaft fortgeschrieben","Standing file: continued permanently")],["s-aufgeklaert",T("Aufgeklärt: Vorwärtstest ausgewertet","Solved: forward test evaluated")],["s-eingestellt",T("Eingestellt: Test beendet","Closed: test ended")]];
-    L.appendChild(mk("b",null,T("Legende","Legend")));
-    E.forEach(function(e){var x=mk("span","zli"),i=mk("i","zic "+e[0]);if(e[0]==="doc")i.textContent="▤";x.appendChild(i);x.appendChild(document.createTextNode(e[1]));L.appendChild(x)});
+    if(!box||box.querySelector(".seals"))return;
+    var L=mk("div","seals fl");
+    L.innerHTML='<span><i class="sl r"></i>'+T("Rückblick-Test: mit vergangenen Daten gerechnet","Look-back test: computed on past data")+'</span><span><i class="sl o"></i>'+T("Fall offen: zusätzlich läuft ein Test nach vorn","Case open: a forward test is also running")+'</span>';
     box.appendChild(L);
   }
   /* Fragen: ein Kasten mit drei Reitern */
@@ -57,7 +56,7 @@
     var L=mk("div","alist panel");L.id="alist";var n=z.nextElementSibling,mv=[];
     while(n){if(n.tagName==="DETAILS"&&n.id&&/^d-/.test(n.id))mv.push(n);else if(n.tagName==="FOOTER")break;n=n.nextElementSibling}
     if(!mv.length)return;
-    mv[0].parentNode.insertBefore(L,mv[0]);mv.forEach(function(d){zeile(d);L.appendChild(d)});legende(L);
+    mv[0].parentNode.insertBefore(L,mv[0]);mv.forEach(function(d){zeile(d);L.appendChild(d)});
   }
   /* Karte: Kronjuwelen gegen S&P 500 */
   function kron(){

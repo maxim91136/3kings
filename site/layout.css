@@ -324,11 +324,14 @@ body[data-tab="akten"] [data-tab="heute"],body[data-tab="akten"] [data-tab="mark
 @media(max-width:899px){#neu{order:21;margin-top:0}}
 .verdict.hero h2.res{color:var(--gld);font-size:40px}
 @media(max-width:600px){.verdict.hero h2.res{font-size:34px}}
-.zleg{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:14px;padding-top:12px;border-top:1px solid var(--pl);font:400 12.5px/1.35 var(--sans);color:var(--mute)}
-.zleg b{font-weight:600;letter-spacing:.09em;text-transform:uppercase;font-size:11.5px}
-.zleg .zli{display:inline-flex;align-items:center;gap:7px}
-.zleg .zic{flex:none;width:20px;height:20px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font:600 11px/1 Georgia,serif;font-style:normal;color:#EDE6D6;background:#8d8399 center/contain no-repeat}
-.zleg .zic.s-offen{background:url(img/siegel-offen.webp) center/contain no-repeat}.zleg .zic.s-laufend{background:url(img/siegel-laufend.webp) center/contain no-repeat}.zleg .zic.s-aufgeklaert{background:url(img/siegel-aufgeklaert.webp) center/contain no-repeat}.zleg .zic.s-eingestellt{background:url(img/siegel-eingestellt.webp) center/contain no-repeat}
-@media(max-width:480px){.zleg{flex-direction:column;align-items:flex-start;gap:7px}}
 details.more.zl>summary .ic.sg{margin:-3px}
-.zleg{max-width:none!important}
+details.more.zl>summary .ic.s-rueckblick{background-image:url(img/siegel-rueckblick.webp)}
+/* Siegel-Legende: echte Siegel statt Punkte, eine Schrift wie die Seite */
+.seals{font:400 13px/1.35 var(--sans)!important;color:var(--mute);gap:8px 22px!important;align-items:center}
+.seals span{display:inline-flex;align-items:center;gap:8px}
+.seals i.sl{width:22px!important;height:22px!important;margin:0!important;border:0!important;border-radius:50%;background:center/contain no-repeat!important;flex:none}
+.seals i.o{background-image:url(img/siegel-offen.webp)!important}.seals i.l{background-image:url(img/siegel-laufend.webp)!important}
+.seals i.s{background-image:url(img/siegel-aufgeklaert.webp)!important}.seals i.c{background-image:url(img/siegel-eingestellt.webp)!important}
+.seals i.r{background-image:url(img/siegel-rueckblick.webp)!important}
+.seals.fl{justify-content:flex-start;margin:14px 0 0;padding-top:12px;border-top:1px solid var(--pl)}
+@media(max-width:600px){.seals{display:flex!important;flex-direction:column;align-items:flex-start!important;gap:8px!important}}
