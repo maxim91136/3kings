@@ -12,8 +12,10 @@
   "buffett": "r",
   "curve": "y"
  },
- "pend": {},
- "daily_date": "2026-12-09",
+ "pend": {
+  "fng": "r"
+ },
+ "daily_date": "2026-12-10",
  "pl_below": true,
  "pl_m": "2026-11"
 }
