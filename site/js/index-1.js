@@ -1,5 +1,5 @@
-/* Name des Hofdetektivs an einer Stelle: für die frühere Fassung hier "Bruce" eintragen. */
-const DET="Vesper";
+/* Name des Hofdetektivs an einer Stelle: Steve 11.12.: Bruce bleibt. */
+const DET="Bruce";
 const OKL=l=>!/\(Kronjuwelen\)|Crown Jewels?\)|Bester Wert|schwächster Wert|stärkster Wert|[Bb]est stock|[Ww]eakest stock|[Ss]trongest stock|€ eingezahlt|paid in\)|Kaufen, sobald|buy as soon as/.test(String(l)),CLEAN=n=>{(n.items||[]).forEach(x=>{["lines","lines_en"].forEach(k=>{if(Array.isArray(x[k]))x[k]=x[k].filter(OKL)})});return n};
 const qs=new URLSearchParams(location.search);
 let LANG=qs.get("lang")||(()=>{try{return localStorage.getItem("lang")}catch(e){return null}})()||(navigator.language||"de").slice(0,2);
