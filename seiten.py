@@ -116,7 +116,6 @@ KOPF = ('<!DOCTYPE html>\n<html lang="{html}"><head><meta charset="utf-8">\n'
         '<meta property="og:type" content="website"><meta property="og:site_name" content="3Kings">'
         '<meta property="og:title" content="{titel}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{self}">'
         '<meta property="og:image" content="https://3kings.dev/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
-        '<meta name="twitter:card" content="summary_large_image">'
         '<link rel="alternate" hreflang="de" href="{alt_de}"><link rel="alternate" hreflang="en" href="{alt_en}">'
         '<link rel="stylesheet" href="{css}"></head><body><main>\n')
 
