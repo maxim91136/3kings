@@ -4,25 +4,34 @@
    "date": "2026-12-10",
    "title": "Einmalanlage oder Nachkaufen? Rückblick-Test",
    "link": "https://3kings.dev/nachkaufen.html",
-   "text": "Einmalanlage gegen Dip-Nachkauf, Sparplan und Kombination bei Bitcoin, S&P 500 und Gold, mit Stand und Grenzen."
+   "text": "Einmalanlage gegen Dip-Nachkauf, Sparplan und Kombination bei Bitcoin, S&P 500 und Gold, mit Stand und Grenzen.",
+   "title_en": "Lump sum or buying the dip? Look-back test",
+   "text_en": "Lump sum vs dip buying, savings plan and a mix for bitcoin, the S&P 500 and gold, with as-of date and limits.",
+   "link_en": "https://3kings.dev/en/dip-buying.html"
   },
   {
    "date": "2026-12-09",
    "title": "Marktlage 9.12.: Bitcoin +6,7 % auf 46.419 €",
    "link": "https://3kings.dev/archiv.html",
-   "text": "Die tägliche Marktlage mit Kursen, Chronik und Einordnung steht im Archiv."
+   "text": "Die tägliche Marktlage mit Kursen, Chronik und Einordnung steht im Archiv.",
+   "title_en": "Market report 9 Dec: bitcoin +6.7% to €46,419",
+   "text_en": "The daily market report with prices, chronicle and context is in the archive."
   },
   {
    "date": "2026-11-26",
    "title": "3Kings ist öffentlich",
    "link": "https://3kings.dev/",
-   "text": "Die Seite ist ohne Zugangsschutz erreichbar; sie bleibt ein Experiment und keine Anlageberatung."
+   "text": "Die Seite ist ohne Zugangsschutz erreichbar; sie bleibt ein Experiment und keine Anlageberatung.",
+   "title_en": "3Kings is public",
+   "text_en": "The site is open without access protection; it remains an experiment and is not investment advice."
   },
   {
    "date": "2026-11-17",
    "title": "Chronik gestartet",
    "link": "https://3kings.dev/protokoll.html",
-   "text": "Seit dem 17.11.2026 wird der Vergleich der Modelle gegen die Einmalanlage fortlaufend festgehalten."
+   "text": "Seit dem 17.11.2026 wird der Vergleich der Modelle gegen die Einmalanlage fortlaufend festgehalten.",
+   "title_en": "Chronicle started",
+   "text_en": "Since 17 Nov 2026 the comparison of the models against the lump sum has been recorded continuously."
   }
  ]
 }
