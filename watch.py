@@ -27,8 +27,8 @@ out = dict(generated=None)
 # ---------------- Faktor-ETFs
 cand = load("data/candidates.csv")
 if cand and spy:
-    names = {"SPY": "S&P 500", "QUAL": "Qualität (QUAL)", "MTUM": "Momentum (MTUM)", "USMV": "Min. Schwankung (USMV)", "XLK": "Tech (XLK)", "VT": "Welt, alle Länder (VT)", "URTH": "Welt, MSCI World (URTH)"}
-    names_en = {"SPY": "S&P 500", "QUAL": "Quality (QUAL)", "MTUM": "Momentum (MTUM)", "USMV": "Min. volatility (USMV)", "XLK": "Tech (XLK)", "VT": "World, all countries (VT)", "URTH": "World, MSCI World (URTH)"}
+    names = {"SPY": "S&P 500", "QUAL": "Qualität", "MTUM": "Momentum", "USMV": "Min. Schwankung", "XLK": "Tech", "VT": "Welt, alle Länder", "URTH": "Welt, Industrieländer"}
+    names_en = {"SPY": "S&P 500", "QUAL": "Quality", "MTUM": "Momentum", "USMV": "Min. volatility", "XLK": "Tech", "VT": "World, all countries", "URTH": "World, developed markets"}
     series = {"SPY": spy}
     for k in names:
         if k != "SPY":

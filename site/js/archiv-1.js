@@ -1,3 +1,4 @@
+const OKL=l=>!/\(Kronjuwelen\)|Crown Jewels?\)|Bester Wert|schwächster Wert|stärkster Wert|[Bb]est stock|[Ww]eakest stock|[Ss]trongest stock|€ eingezahlt|paid in\)|Kaufen, sobald|buy as soon as/.test(String(l)),CLEAN=n=>{(n.items||[]).forEach(x=>{["lines","lines_en"].forEach(k=>{if(Array.isArray(x[k]))x[k]=x[k].filter(OKL)})});return n};
 const qs=new URLSearchParams(location.search);let LANG=qs.get("lang")||(()=>{try{return localStorage.getItem("lang")}catch(e){return null}})()||(navigator.language||"de").slice(0,2);if(LANG!=="en")LANG="de";try{localStorage.setItem("lang",LANG)}catch(e){}
 const EN=LANG==="en",T=(de,en)=>EN?en:de,LOC=EN?"en-US":"de-DE";document.documentElement.lang=LANG;
 document.getElementById(EN?"len":"lde").className="on";document.getElementById("back").href="./?lang="+LANG;
@@ -7,7 +8,7 @@ const e=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&g
 const fmtDay=s=>{const[a,b,c]=s.split("-");return EN?new Date(+a,+b-1,+c).toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"}):c+"."+b+"."+a};
 const mname=m=>{const[a,b]=m.split("-");return new Date(+a,+b-1,1).toLocaleDateString(LOC,{month:"long",year:"numeric"})};
 const get=u=>fetch(u,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null);
-Promise.all([get("archive/index.json"),get("news.json"),get("reports.json")]).then(async([ix,nw,rp])=>{
+Promise.all([get("archive/index.json"),get("news.json"),get("reports.json")]).then(async([ix,nw,rp])=>{nw=CLEAN(nw||{});rp=CLEAN(rp||{});
  const months=(ix&&ix.months)||[];const doc=document.getElementById("doc");
  if(!months.length){doc.innerHTML=`<p class="empty">${T("Noch keine Einträge.","No entries yet.")}</p>`;return}
  const m=months.includes(qs.get("m"))?qs.get("m"):months[0];
