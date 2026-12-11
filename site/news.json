@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "date": "2026-12-10",
+   "published": "11.12., 06:47 Uhr",
+   "published_en": "Dec 11, 6:47 AM CET",
+   "move": true,
+   "headline": "Kursrutsch: S&P 500 −3,2 %, Bitcoin −7,3 %, Gold −4,4 % nach Inflationsdaten und Zinssorgen",
+   "headline_en": "Sell-off: S&P 500 −3.2 %, Bitcoin −7.3 %, Gold −4.4 % after inflation data and rate worries",
+   "lines": [
+    "S&P 500 7.047 Pkt. (−3,2 % in €) · Bitcoin 43.044 € (−7,3 %) · Gold 3.439 € je Unze (−4,4 %)",
+    "Chronik: Kronjuwelen 1,021 · S&P 500 1,002 (Einmalanlage, in €, seit 17.11.2026)",
+    "S&P 500 fällt um 3,2 % in € auf 7.047 Punkte, rund 95 % der Werte im Index gaben nach. Die US-Verbraucherpreise lagen im November 3,7 % über dem Vorjahr, etwa wie erwartet, aber weiter deutlich zu hoch. Dazu kommen die Zinserhöhung der US-Notenbank vom Vortag mit zwei weiteren angekündigten Schritten für 2027, steigende Anleiherenditen (zehnjährige US-Staatsanleihen zeitweise 4,99 %) und anhaltende Sorgen um hohe Bewertungen bei KI-Aktien.",
+    "Bitcoin fällt um 7,3 % auf 43.044 € und gibt einen Großteil des Vortagesgewinns wieder ab. Belastet haben die hohe Inflation, die Aussicht auf weitere Zinserhöhungen und der Ausverkauf an den Aktienmärkten.",
+    "Gold fällt um 4,4 % auf 3.439 € je Unze, der stärkste Tagesverlust seit Ende November. Die Aussicht auf weiter steigende Zinsen macht zinslose Anlagen wie Gold weniger attraktiv.",
+    "Moody's (Kronjuwelen) fällt um 4,7 % auf 437 €. Einen eigenen Anlass wie Zahlen oder eine Prognose gab es nicht; die Aktie fiel mit dem Gesamtmarkt und setzt ihre schwächere Phase fort (rund −7 % in einem Monat in US-Dollar)."
+   ],
+   "lines_en": [
+    "S&P 500 7,047 pts (−3.2 % in €) · Bitcoin €43,044 (−7.3 %) · Gold €3,439 per ounce (−4.4 %)",
+    "Chronicle: Crown Jewels 1.021 · S&P 500 1.002 (lump sum, in €, since Nov 17, 2026)",
+    "The S&P 500 falls 3.2 % in € to 7,047 points, with about 95 % of the index's stocks lower. US consumer prices in November were 3.7 % higher than a year earlier, roughly as expected but still well too high. Added to this were the US central bank's rate increase the day before, with two more signaled for 2027, rising bond yields (10-year US government bonds briefly at 4.99 %) and ongoing worries about high valuations of AI stocks.",
+    "Bitcoin falls 7.3 % to €43,044, giving back most of the previous day's gain. High inflation, the prospect of further rate increases and the stock market sell-off weighed on the price.",
+    "Gold falls 4.4 % to €3,439 per ounce, its biggest daily loss since late November. The prospect of further rising interest rates makes non-interest-bearing assets such as gold less attractive.",
+    "Moody's (Crown Jewels) falls 4.7 % to €437. There was no company-specific trigger such as results or a forecast; the stock fell with the broader market, extending a weaker stretch (about −7 % over a month in US dollars)."
+   ],
+   "sources": [
+    {
+     "title": "CP24 (AP): The S&P 500 tumbles, and the Dow drops in a near wipeout on Wall Street",
+     "url": "https://www.cp24.com/news/money/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/"
+    },
+    {
+     "title": "The Motley Fool: Crypto Market Today, Dec. 10",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/crypto-market-today-dec-10-bitcoin-falls-back-below-usd50-000-as-sticky-inflation-and-quantum-computing-fears-rattle-crypto/"
+    },
+    {
+     "title": "Kitco (Reuters): Gold falls as Fed signals higher-rate outlook",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-10/gold-falls-fed-signals-higher-rate-outlook-cpi-data-focus"
+    },
+    {
+     "title": "GuruFocus: Moody's Corp (MCO) Stock Down 4.5%",
+     "url": "https://www.gurufocus.com/news/9251402/moodys-corp-mco-stock-down-45-now-undervalued-gf-score-94100"
+    }
+   ]
+  },
+  {
    "date": "2026-12-09",
    "published": "10.12., 06:46 Uhr",
    "published_en": "Dec 10, 6:46 AM CET",
