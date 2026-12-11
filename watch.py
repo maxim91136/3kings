@@ -109,14 +109,17 @@ if el and spy:
             su += 100 / spy[d]
         if paid: prow.append(dict(date=d, elite=round(sum(u * lastp[k] for k, u in units.items()) / paid, 4), spy=round(su * spy[d] / paid, 4), paid=paid))
     # Einmal-Schattenbuch daneben: Start 1,00, gleich gewichtet, umgeschichtet nur an Änderungstagen der Chronik
-    lrows, lv, seg0, lp0 = [], 1.0, None, {}
+    # Fehlt einem Mitglied an einem Tag der Kurs (z. B. Börse zu, Abruf noch leer), gilt sein letzter bekannter Kurs; sonst gäbe es eine Scheinumschichtung.
+    lrows, lv, seg0, lp0, lastq = [], 1.0, None, {}, {}
     for d in sdays:
-        mem_d = [k for k in [e for e in hist if (e["date"] < d if e.get("next") else e["date"] <= d)][-1]["members"] if k in pe and d in pe[k]]
+        for k in pe:
+            if d in pe[k]: lastq[k] = pe[k][d]
+        mem_d = [k for k in [e for e in hist if (e["date"] < d if e.get("next") else e["date"] <= d)][-1]["members"] if k in lastq]
         if not mem_d: continue
         if seg0 is None or mem_d != seg0:
-            if seg0 is not None: lv *= float(np.mean([pe[k][d] / lp0[k] for k in seg0]))
-            seg0 = mem_d; lp0 = {k: pe[k][d] for k in mem_d}
-        v = lv * float(np.mean([pe[k][d] / lp0[k] for k in seg0]))
+            if seg0 is not None: lv *= float(np.mean([lastq[k] / lp0[k] for k in seg0]))
+            seg0 = mem_d; lp0 = {k: lastq[k] for k in mem_d}
+        v = lv * float(np.mean([lastq[k] / lp0[k] for k in seg0]))
         lrows.append(dict(date=d, elite=round(v, 4), spy=round(spy[d] / spy[sdays[0]], 4)))
     st = dict(start=start, rows=prow, lump=lrows)
     out["elite"] = dict(stand=fz["stand"] if fz else None, n=len(NAMES), check=json.load(open("site/elite_check.json")) if os.path.exists("site/elite_check.json") else None, reviews=json.load(open("data/elite_reviews.json"))["reviews"] if os.path.exists("data/elite_reviews.json") else [], strikes=json.load(open("data/elite_reviews.json")).get("strikes", {}) if os.path.exists("data/elite_reviews.json") else {}, screen=(lambda sc: dict(date=sc["date"], season=sc["season"], n_pool=sc["n_pool"], n_cyclic=sc["n_cyclic"], bank=sc["bank"], rows=[dict(sym=r["sym"], name=r["name"], beta=r["beta"], cagr10=r["cagr10"], margin=r["margin"], nd=r.get("nd_ebitda"), streak=r["streak"]) for r in sc["rows"] if r["passed"] and not r["member"]][:15]))(json.load(open("data/elite_screen.json"))) if os.path.exists("data/elite_screen.json") else None, pending=(lambda c: dict(sym=c["sym"], name=c["row"]["name"], created=c["created"]) if c and not c.get("test") else None)(json.load(open("data/elite_pending.json")).get("current")) if os.path.exists("data/elite_pending.json") else None, rows=rows, back=back, shadow=dict(start=st["start"], rows=st["rows"], lump=st["lump"]))

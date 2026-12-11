@@ -21,18 +21,17 @@ def messages(rows, pl, st):
     conf = st.setdefault("conf", {k: last.get(k + "_c", "") for k in SLOW}); pend = st.setdefault("pend", {})
     lines = []
     if first: st["daily_date"] = last["date"]
-    if not first:
+    if not first and st.get("daily_date") != last["date"]:   # Zustand rückt nur einmal je Datentag vor (ein zweiter Lauf am selben Tag bestätigt nichts)
         for k in SLOW:
             new = last.get(k + "_c", "")
             if new == conf.get(k, ""): pend.pop(k, None); continue
             if pend.get(k) == new:   # zweiter Datentag in Folge
                 lines.append(f"{NAME[k]}: {COL[conf.get(k, '')]} → {COL[new]} ({fmt(k, last.get(k))})"); conf[k] = new; pend.pop(k, None)
             else: pend[k] = new
-        if st.get("daily_date") != last["date"]:
-            for k in DAILY:
-                if prev is not None and last.get(k + "_c") == "r" and prev.get(k + "_c") != "r":
-                    lines.append(f"{NAME[k]}: {fmt(k, last.get(k))} (Kachel rot)")
-            st["daily_date"] = last["date"]
+        for k in DAILY:
+            if prev is not None and last.get(k + "_c") == "r" and prev.get(k + "_c") != "r":
+                lines.append(f"{NAME[k]}: {fmt(k, last.get(k))} (Kachel rot)")
+        st["daily_date"] = last["date"]
     if lines: msgs.append("🚦 <b>Marktlage</b>\n" + "\n".join("• " + l for l in lines) + f"\nAmpel jetzt: {last.get('n_red', '?')} rot, {last.get('n_green', '?')} grün.\n" + FOOT)
     lm = (pl or {}).get("last_month") or {}
     if lm.get("final"):
