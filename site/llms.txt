@@ -2,7 +2,7 @@
 
 > Der Langzeitmarktmonitor: zeigt täglich, wie es dem S&P 500, Bitcoin und Gold geht, und prüft Anlageregeln an Jahrzehnten alter Kurse. Ein Experiment, keine Anlageberatung. / The long-term market monitor: shows daily how the S&P 500, Bitcoin and gold are doing and tests investing rules against decades of past prices. An experiment, not investment advice.
 
-Texte und Grafiken stehen unter CC BY 4.0, Code unter MIT. Kursdaten stammen von Dritten. Alle Angaben mit Stand; Rückblicke sind keine Prognose.
+Texte, Regeln und Grafiken stehen unter CC BY 4.0, Code unter MIT. Eigenes Modell: der Dreier-Kronjuwelen-Index (Dreier Crown Jewels Index), eine regelbasierte Aktienauswahl; Namensnennung „Dreier-Kronjuwelen-Index von Steve Dreier (Dreier Labs), 3kings.dev, CC BY 4.0“. Die Namen sind nicht Teil der Lizenz. Kursdaten stammen von Dritten. Alle Angaben mit Stand; Rückblicke sind keine Prognose.
 
 ## Seiten
 - [Einmalanlage oder Nachkaufen? Rückblick-Test](https://3kings.dev/nachkaufen.html): Bitcoin, S&P 500, Gold, drei Jahre Frist, mit Grenzen

@@ -28,13 +28,18 @@ Zwei Lizenzen, je nach Inhalt / Two licences, by content type:
    TEXTS AND GRAPHICS (rule book, log, page texts, own graphics):
    Creative Commons Attribution 4.0 International (CC BY 4.0)
    https://creativecommons.org/licenses/by/4.0/legalcode
-   Namensnennung / Attribution: "3Kings, 3kings.dev, Steve Dreier"
+   Namensnennung / Attribution: "Dreier-Kronjuwelen-Index von Steve Dreier (Dreier Labs),
+   3kings.dev, CC BY 4.0" / "Dreier Crown Jewels Index by Steve Dreier (Dreier Labs),
+   3kings.dev, CC BY 4.0"; für andere Inhalte / for other content: "3Kings, 3kings.dev,
+   Steve Dreier (Dreier Labs), CC BY 4.0"
 
 Nicht von dieser Lizenz erfasst / Not covered by this licence:
 - Kursdaten und Nachrichten Dritter (z. B. Yahoo, Coinbase) und daraus
   abgeleitete Rohdaten in data/. Price data and news from third parties.
 - Die Schriften in site/fonts/ behalten ihre eigenen Lizenzen (LICENSE-*.txt dort).
   The fonts in site/fonts/ keep their own licences.
-- Namen und Logos / Names and logos (3Kings, Dreier Labs).
+- Namen und Logos / Names and logos (3Kings, Dreier-Kronjuwelen-Index / Dreier Crown
+  Jewels Index, Dreier Labs). CC BY 4.0 räumt keine Markenrechte ein / grants no
+  trademark rights.
 
 Hinweis / Note: Keine Anlageberatung. Not investment advice.
