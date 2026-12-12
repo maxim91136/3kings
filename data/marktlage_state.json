@@ -5,17 +5,15 @@
   "ecb": "y",
   "cpi_us": "r",
   "cpi_ez": "r",
-  "fng": "y",
+  "fng": "r",
   "cfng": "r",
   "vix": "y",
   "cape": "r",
   "buffett": "r",
   "curve": "y"
  },
- "pend": {
-  "fng": "r"
- },
- "daily_date": "2026-12-10",
+ "pend": {},
+ "daily_date": "2026-12-11",
  "pl_below": true,
  "pl_m": "2026-11"
 }

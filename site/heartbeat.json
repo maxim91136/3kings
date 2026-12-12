@@ -1,44 +1,44 @@
 {
- "generated_at": "2026-12-11T21:25:58Z",
- "data_date": "2026-12-10",
+ "generated_at": "2026-12-12T05:44:36Z",
+ "data_date": "2026-12-11",
  "players": {
   "BTC": {
    "champion": "Trend SMA100",
    "strat_weight": 0.0,
    "alloc": 0.2814,
    "target": 0.0,
-   "price": 43044.46382666177,
+   "price": 43510.26235283211,
    "line_n": 100,
-   "vs_line": -0.3272,
-   "dd_high": -0.4831,
-   "dd_ath": -0.5959
+   "vs_line": -0.3184,
+   "dd_high": -0.4775,
+   "dd_ath": -0.5915
   },
   "SPY": {
    "champion": "Trend SMA200",
    "strat_weight": 1.0,
    "alloc": 0.4909,
    "target": 0.4909,
-   "price": 645.8868894601543,
+   "price": 653.8332974877167,
    "line_n": 200,
-   "vs_line": 0.0082,
-   "dd_high": -0.0736,
-   "dd_ath": -0.0736
+   "vs_line": 0.02,
+   "dd_high": -0.0622,
+   "dd_ath": -0.0622
   },
   "GLD": {
    "champion": "Trend SMA200",
    "strat_weight": 0.0,
    "alloc": 0.2277,
    "target": 0.0,
-   "price": 310.4480490268087,
+   "price": 315.9265866320571,
    "line_n": 200,
-   "vs_line": -0.1049,
-   "dd_high": -0.255,
-   "dd_ath": -0.255
+   "vs_line": -0.0879,
+   "dd_high": -0.2418,
+   "dd_ath": -0.2418
   }
  },
  "season": {
-  "day_in_season": 31,
-  "days_left": 32,
+  "day_in_season": 32,
+  "days_left": 31,
   "n_seasons": 38
  },
  "held": {
@@ -62,8 +62,8 @@
    }
   ]
  },
- "shadow": 0.9867,
- "hold": 0.8901,
+ "shadow": 0.9926,
+ "hold": 0.9022,
  "since": "2026-11-16",
  "n_actions": 3,
  "band": 0.05,
@@ -246,6 +246,16 @@
    "cash": "0.5091",
    "shadow": "0.98667",
    "hold": "0.89009",
+   "action": "-"
+  },
+  {
+   "date": "2026-12-11",
+   "BTC": "0.0",
+   "SPY": "0.4909",
+   "GLD": "0.0",
+   "cash": "0.5091",
+   "shadow": "0.99263",
+   "hold": "0.90219",
    "action": "-"
   }
  ]

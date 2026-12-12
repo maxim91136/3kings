@@ -1,9 +1,9 @@
 {
- "today": "2026-12-11",
+ "today": "2026-12-12",
  "season": {
   "n": 38,
-  "day": 31,
-  "left": 32
+  "day": 32,
+  "left": 31
  },
  "items": [
   {
@@ -24,8 +24,8 @@
   {
    "date": "2027-01-28",
    "approx": true,
-   "de": "Saisonprüfung 39: Kronjuwelen, Talent Scouting, Taktikmodell (noch 32 Handelstage)",
-   "en": "Season review 39: Crown Jewels, Talent Scouting, tactical model (32 trading days left)"
+   "de": "Saisonprüfung 39: Kronjuwelen, Talent Scouting, Taktikmodell (noch 31 Handelstage)",
+   "en": "Season review 39: Crown Jewels, Talent Scouting, tactical model (31 trading days left)"
   },
   {
    "date": "2027-11-20",
