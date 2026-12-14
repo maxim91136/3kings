@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "date": "2026-12-14",
+   "published": "14.12., 06:44 Uhr",
+   "published_en": "Dec 14, 6:44 AM CET",
+   "move": false,
+   "headline": "Wochenende: Bitcoin −2,3 % auf 43.854 €, keine größere Bewegung",
+   "headline_en": "Weekend: Bitcoin −2.3 % to €43,854, no major move",
+   "lines": [
+    "Bitcoin 43.854 € (−2,3 % in 24 h, Stand 06:30 Uhr)"
+   ],
+   "lines_en": [
+    "Bitcoin €43,854 (−2.3 % in 24 h, as of 6:30 AM CET)"
+   ],
+   "sources": [
+    {
+     "title": "BTC-ECHO: Bitcoin-Kurs in Euro",
+     "url": "https://www.btc-echo.de/kurs/bitcoin/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-13",
    "published": "13.12., 07:15 Uhr",
    "published_en": "Dec 13, 7:15 AM CET",
