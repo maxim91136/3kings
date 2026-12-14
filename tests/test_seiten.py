@@ -63,7 +63,7 @@ class Seiten(unittest.TestCase):
 
     def test_sitemap_nennt_die_seiten(self):
         sm = (SITE / "sitemap.xml").read_text(encoding="utf-8")
-        for u in ("nachkaufen.html", "en/", "en/dip-buying.html"):
+        for u in ("nachkaufen<", "en/", "en/dip-buying<"):
             self.assertIn("https://3kings.dev/" + u, sm)
 
 

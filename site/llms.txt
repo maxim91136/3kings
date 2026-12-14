@@ -5,11 +5,11 @@
 Texte, Regeln und Grafiken stehen unter CC BY 4.0, Code unter MIT. Eigenes Modell: der Dreier-Kronjuwelen-Index (Dreier Crown Jewels Index), eine regelbasierte Aktienauswahl; Namensnennung „Dreier-Kronjuwelen-Index von Steve Dreier (Dreier Labs), 3kings.dev, CC BY 4.0“. Die Namen sind nicht Teil der Lizenz. Kursdaten stammen von Dritten. Alle Angaben mit Stand; Rückblicke sind keine Prognose.
 
 ## Seiten
-- [Einmalanlage oder Nachkaufen? Rückblick-Test](https://3kings.dev/nachkaufen.html): Bitcoin, S&P 500, Gold, drei Jahre Frist, mit Grenzen
-- [Lump sum or buy more later? (English)](https://3kings.dev/en/dip-buying.html)
+- [Einmalanlage oder Nachkaufen? Rückblick-Test](https://3kings.dev/nachkaufen): Bitcoin, S&P 500, Gold, drei Jahre Frist, mit Grenzen
+- [Lump sum or buy more later? (English)](https://3kings.dev/en/dip-buying)
 - [English overview](https://3kings.dev/en/)
 - [Startseite: Signale, Charts, Marktlage](https://3kings.dev/)
-- [Regelbuch](https://3kings.dev/regeln.html): was heute gilt
-- [Protokoll](https://3kings.dev/protokoll.html): jede Entscheidung, jeder Test, jede Änderung mit Datum
-- [Archiv](https://3kings.dev/archiv.html): tägliche Berichte
+- [Regelbuch](https://3kings.dev/regeln): was heute gilt
+- [Protokoll](https://3kings.dev/protokoll): jede Entscheidung, jeder Test, jede Änderung mit Datum
+- [Archiv](https://3kings.dev/archiv): tägliche Berichte
 - [Feed „Was ist neu“](https://3kings.dev/feed.xml)
