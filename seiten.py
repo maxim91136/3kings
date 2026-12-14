@@ -70,7 +70,7 @@ T = {
          "Ein Rückblick ist kein Beleg für die Zukunft. Keine Anlageberatung."],
   "nr_h": "Nachrechnen",
   "nr": "Befehl <code>python3 accumulate.py</code> im Repository, Daten in <code>data/prices.csv</code>, Quelltext <code>accumulate.py</code>. Diese Seite wird aus demselben Code gebaut (<code>seiten.py</code>).",
-  "lang_label": "English", "lang_href": "/en/dip-buying.html", "self": "https://3kings.dev/nachkaufen.html", "alt_de": "https://3kings.dev/nachkaufen.html", "alt_en": "https://3kings.dev/en/dip-buying.html",
+  "lang_label": "English", "lang_href": "/en/dip-buying", "self": "https://3kings.dev/nachkaufen", "alt_de": "https://3kings.dev/nachkaufen", "alt_en": "https://3kings.dev/en/dip-buying",
   "css": "/seite.css", "home": "/",
  },
  "en": {
@@ -100,7 +100,7 @@ T = {
          "A backtest is no evidence for the future. Not investment advice."],
   "nr_h": "Recompute",
   "nr": "Run <code>python3 accumulate.py</code> in the repository; data in <code>data/prices.csv</code>, source <code>accumulate.py</code>. This page is built from the same code (<code>seiten.py</code>).",
-  "lang_label": "Deutsch", "lang_href": "/nachkaufen.html", "self": "https://3kings.dev/en/dip-buying.html", "alt_de": "https://3kings.dev/nachkaufen.html", "alt_en": "https://3kings.dev/en/dip-buying.html",
+  "lang_label": "Deutsch", "lang_href": "/nachkaufen", "self": "https://3kings.dev/en/dip-buying", "alt_de": "https://3kings.dev/nachkaufen", "alt_en": "https://3kings.dev/en/dip-buying",
   "css": "/seite.css", "home": "/en/",
  },
 }
@@ -159,11 +159,11 @@ EN_INDEX = KOPF.format(html="en", titel="3Kings: the long-term market monitor fo
 </ul>
 <h2>Where to start</h2>
 <ul>
-<li><a href="/en/dip-buying.html">Lump sum or staged entry?</a> A three-year backtest with Bitcoin, the S&amp;P 500 and gold.</li>
+<li><a href="/en/dip-buying">Lump sum or staged entry?</a> A three-year backtest with Bitcoin, the S&amp;P 500 and gold.</li>
 <li><a href="/?lang=en">Today’s simulation, charts and daily market report</a> (live page).</li>
-<li><a href="/regeln.html?lang=en">Rule book</a>: what applies today.</li>
-<li><a href="/protokoll.html?lang=en">Log</a>: every decision, test and change with its date.</li>
-<li><a href="/archiv.html?lang=en">Archive</a> of the daily reports.</li>
+<li><a href="/regeln?lang=en">Rule book</a>: what applies today.</li>
+<li><a href="/protokoll?lang=en">Log</a>: every decision, test and change with its date.</li>
+<li><a href="/archiv?lang=en">Archive</a> of the daily reports.</li>
 <li><a href="/feed.xml">Feed (Atom)</a>: what is new.</li>
 </ul>
 <p class="note">Some entries in the feed and the daily reports are in German.</p>
