@@ -1,16 +1,27 @@
 {
  "start": "2026-11-16",
- "last_date": "2026-12-14",
- "shadow": 0.9872009240227715,
- "hold": 0.8861524798985141,
+ "last_date": "2026-12-15",
+ "shadow": 0.9818443430903906,
+ "hold": 0.8777184945535179,
  "held": {
   "BTC": 0.0,
   "SPY": 0.4909,
   "GLD": 0.0
  },
  "n_actions": 3,
- "last_logged": "2026-12-14",
- "pending": null,
+ "last_logged": "2026-12-15",
+ "pending": {
+  "date": "2026-12-15",
+  "moves": [
+   {
+    "player": "SPY",
+    "name": "S&P 500",
+    "von": 0.4909,
+    "auf": 0.0,
+    "delta": -0.4909
+   }
+  ]
+ },
  "executed": {
   "date": "2026-11-24",
   "signal_date": "2026-11-23",
