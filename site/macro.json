@@ -1,16 +1,16 @@
 {
  "oil": {
   "date": "2026-12-16",
-  "usd": 82.73,
-  "eur": 77.28,
-  "chg1m": -0.0783,
-  "chg1y": 0.5418
+  "usd": 83.91,
+  "eur": 78.39,
+  "chg1m": -0.0651,
+  "chg1y": 0.564
  },
  "us10y": {
-  "date": "2026-12-14",
-  "value": 4.86,
-  "chg1m": -0.29,
-  "chg1y": 0.67
+  "date": "2026-12-16",
+  "value": 4.88,
+  "chg1m": -0.24,
+  "chg1y": 0.73
  },
  "ecb": {
   "date": "2026-12-16",
@@ -19,9 +19,9 @@
  },
  "eurusd": {
   "date": "2026-12-16",
-  "value": 1.0705,
-  "chg1m": -0.029,
-  "chg1y": -0.0893
+  "value": 1.0704,
+  "chg1m": -0.0291,
+  "chg1y": -0.0894
  },
  "cpi_us": {
   "month": "2026-11",
@@ -31,10 +31,7 @@
  "cpi_ez": {
   "month": "2026-11",
   "value": 0.037,
-  "prev": 0.04,
-  "stale": true
+  "prev": 0.04
  },
- "errors": {
-  "cpi_ez": "HTTP Error 500: Internal Server Error"
- }
+ "errors": {}
 }
