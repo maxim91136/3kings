@@ -1,79 +1,79 @@
 {
- "generated_at": "2026-12-16T15:38:57Z",
- "data_date": "2026-12-15",
+ "generated_at": "2026-12-17T05:44:48Z",
+ "data_date": "2026-12-16",
  "players": {
   "BTC": {
    "champion": "Trend SMA100",
    "strat_weight": 0.0,
    "alloc": 0.2814,
    "target": 0.0,
-   "price": 41178.25560830308,
+   "price": 41128.043762857684,
    "line_n": 100,
-   "vs_line": -0.3519,
-   "dd_high": -0.5055,
-   "dd_ath": -0.6134
+   "vs_line": -0.3511,
+   "dd_high": -0.5061,
+   "dd_ath": -0.6138
   },
   "SPY": {
    "champion": "Trend SMA200",
-   "strat_weight": 0.0,
+   "strat_weight": 1.0,
    "alloc": 0.4909,
-   "target": 0.0,
-   "price": 640.9476002978683,
+   "target": 0.4909,
+   "price": 650.9725303908734,
    "line_n": 200,
-   "vs_line": -0.0011,
-   "dd_high": -0.0807,
-   "dd_ath": -0.0807
+   "vs_line": 0.0139,
+   "dd_high": -0.0663,
+   "dd_ath": -0.0663
   },
   "GLD": {
    "champion": "Trend SMA200",
    "strat_weight": 0.0,
    "alloc": 0.2277,
    "target": 0.0,
-   "price": 315.67532812063666,
+   "price": 313.34392743594543,
    "line_n": 200,
-   "vs_line": -0.086,
-   "dd_high": -0.2424,
-   "dd_ath": -0.2424
+   "vs_line": -0.0916,
+   "dd_high": -0.248,
+   "dd_ath": -0.248
   }
  },
  "season": {
-  "day_in_season": 34,
-  "days_left": 29,
+  "day_in_season": 35,
+  "days_left": 28,
   "n_seasons": 38
  },
  "held": {
   "BTC": 0.0,
-  "SPY": 0.4909,
+  "SPY": 0.0,
   "GLD": 0.0
  },
- "cash": 0.5091,
+ "cash": 1.0,
  "moves": [
   {
    "player": "SPY",
    "name": "S&P 500",
-   "von": 0.4909,
-   "auf": 0.0,
-   "delta": -0.4909
+   "von": 0.0,
+   "auf": 0.4909,
+   "delta": 0.4909
   }
  ],
- "moves_date": "2026-12-15",
+ "moves_date": "2026-12-16",
  "executed": {
-  "date": "2026-11-24",
-  "signal_date": "2026-11-23",
+  "date": "2026-12-16",
+  "signal_date": "2026-12-15",
   "moves": [
    {
     "player": "SPY",
     "name": "S&P 500",
-    "von": 0.0,
-    "auf": 0.4909,
-    "delta": 0.4909
+    "von": 0.4909,
+    "auf": 0.0,
+    "delta": -0.4909
    }
   ]
  },
- "shadow": 0.9818,
- "hold": 0.8777,
+ "shadow": 0.9891,
+ "hold": 0.8798,
  "since": "2026-11-16",
- "n_actions": 3,
+ "n_actions": 4,
  "band": 0.05,
  "ledger_tail": [
   {
@@ -285,6 +285,16 @@
    "shadow": "0.98184",
    "hold": "0.87772",
    "action": "Signal S&P 500 0.49->0.00"
+  },
+  {
+   "date": "2026-12-16",
+   "BTC": "0.0",
+   "SPY": "0.0",
+   "GLD": "0.0",
+   "cash": "1.0",
+   "shadow": "0.98914",
+   "hold": "0.87978",
+   "action": "ausgef\u00fchrt S&P 500 0.49->0.00; Signal S&P 500 0.00->0.49"
   }
  ]
 }
