@@ -69,3 +69,20 @@ class Seiten(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Kanonisch(unittest.TestCase):
+    """Search Console: jede HTML-Seite nennt ihre saubere URL (ohne .html), Feed und Sitemap ebenso."""
+
+    def test_canonical_auf_jeder_seite(self):
+        for f in sorted(SITE.rglob("*.html")):
+            if f.name == "404.html":
+                continue
+            html = f.read_text(encoding="utf-8")
+            m = re.search(r'<link rel="canonical" href="([^"]+)">', html)
+            self.assertIsNotNone(m, f"{f.name}: canonical fehlt")
+            self.assertNotIn(".html", m.group(1), f.name)
+
+    def test_keine_html_links_in_feed_und_sitemap(self):
+        for name in ("feed.xml", "sitemap.xml", "neu.json"):
+            self.assertNotRegex((SITE / name).read_text(encoding="utf-8"), r"3kings\.dev/[^\"<]*\.html", name)
