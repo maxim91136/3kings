@@ -51,17 +51,17 @@
   {
    "key": "cfng",
    "name": "Fear & Greed Krypto",
-   "value": "8 · extreme Angst",
+   "value": "10 · extreme Angst",
    "pct": null,
    "since": null,
    "light": "gruen",
    "text": "alternative.me, 0 = extreme Angst, 100 = extreme Gier. Extreme Angst war oft eine Kaufgelegenheit.",
-   "note": "Stand 17.12.2026",
+   "note": "Stand 18.12.2026",
    "higher": null,
    "name_en": "Fear & Greed (crypto)",
    "text_en": "alternative.me, 0 = extreme fear, 100 = extreme greed. Extreme fear was often a buying opportunity.",
-   "value_en": "8 · extreme fear",
-   "note_en": "As of Dec 17, 2026",
+   "value_en": "10 · extreme fear",
+   "note_en": "As of Dec 18, 2026",
    "higher_en": null
   },
   {
