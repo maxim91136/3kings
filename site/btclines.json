@@ -1,12 +1,12 @@
 {
  "start": "2026-11-20",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "rows": [
   {
    "name": "Halten",
-   "fwd": -0.2175,
+   "fwd": -0.2057,
    "w_now": 1.0,
-   "cagr": 0.383,
+   "cagr": 0.385,
    "mdd": 0.827,
    "sharpe": 0.82,
    "switches": 0.0
@@ -51,7 +51,7 @@
    "name": "Mix",
    "fwd": 0.0,
    "w_now": 0.0,
-   "cagr": 0.458,
+   "cagr": 0.457,
    "mdd": 0.652,
    "sharpe": 1.01,
    "switches": 8.0

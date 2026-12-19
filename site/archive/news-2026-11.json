@@ -1,0 +1,37 @@
+{
+ "month": "2026-11",
+ "items": [
+  {
+   "date": "2026-11-18",
+   "published": "20.11., 07:42 Uhr",
+   "published_en": "Nov 20, 7:42 AM CET",
+   "move": true,
+   "headline": "Gold −3,2 % auf 3.404 € je Unze: Erwartung weiterer US-Zinserhöhungen stärkt den Dollar",
+   "headline_en": "Gold −3.2 % to €3,404 per ounce: expectations of further US rate hikes lift the dollar",
+   "lines": [
+    "S&P 500 7.324 Pkt. (−0,3 % in €) · Bitcoin 57.293 € (−2,9 %) · Gold 3.404 € je Unze (−3,2 %)",
+    "Schattenbuch: Elite 6 1,007 · S&P 500 0,997 (in €, seit 17.11.2026)",
+    "Gold (−3,2 % in €): Der Goldpreis fiel am 18.11. auf rund 3.404 € je Unze, den tiefsten Stand seit über einem Jahr, und liegt 25,5 % unter seinem Hoch vom 02.03.2026. Marktberichte nennen den festeren Dollar und eine Wahrscheinlichkeit von rund 96 % für eine Zinserhöhung der US-Notenbank um 0,25 Prozentpunkte im Dezember nach restriktiven Aussagen von Notenbankvertretern."
+   ],
+   "lines_en": [
+    "S&P 500 7,324 pts (−0.3 % in €) · Bitcoin €57,293 (−2.9 %) · Gold €3,404 per ounce (−3.2 %)",
+    "Shadow book: Elite 6 1.007 · S&P 500 0.997 (in €, since Nov 17, 2026)",
+    "Gold (−3.2 % in €): the gold price fell to around €3,404 per ounce on Nov 18, its lowest level in over a year, and is 25.5 % below its high of Mar 2, 2026. Market reports cite a firmer dollar and a roughly 96 % probability of a 0.25 percentage point rate hike by the US Federal Reserve in December after hawkish comments from Fed officials."
+   ],
+   "sources": [
+    {
+     "title": "Trading Economics: Gold Hovers at Near 14-Month Low",
+     "url": "https://tradingeconomics.com/commodity/gold/news/601731"
+    },
+    {
+     "title": "USAGOLD: Gold Breaks Below $3,800 As Fed Hike Odds Lift The Dollar",
+     "url": "https://www.usagold.com/daily-precious-metals-market-report-november-18-2026/"
+    },
+    {
+     "title": "24/7 Wall St.: Gold Is at a 14-Month Low as Traders Bet on More Fed Hikes",
+     "url": "https://247wallst.com/investing/2026/11/18/gold-is-at-a-14-month-low-as-traders-bet-on-more-fed-hikes/"
+    }
+   ]
+  }
+ ]
+}
