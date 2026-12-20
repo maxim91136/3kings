@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "date": "2026-12-20",
+   "published": "20.12., 06:55 Uhr",
+   "published_en": "Dec 20, 6:55 AM CET",
+   "move": false,
+   "headline": "Wochenende: Bitcoin keine größere Bewegung",
+   "headline_en": "Weekend: Bitcoin no major move",
+   "lines": [
+    "Bitcoin 43.969 € (±0,0 % in 24 h, Stand ca. 03:00 Uhr)"
+   ],
+   "lines_en": [
+    "Bitcoin €43,969 (±0.0 % in 24 h, as of approx. 3:00 AM CET)"
+   ],
+   "sources": [
+    {
+     "title": "CoinMarketCap: Bitcoin (BTC) Kurs in Euro",
+     "url": "https://coinmarketcap.com/de/currencies/bitcoin/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-18",
    "published": "19.12., 06:44 Uhr",
    "published_en": "Dec 19, 6:44 AM CET",
