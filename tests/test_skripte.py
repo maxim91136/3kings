@@ -45,7 +45,9 @@ OFFLINE = {
     "totalreturn.py", "valuation.py", "watch.py", "watchdog.py",
 }
 # Dateien, die von der Uhrzeit oder von Live-Quellen abhängen.
-VOLATIL = {"site/fragen.json", "site/heartbeat.json", "site/macro.json", "site/watch.json", "data/candidates.csv",
+# calendar.json, thesen.json, news.json und archive/news-2026-11.json rechnen mit date.today() (Kalender, 30-Tage-Grenze des News-Archivs):
+# der eingecheckte Stand ist der des letzten Datenlaufs, ein Test an einem anderen Tag liefert zwangsläufig andere Werte.
+VOLATIL = {"site/calendar.json", "site/thesen.json", "site/news.json", "site/archive/news-2026-11.json", "site/fragen.json", "site/heartbeat.json", "site/macro.json", "site/watch.json", "data/candidates.csv",
            "data/elite_neustart.json", "data/elite_retro.json"}
 
 
