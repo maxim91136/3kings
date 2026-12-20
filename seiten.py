@@ -129,7 +129,8 @@ def seite_nachkaufen(sp, d):
          f'<h2>{t["vh"]}</h2><ul>' + "".join(f"<li>{x}</li>" for x in t["vl"]) + f'</ul><p class="note">{t["vfuss"]}</p>',
          f'<h2>{t["rh"].format(bis=d["bis"])}</h2>']
     for nm, s in d["spieler"].items():
-        h.append(f'<h3>{t["cap"].format(nm=NM[sp][nm], n=s["n"], first=s["first"], last=s["last"])}</h3><div class="tw"><table><thead><tr>'
+        cap = t["cap"].format(nm=NM[sp][nm], n=s["n"], first=s["first"], last=s["last"])
+        h.append(f'<h3>{cap}</h3><div class="tw" tabindex="0" role="region" aria-label="{cap}"><table><thead><tr>'
                  + "".join(f"<th>{c}</th>" for c in t["cols"]) + "</tr></thead><tbody>")
         for v in "ABCD":
             e, b, w, dd, inv, k = s["rows"][v]
