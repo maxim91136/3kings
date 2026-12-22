@@ -22,6 +22,11 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with: { python-version: "3.12" }
+      - name: Neuesten Stand holen (Sendestand vom vorherigen Lauf)
+        # Ein wartender Lauf checkt sonst seinen eigenen, älteren Commit aus und kennt den Sendestand
+        # (data/tg_sent.json) des Laufs davor nicht: dieselbe Nachricht ginge doppelt raus.
+        if: github.event_name == 'push'
+        run: git fetch origin main && git reset -q --hard origin/main
       - run: |
           if [ "$MODE" = "send" ] || [ -z "$MODE" ]; then python tg.py; else python tg.py "$MODE"; fi
         env:
