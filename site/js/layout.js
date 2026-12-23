@@ -92,9 +92,6 @@
   fragen();akten();kron();
   var gd=app.querySelector("details.more"),tc=app.querySelector(".tagcol");if(gd){gd.classList.add("guide");if(tc)tc.appendChild(gd)}
   return true;}
-  if(bau())return;
-  var mo=new MutationObserver(function(){if(bau())mo.disconnect()});
-  mo.observe(app,{childList:true});
   /* #39: Marktlage und Bitcoin-Check kompakter */
   function kompakt(){
     var gg=document.querySelectorAll("#glance .gg>.gt");
@@ -105,4 +102,8 @@
   }
   var ko=new MutationObserver(function(){if(kompakt())ko.disconnect()});
   ko.observe(app,{childList:true,subtree:true});kompakt();
+  /* zuletzt: waren die Daten schneller als dieses Skript, steht die Seite schon und es ist nichts abzuwarten */
+  if(bau())return;
+  var mo=new MutationObserver(function(){if(bau())mo.disconnect()});
+  mo.observe(app,{childList:true});
 })();
