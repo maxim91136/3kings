@@ -190,7 +190,7 @@ Criterion NOT met (on any point). The S&P 500 remains the core. Caveat: only 13 
 ## 2026-11-21: Monthly power law check for bitcoin (powerlaw.py, fixed before evaluation)
 Midline (fair value): 1.0117e-17 × days^5.82 (days since Jan 3, 2009, in dollars). Floor: 0.42 × midline, matched to the red floor on bitbo on Nov 21, 2026 (about $68,000).
 Check: every completed month at the monthly close (last daily close, dollars). A close below the floor = "floor broken this month". Prices within the month do not count. Shown: current status, consecutive months below, and all months below since 2015.
-Consequence: information only. The buy rule (buy as soon as there is money) is unaffected; the model is adjusted only by explicit decision.
+Consequence: information only. The test rule (at once instead of waiting) is unaffected; the model is adjusted only by explicit decision.
 First evaluation (data from 07/2015): monthly closes below the floor so far only 06/2026 ($58,524, 1.7 % below). Lowest earlier monthly closes: 12/2022 and 09/2015 (each just above the line, 0.43 × midline). November 2026 is running at about 0.36 × midline (as of Nov 20).
 
 ## 2026-11-21: Long-term extension "World vs USA" (fixed before computing; worldlong.py)
@@ -724,3 +724,6 @@ Both only show the past, change no rule and trigger nothing.
 - Rules, calculations and results do not change. If a required series is missing, the run stops and the site keeps its previous state.
 - Recalculating still works: run `python3 kurse_holen.py` first, then the script in question. Older versions of the repository still contain the prices, because its history is not rewritten.
 - The factor comparison stays as of Nov 17, 2026 until it is recalculated by hand. New is `data/monat.json` with the monthly figures for the monthly report.
+
+## 2026-12-23: Wording without a buying line
+- The monthly report ended with a line that sounded like a call to buy. It now reads: “Test result unchanged: waiting was not clearly better in any test. A look back, not investment advice.” The same applies to future reports and to one bracket in an older entry. Rules, calculation and results do not change.
