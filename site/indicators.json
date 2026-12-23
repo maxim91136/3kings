@@ -35,7 +35,7 @@
   {
    "key": "fng",
    "name": "Fear & Greed Aktien",
-   "value": "44 · Angst",
+   "value": "49 · neutral",
    "pct": null,
    "since": null,
    "light": "gelb",
@@ -44,7 +44,7 @@
    "higher": null,
    "name_en": "Fear & Greed (stocks)",
    "text_en": "CNN, 0 = extreme fear, 100 = extreme greed.",
-   "value_en": "44 · fear",
+   "value_en": "49 · neutral",
    "note_en": "As of Dec 23, 2026",
    "higher_en": null
   },
