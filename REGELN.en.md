@@ -684,3 +684,12 @@ Decision: everything legally questionable is removed and replaced. (1) The court
 
 ## 2026-12-12: Dreier Crown Jewels Index (wording only)
 The Crown Jewels Index is now called "Dreier Crown Jewels Index", following the common naming scheme of all Dreier Labs models (decision by Steve, 12 Dec). Rules, members and numbers are unchanged. Credit for reuse: "Dreier Crown Jewels Index by Steve Dreier (Dreier Labs), 3kings.dev, CC BY 4.0"; the names are not part of the licence.
+
+## 2026-12-23: Correction to the S&P 500 savings plan chronicle, and wording
+- Calculation: the chronicle “S&P 500 savings plan” is now recalculated on every run from its start (Nov 17, 2026) using closing prices in euros, like the other chronicles. Before, it kept a stored position. As a result, two days (Dec 14 and 15) appeared twice in the table, and one purchase stayed booked at a provisional price. The same savings plan therefore showed 1.018 in one case file and 1.022 in another (as of Dec 21). Rule, purchase days and amounts stay the same; only the values of Dec 18 and 21 change, by about 0.3 %.
+- Order of the data run: the euro-dollar rate is now fetched before the tactical model and the trend portfolio. Until now both used the previous day’s exchange rate for the latest day. This applies from now on; the past daily values of these two chronicles stay as they are.
+- Wording: “never beat” is now “never clearly beat”. Some variants were narrowly ahead in single evaluations, none met the criteria fixed in advance as a whole. No change to the rules.
+- The case file “Chronicle: S&P 500 savings plan” stayed empty because of an error in the page script; it is shown again.
+- Headings of the blend tests without “best” and “safe enough”: they now say what was measured. The “safety test” is called “stricter test” on the site. Numbers and rules unchanged.
+- **S&P 500 long-term chart:** the line on the site no longer comes from Yahoo month-end closes but from the open Shiller series (PDDL, monthly averages). It ends in 06/2023 because no freely usable series is available after that. Recalculated: 5.9 % a year without dividends, 9.9 % with (12/1927 to 06/2023); declines in monthly averages −85, −43, −44, −51 and −19 % (before, from daily prices, −86, −48, −49, −57 and −34 %). The tests still use daily prices, their results do not change.
+- Market indicators: the sentences saying that high fear “was often a buying opportunity” are removed. Wording only.

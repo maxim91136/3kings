@@ -3,7 +3,9 @@ const EN=LANG==="en";setTimeout(()=>{const a=document.getElementById("rb");if(a)
 if(EN){document.title="3Kings · Log";document.getElementById("back").textContent="← Back to overview";document.getElementById("ttl").textContent="Log";document.getElementById("lead").innerHTML='Every decision, test and change with its date. What applies today is in the <a href="regeln?lang=en">rule book</a>.'}
 const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
 const inl=s=>esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/`(.+?)`/g,"<code>$1</code>")
- .replace(/\b(\d+)\.(\d+)\b/g,EN?"$1.$2":"$1,$2");
+ .replace(/\b(20\d\d)-(\d\d)-(\d\d)\b/g,EN?"$&":"$3.$2.$1")
+ /* Zahlen mit Punkt bekommen im Deutschen ein Komma, Tagesdaten wie 21.12. und Tausender wie 27.499 € nicht */
+ .replace(/(^|[^\d.])(\d+)\.(\d+)(?![\d.]*\.?\d)(\.?)(?=( [€$]| px)?)/g,(z,v,a,b,p,u)=>EN||(u&&b.length===3)||(p&&+a>0&&+a<=31&&/^(0?[1-9]|1[0-2])$/.test(b))?z:v+a+","+b+p);
 function md(t){let o="",list=false,para=[];
  const fp=()=>{if(para.length){o+="<p>"+inl(para.join(" "))+"</p>";para=[]}};
  const fl=()=>{if(list){o+="</ul>";list=false}};

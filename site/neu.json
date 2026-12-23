@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "date": "2026-12-23",
+   "title": "Korrektur: Sparplan-Chronik S&P 500",
+   "link": "https://3kings.dev/protokoll",
+   "text": "Zwei Tage standen doppelt, ein Kauf war zu einem vorläufigen Kurs gebucht. Jetzt wird jeden Tag neu gerechnet, die Regel bleibt.",
+   "title_en": "Correction: S&P 500 savings plan chronicle",
+   "text_en": "Two days were listed twice and one purchase was booked at a provisional price. It is now recalculated daily; the rule stays.",
+   "link_en": "https://3kings.dev/protokoll?lang=en"
+  },
+  {
    "date": "2026-12-10",
    "title": "Einmalanlage oder Nachkaufen? Rückblick-Test",
    "link": "https://3kings.dev/nachkaufen",
