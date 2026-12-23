@@ -190,7 +190,7 @@ Kriterium NICHT erfüllt (in keinem Punkt). Der S&P 500 bleibt Kern. Einschränk
 ## 2026-11-21: Monatlicher Power-Law-Check Bitcoin (powerlaw.py, festgelegt vor der Auswertung)
 Mittellinie (fairer Wert): 1,0117e-17 × Tage^5,82 (Tage seit 3.1.2009, in Dollar). Untergrenze: 0,42 × Mittellinie, abgestimmt auf die rote Untergrenze bei bitbo am 21.11.2026 (rund 68.000 $).
 Prüfung: jeden abgeschlossenen Monat am Monatsschluss (letzter Tagesschluss, Dollar). Schluss unter der Untergrenze = "Untergrenze in diesem Monat gebrochen". Kurse innerhalb des Monats zählen nicht. Gezeigt werden Stand, Monate in Folge darunter und alle Monate darunter seit 2015.
-Folge: nur Information. Die Kaufregel (kaufen, sobald Geld da ist) bleibt unberührt; eine Anpassung des Modells nur per ausdrücklicher Entscheidung.
+Folge: nur Information. Die Testregel (sofort statt warten) bleibt unberührt; eine Anpassung des Modells nur per ausdrücklicher Entscheidung.
 Erste Auswertung (Daten ab 07/2015): Monatsschlüsse unter der Untergrenze bisher nur 06/2026 (58.524 $, 1,7 % darunter). Tiefste frühere Monatsschlüsse: 12/2022 und 09/2015 (je knapp über der Linie, 0,43 × Mittellinie). November 2026 liegt laufend bei etwa 0,36 × Mittellinie (Stand 20.11.).
 
 ## 2026-11-21: Langzeit-Ergänzung "Welt gegen USA" (vorab festgelegt, vor dem Rechnen; worldlong.py)
@@ -723,3 +723,6 @@ Beide zeigen nur Vergangenes, ändern keine Regel und lösen nichts aus.
 - Regeln, Rechenwege und Ergebnisse ändern sich nicht. Fehlt beim Abruf eine nötige Reihe, bricht der Lauf ab und die Seite behält den alten Stand.
 - Nachrechnen geht weiter: zuerst `python3 kurse_holen.py`, dann das jeweilige Skript. Ältere Fassungen des Repositorys enthalten die Kurse noch, weil sein Verlauf nicht umgeschrieben wird.
 - Der Faktor-Vergleich bleibt auf seinem Stand vom 17.11.2026, bis er von Hand neu gerechnet wird. Neu ist `data/monat.json` mit den Monatszahlen für den Monatsbericht.
+
+## 2026-12-23: Wortlaut ohne Kaufsatz
+- Der Monatsbericht endete mit einem Satz, der wie eine Kaufaufforderung klang. Er heißt jetzt: „Testergebnis unverändert: Warten war in keinem Test klar überlegen. Rückblick, keine Anlageberatung.“ Dasselbe gilt für künftige Berichte und für eine Klammer in einem älteren Eintrag. Regeln, Rechnung und Ergebnisse ändern sich nicht.
