@@ -135,3 +135,10 @@ test("alle Skripte unter site/ gehören zu einer Seite", () => {
   const alle = [...fs.readdirSync(SITE).filter((n) => n.endsWith(".js")), ...fs.readdirSync(path.join(SITE, "js")).map((n) => "js/" + n)];
   assert.deepEqual(alle.filter((n) => !eingebunden.has(n)), []);
 });
+
+test("protokoll: Zahlen bekommen im Deutschen ein Komma, Tagesdaten und Tausender bleiben", () => {
+  const quelle = fs.readFileSync(path.join(SITE, "js", "protokoll-1.js"), "utf8");
+  const inl = vm.runInNewContext("const EN=false,esc=(s)=>s;" + quelle.match(/const inl=[\s\S]*?;\n/)[0] + "inl");
+  for (const [ein, aus] of [["bis 2026-12-09.", "bis 09.12.2026."], ["Sharpe 1.25, Stand 21.12.", "Sharpe 1,25, Stand 21.12."], ["seit 17.11.2026", "seit 17.11.2026"],
+    ["27.499 € bei 13.9 %", "27.499 € bei 13,9 %"], ["14. und 15.12.) 1.018", "14. und 15.12.) 1,018"]]) assert.strictEqual(inl(ein), aus);
+});

@@ -42,6 +42,12 @@ def zahl(x, d, sprache):
     return s.replace(".", ",") if sprache == "de" else s
 
 
+def datum(s, sprache):
+    """2026-12-21 -> 21.12.2026 oder Dec 21, 2026."""
+    j, m, t = s.split("-")
+    return f"{t}.{m}.{j}" if sprache == "de" else f"{'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()[int(m) - 1]} {int(t)}, {j}"
+
+
 T = {
  "de": {
   "html": "de", "titel": "Einmalanlage oder gestaffelter Einstieg? Rückblick-Test mit Bitcoin, S&P 500 und Gold · 3Kings",
@@ -65,7 +71,7 @@ T = {
              "Einen klaren Sieger gibt es nicht. Die Unterschiede zwischen Einmalanlage und gestaffeltem Dip-Einstieg sind klein."],
   "gr_h": "Grenzen",
   "gr": ["Die Startfenster überlappen sich (Start alle 21 Handelstage, Frist 756). Die Zahl der Starts täuscht Sicherheit vor; unabhängige Fenster sind es deutlich weniger.",
-         "Die Kursreihen beginnen {von}; der letzte Start liegt {last}. Bei Bitcoin deckt die Reihe nur wenige Marktzyklen ab; längere Bitcoin-Reihen sind hier nicht ausgewertet.",
+         "Die Kursreihen beginnen am {von}; der letzte Start ist der {last}. Bei Bitcoin deckt die Reihe nur wenige Marktzyklen ab; längere Bitcoin-Reihen sind hier nicht ausgewertet.",
          "Kurse in US-Dollar. ETF-Kurse mit Dividenden bereinigt (Yahoo, adjclose), Bitcoin von Coinbase. Steuern, Spreads und Mindestorders sind nicht berücksichtigt.",
          "Ein Rückblick ist kein Beleg für die Zukunft. Keine Anlageberatung."],
   "nr_h": "Nachrechnen",
@@ -95,7 +101,7 @@ T = {
              "There is no clear winner. The differences between lump sum and the staged dip entry are small."],
   "gr_h": "Limits",
   "gr": ["The start windows overlap (a start every 21 trading days, horizon 756). The number of starts suggests more certainty than there is; the independent windows are far fewer.",
-         "The price series begin {von}; the last start is {last}. For Bitcoin the series covers only a few market cycles; longer Bitcoin series are not evaluated here.",
+         "The price series begin on {von}; the last start is {last}. For Bitcoin the series covers only a few market cycles; longer Bitcoin series are not evaluated here.",
          "Prices in US dollars. ETF prices adjusted for dividends (Yahoo, adjclose), Bitcoin from Coinbase. Taxes, spreads and minimum orders are not included.",
          "A backtest is no evidence for the future. Not investment advice."],
   "nr_h": "Recompute",
@@ -127,9 +133,9 @@ def seite_nachkaufen(sp, d):
          f'<h1>{t["h1"]}</h1><p class="lead">{t["lead"]}</p>',
          f'<h2>{t["frage"]}</h2><p>{t["fragetext"]}</p>',
          f'<h2>{t["vh"]}</h2><ul>' + "".join(f"<li>{x}</li>" for x in t["vl"]) + f'</ul><p class="note">{t["vfuss"]}</p>',
-         f'<h2>{t["rh"].format(bis=d["bis"])}</h2>']
+         f'<h2>{t["rh"].format(bis=datum(d["bis"], sp))}</h2>']
     for nm, s in d["spieler"].items():
-        cap = t["cap"].format(nm=NM[sp][nm], n=s["n"], first=s["first"], last=s["last"])
+        cap = t["cap"].format(nm=NM[sp][nm], n=s["n"], first=datum(s["first"], sp), last=datum(s["last"], sp))
         h.append(f'<h3>{cap}</h3><div class="tw" tabindex="0" role="region" aria-label="{cap}"><table><thead><tr>'
                  + "".join(f"<th>{c}</th>" for c in t["cols"]) + "</tr></thead><tbody>")
         for v in "ABCD":
@@ -142,7 +148,7 @@ def seite_nachkaufen(sp, d):
         f"<li>{x.format(a=f('BTC', 'A'), b=f('BTC', 'B'), pb=zahl(r['BTC']['rows']['B'][1], 0, sp), sa=f('SPY', 'A'), sb=f('SPY', 'B'), ga=f('GLD', 'A'), gb=f('GLD', 'B'))}</li>"
         for x in t["lesart"]) + "</ul>")
     h.append(f'<h2>{t["gr_h"]}</h2><ul>' + "".join(
-        f"<li>{x.format(von=d['von'], last=r['BTC']['last'])}</li>" for x in t["gr"]) + "</ul>")
+        f"<li>{x.format(von=datum(d['von'], sp), last=datum(r['BTC']['last'], sp))}</li>" for x in t["gr"]) + "</ul>")
     h.append(f'<h2>{t["nr_h"]}</h2><p>{t["nr"]}</p></main></body></html>\n')
     return "\n".join(h)
 
