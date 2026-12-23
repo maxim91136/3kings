@@ -698,6 +698,7 @@ The Crown Jewels Index is now called "Dreier Crown Jewels Index", following the 
 - Second pass: in the rule book “immediately instead of waiting” is now “waiting was not clearly better”, the note on the removed calculator is replaced. The test result on the start page explains the S&P 500 in half a sentence. Wording only.
 - Headings of the blend tests without “best” and “safe enough”: they now say what was measured. The “safety test” is called “stricter test” on the site. Numbers and rules unchanged.
 - The rule book calls the S&P 500 the “benchmark” instead of the “foundation”; the site says “has stayed ahead so far” instead of “stays ahead”. Wording only.
+- **S&P 500 long-term chart:** the line on the site no longer comes from Yahoo month-end closes but from the open Shiller series (PDDL, monthly averages). It ends in 06/2023 because no freely usable series is available after that. Recalculated: 5.9 % a year without dividends, 9.9 % with (12/1927 to 06/2023); declines in monthly averages −85, −43, −44, −51 and −19 % (before, from daily prices, −86, −48, −49, −57 and −34 %). The tests still use daily prices, their results do not change.
 
 ## 2026-12-23: Time machine and changing crowns (two new displays, rules fixed before calculating)
 Both only show the past, change no rule and trigger nothing.

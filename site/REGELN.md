@@ -697,6 +697,7 @@ Der Kronjuwelen-Index heißt jetzt „Dreier-Kronjuwelen-Index“, nach dem einh
 - Zweiter Durchgang: Im Regelbuch heißt „Sofort statt warten“ jetzt „Warten war nicht klar besser“, der Hinweis auf den entfernten Rechner ist ersetzt. Das Testergebnis auf der Startseite erklärt den S&P 500 in einem Halbsatz. Nur Wortlaut.
 - Überschriften der Mischungs-Tests ohne „am besten“ und „sicher genug“: Sie nennen jetzt, was gemessen wurde. „Sicherheits-Test“ heißt auf der Seite „strengerer Test“. Zahlen und Regeln unverändert.
 - Im Regelbuch heißt der S&P 500 „Maßstab“ statt „Fundament“, auf der Seite „bisher vorn blieb“ statt „vorn bleibt“. Nur Wortlaut.
+- **S&P-500-Langzeitchart:** Die Linie auf der Seite kommt nicht mehr aus Yahoo-Monatsschlüssen, sondern aus der offenen Shiller-Reihe (PDDL, Monatsmittel). Sie endet 06/2023, weil für die Zeit danach eine frei nutzbare Reihe fehlt. Neu gerechnet: 5,9 % pro Jahr ohne Dividenden, 9,9 % mit (12/1927 bis 06/2023); Rückgänge in Monatsmitteln −85, −43, −44, −51 und −19 % (vorher aus Tageskursen −86, −48, −49, −57 und −34 %). Die Tests rechnen unverändert mit Tageskursen, ihre Ergebnisse ändern sich nicht.
 
 ## 2026-12-23: Zeitmaschine und Kronenwechsel (zwei neue Darstellungen, Regeln vor dem Rechnen festgelegt)
 Beide zeigen nur Vergangenes, ändern keine Regel und lösen nichts aus.
