@@ -696,6 +696,7 @@ The Crown Jewels Index is now called "Dreier Crown Jewels Index", following the 
 - The case file “Chronicle: S&P 500 savings plan” stayed empty because of an error in the page script; it is shown again.
 - Translation added: the entry of 2026-12-10 on the look-back test was missing in this English log.
 - Second pass: in the rule book “immediately instead of waiting” is now “waiting was not clearly better”, the note on the removed calculator is replaced. The test result on the start page explains the S&P 500 in half a sentence. Wording only.
+- Headings of the blend tests without “best” and “safe enough”: they now say what was measured. The “safety test” is called “stricter test” on the site. Numbers and rules unchanged.
 
 ## 2026-12-23: Time machine and changing crowns (two new displays, rules fixed before calculating)
 Both only show the past, change no rule and trigger nothing.
