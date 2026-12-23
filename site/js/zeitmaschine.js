@@ -24,7 +24,7 @@ function zeitmaschine(p,x,n,a,b){
   function geruest(){
     box=document.createElement("section");box.id="zm";box.className="panel";box.setAttribute("data-tab","heute");box.setAttribute("aria-labelledby","zm-h");
     box.innerHTML='<div class="zm-k"><div><h2 id="zm-h">'+T("Zeitmaschine","Time machine")+'</h2><p class="zm-f">'+T("Sofort einsteigen oder auf den Absturz warten? Einen Monat seit 1928 aussuchen und sehen, was aus 1.000 Dollar in den größten US-Firmen (S&amp;P 500) wurde.","Invest at once or wait for the crash? Pick a month since 1928 and see what became of 1,000 dollars in the largest US companies (S&amp;P 500).")+'</p></div>'
-      +'<div class="zm-s">'+wahl("zm-x",[10,20,30],x,function(v){return "−"+v+" %"},T("Warten auf einen Sturz von","Wait for a drop of"))+wahl("zm-j",[10,20,30],j,function(v){return v+T(" Jahre"," years")},T("Bilanz nach","Result after"))+'</div></div>'
+      +'<div class="zm-s">'+wahl("zm-x",[10,20,30],x,function(v){return "−"+v+" %"},T("Sturz um","Drop of"))+wahl("zm-j",[10,20,30],j,function(v){return v+T(" Jahre"," years")},T("Bilanz nach","Result after"))+'</div></div>'
       +'<div class="zm-t"><canvas aria-hidden="true"></canvas><div class="zm-a" aria-hidden="true"></div></div>'
       +'<input type="range" id="zm-r" min="0" step="1" aria-label="'+T("Einstiegsmonat","Entry month")+'">'
       +'<div class="chl zm-l"><span style="--c:'+GOLD+'"><i></i>'+T("sofort lag vorn","at once was ahead")+' <b></b></span><span style="--c:'+LILA+'"><i></i>'+T("warten lag vorn","waiting was ahead")+' <b></b></span><span style="--c:'+GRAU+'"><i></i>'+T("gleich, der Sturz war schon da","equal, the drop had already happened")+' <b></b></span></div>'
