@@ -14,4 +14,4 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with: { python-version: "3.12" }
-      - run: pip install -q numpy && python topx.py
+      - run: pip install -q numpy && python kurse_holen.py ind_EURUSD && python topx.py

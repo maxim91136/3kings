@@ -12,6 +12,5 @@ rules:
       - elitebank.yml
       - ftse.yml
       - heartbeat.yml
-      - spx.yml
       - telegram.yml
       - worldlong.yml

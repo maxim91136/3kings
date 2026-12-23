@@ -718,3 +718,9 @@ Both only show the past, change no rule and trigger nothing.
 - **Result 1.1** (−20 %, 20 years, 907 entry months up to 06/2003): at once ahead 281 times, waiting 273 times, equal 353 times. On average 1 became 9.18 at once and 8.80 with waiting. Best case of waiting 52 % more, worst 61 % less.
 - **Cross-checks for 1.1:** short rate (FRED: M1329AUSM193NNBR up to 1933, then TB3MS) at once 293, waiting 261; month-end closes at once 248, waiting 299. So the frequency flips with the data used; on average waiting was never ahead at −20 % and 20 years. All of this is on the page.
 - **Recalculated:** a second, separately written calculation (two accounts, month by month) gives the same result, as does the savings plan correction of the same day.
+
+## 2026-12-23: Raw prices no longer in the repository
+- The daily prices of third parties (Bitcoin, SPY, GLD, S&P 500 from 1927, the shares in the Crown Jewels Index, candidates for the factor comparison, gold per ounce, Wilshire 5000, euro-dollar) are no longer in the public repository. Reason: they belong to the data providers. Every data run now fetches them afresh at the start (`kurse_holen.py`), calculates with them and stores only the results.
+- Rules, calculations and results do not change. If a required series is missing, the run stops and the site keeps its previous state.
+- Recalculating still works: run `python3 kurse_holen.py` first, then the script in question. Older versions of the repository still contain the prices, because its history is not rewritten.
+- The factor comparison stays as of Nov 17, 2026 until it is recalculated by hand. New is `data/monat.json` with the monthly figures for the monthly report.

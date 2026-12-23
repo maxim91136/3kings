@@ -46,9 +46,9 @@ class Chronik(unittest.TestCase):
 
 
 class Datenlauf(unittest.TestCase):
-    def test_wechselkurs_vor_den_euro_chroniken(self):
+    def test_kurse_vor_den_euro_chroniken(self):
         lauf = (ROOT / ".github/workflows/heartbeat.yml").read_text()
-        ort = [lauf.index("python " + s) for s in ("fetch_prices.py", "fetch_indicators.py", "heartbeat.py", "trend16.py")]
+        ort = [lauf.index("python " + s) for s in ("kurse_holen.py", "heartbeat.py", "trend16.py")]
         self.assertEqual(ort, sorted(ort))
 
 

@@ -4,7 +4,7 @@
 Es gibt **keine Auto-Trades**; es erzeugt nur ein tägliches Modellsignal (keine Empfehlung, keine Anlageberatung) und führt eine Chronik.
 
 - `core/lab.py`, `core/team.py` – Strategien und Mannschaftsregeln (Saison 63 Tage, Champion/Herausforderer, Inverse-Vol-Kapital, Bitcoin doppelt gewichtet)
-- `fetch_prices.py` – Kurse (Coinbase/Yahoo, Reserven Binance-Datenhost/Stooq) -> `data/prices.csv`
+- `kurse_holen.py` – holt zuerst die Rohkurse (Yahoo, Coinbase, Reserven Binance-Datenhost/Stooq) nach `data/`. Sie gehören Dritten und liegen deshalb nicht im Repo (`.gitignore`); ohne diesen Schritt laufen die Rechenskripte nicht
 - `heartbeat.py` – Modellsignal + Chronik (`data/ledger.csv`, `data/state.json`) -> `site/heartbeat.json`
 - `site/` – schlichte Seite (Auslieferung über Cloudflare Workers, Assets aus `site/`, siehe `wrangler.jsonc`; kein Build-Befehl)
 - `.github/workflows/heartbeat.yml` – täglicher Lauf Di–Sa 00:30 UTC; Telegram optional. Daneben laufen weitere Workflows (u. a. btclive, dl360, spx, watchdog, silver, topx), siehe `.github/workflows/`.
@@ -22,7 +22,7 @@ Regeln ändern sich nur am Saisonende, nie mitten in der Saison.
 | Frage | Datei |
 |---|---|
 | Was läuft täglich? | `.github/workflows/heartbeat.yml` (Kurse holen, rechnen, committen) |
-| Woher kommen die Kurse? | `fetch_prices.py` -> `data/prices.csv` |
+| Woher kommen die Kurse? | `kurse_holen.py` -> `data/*.csv` (nur lokal und im Datenlauf, nicht im Repo) |
 | Welches Modellsignal liefert der Heartbeat? | `heartbeat.py` -> `site/heartbeat.json` |
 | Welche Regeln gelten? | `core/lab.py` (Strategien), `core/team.py` (Saison, Champion) |
 | Was wurde wann an den Regeln geändert? | `REGELN.md` |
