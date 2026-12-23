@@ -88,7 +88,7 @@ function zeitmaschine(p,x,n,a,b){
     geruest();top.parentNode.insertBefore(box,top.nextSibling);
     [["#zm-x",function(v){x=v}],["#zm-j",function(v){j=v}]].forEach(function(a){q(a[0]).addEventListener("click",function(ev){var b=ev.target.closest("button");if(!b)return;a[1](+b.getAttribute("data-v"));[].forEach.call(q(a[0]).querySelectorAll("button"),function(y){y.setAttribute("aria-pressed",String(y===b))});rechne()})});
     q("#zm-r").addEventListener("input",function(ev){i0=+ev.target.value;zeige()});
-    q(".zm-o").addEventListener("click",function(ev){var b=ev.target.closest("button");if(!b)return;var m=b.getAttribute("data-m"),n=E.filter(Boolean).length;i0=m?R.findIndex(function(z){return z[0]===m}):1+Math.floor(Math.random()*(n-1));zeige()});
+    q(".zm-o").addEventListener("click",function(ev){var b=ev.target.closest("button");if(!b)return;var m=b.getAttribute("data-m"),n=E.filter(Boolean).length;i0=m?R.findIndex(function(z){return z[0]===m}):1+Math.floor(Math.random()*(n-1));if(!E[i0])i0=1;zeige()});
     var zieh=function(ev){var k=cv.getBoundingClientRect(),J0=+R[0][0].slice(0,4)+1,J=+R[R.length-1][0].slice(0,4)-J0+1,s=Math.floor((ev.clientX-k.left)/k.width*J),m=Math.max(0,Math.min(11,Math.floor((ev.clientY-k.top)/k.height*12))),i=1+s*12+m;if(E[i]&&i!==i0){i0=i;zeige()}};
     cv.addEventListener("pointerdown",function(ev){if(ev.pointerType!=="touch")cv.setPointerCapture(ev.pointerId);zieh(ev)});
     cv.addEventListener("pointermove",function(ev){if(ev.buttons)zieh(ev)});

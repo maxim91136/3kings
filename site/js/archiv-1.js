@@ -1,4 +1,4 @@
-const OKL=l=>!/\(Kronjuwelen\)|Crown Jewels?\)|Bester Wert|schwächster Wert|stärkster Wert|[Bb]est stock|[Ww]eakest stock|[Ss]trongest stock|€ eingezahlt|paid in\)|Kaufen, sobald|buy as soon as/.test(String(l)),CLEAN=n=>{(n.items||[]).forEach(x=>{["lines","lines_en"].forEach(k=>{if(Array.isArray(x[k]))x[k]=x[k].filter(OKL)})});return n};
+const OKL=l=>!/\(Kronjuwelen\)|Crown Jewels?\)|Bester Wert|schwächster Wert|stärkster Wert|[Bb]est stock|[Ww]eakest stock|[Ss]trongest stock|€ eingezahlt|^Best .+ weakest |paid in[,)]|Kaufen, sobald|buy as soon as/.test(String(l)),CLEAN=n=>{(n.items||[]).forEach(x=>{["lines","lines_en"].forEach(k=>{if(Array.isArray(x[k]))x[k]=x[k].filter(OKL)})});return n};
 const qs=new URLSearchParams(location.search);let LANG=qs.get("lang")||(()=>{try{return localStorage.getItem("lang")}catch(e){return null}})()||(navigator.language||"de").slice(0,2);if(LANG!=="en")LANG="de";try{localStorage.setItem("lang",LANG)}catch(e){}
 const EN=LANG==="en",T=(de,en)=>EN?en:de,LOC=EN?"en-US":"de-DE";document.documentElement.lang=LANG;
 document.getElementById(EN?"len":"lde").className="on";document.getElementById("back").href="./?lang="+LANG;

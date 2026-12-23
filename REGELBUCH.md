@@ -34,7 +34,7 @@
 - Mittellinie: 1,0117e-17 × Tage seit 3.1.2009 hoch 5,82 (Dollar). Untergrenze: 0,42 × Mittellinie (entspricht der roten Linie bei bitbo). (seit 21.11.2026)
 - Geprüft wird nur der Monatsschluss. Schluss unter der Untergrenze = Untergrenze in diesem Monat gebrochen. Nur Information, die Testregel bleibt unberührt. (seit 21.11.2026)
 
-## Marktbarometer (Ampel in „Lage auf einen Blick“)
+## Marktbarometer (Ampel in der „Marktlage“)
 - Grün ruhig, gelb mittel, rot angespannt. Nur Information, kein Kauf- oder Verkaufssignal, die Testregel bleibt unberührt. (seit 21.11.2026)
 - Angst und Gier: grün ab 50, gelb 25–49, rot unter 25. VIX: grün unter 20, gelb 20–30, rot über 30. (seit 21.11.2026)
 - Tagesänderung S&P 500 und Gold: grün im Plus, gelb bis −2 %, rot darunter; Bitcoin: gelb bis −5 %. Öl (Monat): grün bis +5 %, gelb bis +15 %, rot darüber. (seit 21.11.2026)

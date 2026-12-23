@@ -33,7 +33,7 @@
 - Midline: 1.0117e-17 × days since Jan 3, 2009 to the power of 5.82 (dollars). Floor: 0.42 × midline (matches the red line on bitbo). (since Nov 21, 2026)
 - Only the monthly close is checked. A close below the floor = floor broken this month. Information only, the test rule is unaffected. (since Nov 21, 2026)
 
-## Market barometer (traffic lights in "At a glance")
+## Market barometer (traffic lights in “Market conditions”)
 - Green calm, yellow moderate, red stressed. Information only, not a buy or sell signal; the test rule is unaffected. (since Nov 21, 2026)
 - Fear & Greed: green from 50, yellow 25–49, red below 25. VIX: green below 20, yellow 20–30, red above 30. (since Nov 21, 2026)
 - Daily change S&P 500 and gold: green when up, yellow down to −2 %, red below; bitcoin: yellow down to −5 %. Oil (month): green up to +5 %, yellow up to +15 %, red above. (since Nov 21, 2026)
