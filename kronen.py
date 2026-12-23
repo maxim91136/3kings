@@ -27,7 +27,7 @@ def jahre(spx, gold_monat, gold_tag, btc, div=None):
 
 
 def krone(zeile):
-    return max((v, k) for k, v in zip(("SPY", "GLD", "BTC"), zeile[1:]) if v is not None)[1]
+    return max((v, k) for k, v in zip(("SPY", "GLD", "BTC"), zeile[1:], strict=True) if v is not None)[1]
 
 
 def rechnen():
@@ -54,7 +54,7 @@ def main():
     fertig = zeilen if stand[5:] >= "12-31" else zeilen[:-1]
     n = {k: sum(krone(z) == k for z in fertig) for k in ("SPY", "GLD", "BTC")}
     mit = jahre(*quellen, div=dividenden())
-    zusatz = [z[0] for z, w in zip(fertig, mit) if krone(z) != krone(w)]
+    zusatz = [z[0] for z, w in zip(fertig, mit, strict=False) if krone(z) != krone(w)]
     json.dump({"stand": stand, "vorlaeufig": len(fertig) < len(zeilen), "kronen": n, "mit_dividenden": zusatz, "jahre": zeilen}, open("site/kronen.json", "w"), separators=(",", ":"))
     print("Kronen", n, "zusätzlich an den S&P 500 mit Dividenden:", zusatz)
 

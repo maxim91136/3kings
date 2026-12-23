@@ -13,7 +13,7 @@ def mit_dividenden(reihe):
     """Zwei Reihen auf derselben Monatsachse: Kurs mit wieder angelegten Dividenden und Bargeld zum langen US-Zins (Shiller)."""
     sh = {r["Date"][:7]: r for r in csv.DictReader(open("data/shiller.csv"))}
     ertrag, bar = [1.0], [1.0]
-    for (_, p0), (m, p1) in zip(reihe, reihe[1:]):
+    for (_, p0), (m, p1) in zip(reihe, reihe[1:], strict=False):
         r = sh.get(m)
         if not r or float(r["Dividend"] or 0) <= 0 or float(r["Long Interest Rate"] or 0) <= 0:
             break

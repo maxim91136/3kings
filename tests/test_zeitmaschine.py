@@ -40,7 +40,7 @@ class Zeitmaschine(unittest.TestCase):
             browser = json.loads(subprocess.run(["node", "-e", code], capture_output=True, text=True, check=True).stdout)
             soll = zm.vergleich(p, x, j)
             self.assertEqual(len(browser), len(soll))
-            for i, (b, (s, w, k)) in enumerate(zip(browser, soll)):
+            for i, (b, (s, w, k)) in enumerate(zip(browser, soll, strict=True)):
                 self.assertAlmostEqual(b["s"], s)
                 self.assertAlmostEqual(b["w"], w)
                 self.assertEqual(b["k"], -1 if k is None else i + k)
