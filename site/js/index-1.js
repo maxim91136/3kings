@@ -5,6 +5,7 @@ const qs=new URLSearchParams(location.search);
 let LANG=qs.get("lang")||(()=>{try{return localStorage.getItem("lang")}catch(e){return null}})()||(navigator.language||"de").slice(0,2);
 if(LANG!=="en")LANG="de";try{localStorage.setItem("lang",LANG)}catch(e){}
 document.documentElement.lang=LANG;
+if(LANG==="en")document.title="3Kings: Long-term monitor for the S&P 500, Bitcoin and gold";
 const EN=LANG==="en",T=(de,en)=>EN?en:de,LOC=EN?"en-US":"de-DE",DS=EN?".":",";
 /* Echtes Minus, kein „−0,0“. */
 const fx=(x,d)=>(+x).toFixed(d).replace(/^-(?=[0.]*$)/,"").replace("-","−").replace(".",DS);
