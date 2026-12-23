@@ -695,3 +695,12 @@ The Crown Jewels Index is now called "Dreier Crown Jewels Index", following the 
 - Addendum to the entry of Dec 11, item (3): members and values of the Crown Jewels Index have been back in the case file since the afternoon of the same day (ordered by return, risk next to it, no words of recommendation). This was missing here.
 - The case file “Chronicle: S&P 500 savings plan” stayed empty because of an error in the page script; it is shown again.
 - Translation added: the entry of 2026-12-10 on the look-back test was missing in this English log.
+
+## 2026-12-23: Time machine and changing crowns (two new displays, rules fixed before calculating)
+Both only show the past, change no rule and trigger nothing.
+- **Time machine, data:** S&P 500, month-end closes since 12/1927 (`site/spx_long.json`, price index in dollars). Without dividends, interest on cash, costs, taxes and inflation. Calculated in the browser.
+- **Time machine, comparison:** “At once” buys at the close of the chosen month. “Waiting” buys at the first month-end close from that month on that is at least X % below the highest month-end close up to then. Until then the money stays in cash, for the whole horizon if the mark is never reached.
+- **Time machine, settings:** X = 10, 20 or 30 %, horizon 10, 20 or 30 years. Default 20 % and 20 years. Only entry months with a complete horizon count. If the mark is already reached in the entry month, both are the same and count as “equal”.
+- **Time machine, cross-check:** the same calculation with dividends and three-month interest as far as the data reach; the result is stated here even if it turns out differently.
+- **Changing crowns:** for every calendar year since 1975 the king with the highest change over the year wears the crown. Year-end against year-end in dollars: S&P 500 without dividends, gold (up to 2000 the December value from `gold_long.csv`, afterwards the last daily value from `gold_spot.csv`), Bitcoin from 2013. The current year is marked as provisional and does not count.
+- **Changing crowns, cross-check:** counted is in how many years the S&P 500 with dividends (Shiller) would additionally get the crown.

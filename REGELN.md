@@ -694,3 +694,12 @@ Der Kronjuwelen-Index heißt jetzt „Dreier-Kronjuwelen-Index“, nach dem einh
 - Wortlaut: „in keinem Test überlegen“ heißt jetzt „in keinem Test klar überlegen“. Einzelne Varianten lagen in einzelnen Auswertungen knapp vorn, keine erfüllte die vorab festgelegten Kriterien insgesamt. Im Regelbuch heißt „Kaufregel“ jetzt überall „Testregel“ (wie auf der Seite seit 11.12.). Keine Änderung der Regeln.
 - Nachtrag zum Eintrag vom 11.12., Punkt (3): Mitglieder und Werte des Kronjuwelen-Index stehen seit dem Nachmittag desselben Tages wieder in der Akte (Reihenfolge nach Rendite, Risiko daneben, ohne Empfehlungsworte). Das war hier nicht eingetragen.
 - Die Akte „Chronik Sparplan S&P 500“ blieb wegen eines Fehlers im Seitenskript leer; sie wird wieder angezeigt.
+
+## 2026-12-23: Zeitmaschine und Kronenwechsel (zwei neue Darstellungen, Regeln vor dem Rechnen festgelegt)
+Beide zeigen nur Vergangenes, ändern keine Regel und lösen nichts aus.
+- **Zeitmaschine, Daten:** S&P 500, Monatsschlüsse seit 12/1927 (`site/spx_long.json`, Kursindex in Dollar). Ohne Dividenden, ohne Zins auf Bargeld, ohne Kosten, Steuern und Inflation. Gerechnet wird im Browser.
+- **Zeitmaschine, Vergleich:** „Sofort“ kauft zum Schluss des gewählten Monats. „Warten“ kauft zum ersten Monatsschluss ab diesem Monat, der mindestens X % unter dem bis dahin höchsten Monatsschluss liegt. Bis dahin bleibt das Geld bar, auch über die ganze Frist, wenn die Marke nie erreicht wird.
+- **Zeitmaschine, Einstellungen:** X = 10, 20 oder 30 %, Frist 10, 20 oder 30 Jahre. Voreinstellung 20 % und 20 Jahre. Gezählt werden nur Einstiegsmonate mit vollständiger Frist. Ist die Marke schon im Einstiegsmonat erreicht, sind beide gleich und werden als „gleich“ gezählt.
+- **Zeitmaschine, Gegenprobe:** dieselbe Rechnung mit Dividenden und Dreimonatszins, soweit die Daten reichen; das Ergebnis wird hier genannt, auch wenn es anders ausfällt.
+- **Kronenwechsel:** Für jedes Kalenderjahr seit 1975 trägt der König mit der höchsten Jahresveränderung die Krone. Jahresschluss gegen Jahresschluss in Dollar: S&P 500 ohne Dividenden, Gold (bis 2000 Dezemberwert aus `gold_long.csv`, danach letzter Tageswert aus `gold_spot.csv`), Bitcoin ab 2013. Das laufende Jahr ist als vorläufig markiert und zählt nicht mit.
+- **Kronenwechsel, Gegenprobe:** Es wird gezählt, in wie vielen Jahren der S&P 500 mit Dividenden (Shiller) die Krone zusätzlich bekäme.
