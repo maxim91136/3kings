@@ -687,3 +687,10 @@ Entscheidung: Alles rechtlich Bedenkliche wird entfernt und ersetzt. (1) Der Hof
 
 ## 2026-12-12: Dreier-Kronjuwelen-Index (nur Wortlaut)
 Der Kronjuwelen-Index heißt jetzt „Dreier-Kronjuwelen-Index“, nach dem einheitlichen Namensschema aller Dreier-Labs-Modelle (Entscheidung Steve, 12.12.). Regeln, Mitglieder und Zahlen bleiben unverändert. Namensnennung für Nachnutzung: „Dreier-Kronjuwelen-Index von Steve Dreier (Dreier Labs), 3kings.dev, CC BY 4.0“; die Namen sind nicht Teil der Lizenz.
+
+## 2026-12-23: Korrektur an der Sparplan-Chronik S&P 500 und Wortlaut
+(1) Rechenweise: Die Chronik „Sparplan S&P 500“ wird bei jedem Lauf ab dem Start (17.11.2026) neu aus den Schlusskursen in Euro gerechnet, wie die anderen Chroniken. Vorher hielt sie einen gespeicherten Bestand fest. Folge: Zwei Tage (14. und 15.12.) standen doppelt in der Tabelle, und ein Kauf blieb zu einem vorläufigen Kurs gebucht. Derselbe Sparplan stand deshalb mit 1,018 in der einen und 1,022 in der anderen Akte (Stand 21.12.). Regel, Kauftage und Beträge bleiben gleich; es ändern sich nur die Werte vom 18. und 21.12. um rund 0,3 %.
+(2) Reihenfolge im Datenlauf: Der Euro-Dollar-Kurs wird jetzt vor dem Taktikmodell und dem Trendportfolio geholt. Bisher rechneten beide den jeweils letzten Tag mit dem Wechselkurs vom Vortag. Das gilt ab jetzt; die bisherigen Tageswerte dieser beiden Chroniken bleiben unverändert stehen.
+(3) Wortlaut: „in keinem Test überlegen“ heißt jetzt „in keinem Test klar überlegen“. Einzelne Varianten lagen in einzelnen Auswertungen knapp vorn, keine erfüllte die vorab festgelegten Kriterien insgesamt. Im Regelbuch heißt „Kaufregel“ jetzt überall „Testregel“ (wie auf der Seite seit 11.12.). Keine Änderung der Regeln.
+(4) Nachtrag zum Eintrag vom 11.12., Punkt (3): Mitglieder und Werte des Kronjuwelen-Index stehen seit dem Nachmittag desselben Tages wieder in der Akte (Reihenfolge nach Rendite, Risiko daneben, ohne Empfehlungsworte). Das war hier nicht eingetragen.
+(5) Die Akte „Chronik Sparplan S&P 500“ blieb wegen eines Fehlers im Seitenskript leer; sie wird wieder angezeigt.

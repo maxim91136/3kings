@@ -7,9 +7,9 @@
 - Gerechnet wird in Euro, mit Dividenden, wo verfügbar. (seit 18.11.2026)
 - Nur Information: Es werden keine Aufträge ausgelöst, keine Anlageberatung. Die Seite nennt keine persönlichen Bestände. (seit 19.11.2026)
 
-## Kaufregel
+## Testregel
 - **Erholung nach Abstürzen** (Test vom 22.11.2026, Regeln vorab): Phasen mit mindestens 20 % Rückgang vom Allzeithoch (S&P 500, Monatsschluss 1927 bis Okt 2026, Kursindex in Dollar). Verglichen: Einmalanlage im Hochmonat gegen Sparplan ohne Pause ab dem Hochmonat, jeweils Monate bis wieder im Plus. Hypothese: Sparplan früher in mindestens zwei Dritteln der Phasen. Blick zurück, keine Empfehlung. (seit 22.11.2026)
-- **Kaufen, sobald Geld da ist.** Getestet für S&P 500 (ab 1928), Gold (ab 1975), Bitcoin (ab 2013) und 138 Einzelaktien (ab 2006): Warten auf Rücksetzer, Abstand zum Hoch, günstigere Bewertung, Angst-Signale, Einstieg in Stufen oder eine Crash-Reserve brachten in keinem Test mehr. (seit 18.11.2026)
+- **Sofort statt warten.** Getestet für S&P 500 (ab 1928), Gold (ab 1975), Bitcoin (ab 2013) und 138 Einzelaktien (ab 2006): Warten auf Rücksetzer, Abstand zum Hoch, günstigere Bewertung, Angst-Signale, Einstieg in Stufen oder eine Crash-Reserve brachten in keinem Test klar mehr. (seit 18.11.2026)
 - **Fundament ist der S&P 500** (König der Könige). Kein getesteter Herausforderer schlug ihn dauerhaft: FTSE All-World, Welt inklusive Schwellenländer, nur die Größten, Faktor-ETFs, Trendfilter, Regel-Auswahl der Kronjuwelen. (seit 21.11.2026)
 - Bitcoin und Gold sind Satelliten. Bitcoin nur direkt, ohne Hebel.
 - Die Aufteilung im Rechner ist frei wählbar, voreingestellt je ein Drittel, bewusst neutral: Die Seite will niemanden beeinflussen, auch nicht dort, wo Testergebnisse eine andere Aufteilung zeigen. Eine andere Voreinstellung nur, wenn alle vorab festgelegten Sicherheits-Bedingungen erfüllt sind (REGELN 22.11.2026). Die Testergebnisse zur Aufteilung stehen unter dem Rechner. (seit 22.11.2026)
@@ -32,23 +32,23 @@
 
 ## Bitcoin: Power-Law-Check
 - Mittellinie: 1,0117e-17 × Tage seit 3.1.2009 hoch 5,82 (Dollar). Untergrenze: 0,42 × Mittellinie (entspricht der roten Linie bei bitbo). (seit 21.11.2026)
-- Geprüft wird nur der Monatsschluss. Schluss unter der Untergrenze = Untergrenze in diesem Monat gebrochen. Nur Information, die Kaufregel bleibt unberührt. (seit 21.11.2026)
+- Geprüft wird nur der Monatsschluss. Schluss unter der Untergrenze = Untergrenze in diesem Monat gebrochen. Nur Information, die Testregel bleibt unberührt. (seit 21.11.2026)
 
 ## Marktbarometer (Ampel in „Lage auf einen Blick“)
-- Grün ruhig, gelb mittel, rot angespannt. Nur Information, kein Kauf- oder Verkaufssignal, die Kaufregel bleibt unberührt. (seit 21.11.2026)
+- Grün ruhig, gelb mittel, rot angespannt. Nur Information, kein Kauf- oder Verkaufssignal, die Testregel bleibt unberührt. (seit 21.11.2026)
 - Angst und Gier: grün ab 50, gelb 25–49, rot unter 25. VIX: grün unter 20, gelb 20–30, rot über 30. (seit 21.11.2026)
 - Tagesänderung S&P 500 und Gold: grün im Plus, gelb bis −2 %, rot darunter; Bitcoin: gelb bis −5 %. Öl (Monat): grün bis +5 %, gelb bis +15 %, rot darüber. (seit 21.11.2026)
 - US-Zins 10 Jahre: grün unter 4 %, gelb bis 4,75 %, rot darüber. EZB-Einlagenzins: grün bis 2,25 %, gelb bis 3 %, rot darüber. Inflation USA und Eurozone: grün bis 2,5 %, gelb bis 3,5 %, rot darüber. Euro in Dollar: ohne Farbe. (seit 21.11.2026)
 - Zusätzlich Shiller-KGV: grün unter 20, gelb bis 30, rot darüber. Buffett-Indikator: grün unter 100 %, gelb bis 150 %, rot darüber. Zinskurve 10 J − 2 J: grün ab +0,5 Prozentpunkten, gelb 0 bis 0,5, rot negativ. (seit 21.11.2026)
-- Ein Block „Marktlage“ oben auf der Seite: Kacheln, darunter Details zu allen Indikatoren als Text ohne eigene Farbe. Indikatoren ändern die Kaufregel nur, wenn sie einen Test gegen „sofort kaufen“ bestehen; bisher hat das keiner. (seit 21.11.2026)
+- Ein Block „Marktlage“ oben auf der Seite: Kacheln, darunter Details zu allen Indikatoren als Text ohne eigene Farbe. Indikatoren ändern die Testregel nur, wenn sie einen Test gegen „sofort kaufen“ bestehen; bisher hat das keiner. (seit 21.11.2026)
 - Bitcoin zur Power-Law-Mitte (Kurs geteilt durch Mittellinie): rot unter der Untergrenze (42 %), grün bis 100 %, gelb bis 200 %, rot darüber. Sechzehn Kacheln, damit das Raster aufgeht. (seit 21.11.2026)
 - Farben und Werte werden täglich in data/barometer.csv festgehalten (Vorwärtstest der Thesen). (seit 21.11.2026)
-- Thesen, vorab festgelegt (Rendite jeweils 12 Monate nach dem Tag, verglichen mit dem Durchschnitt aller Tage): A) Angst und Gier Aktien rot und VIX rot: S&P 500 danach besser als im Schnitt. B) US-Inflation rot und US-Zins rot: S&P 500 danach schwächer. C) Die Zahl roter Kacheln sagt nichts über den S&P 500 danach. D) Angst und Gier Krypto rot und Bitcoin unter der Power-Law-Mitte: Bitcoin danach besser als im Schnitt. Prüfung rückwirkend, soweit Daten reichen, und vorwärts ab 21.11.2026, erste Bewertung November 2027. Bestätigte Thesen werden nur als Einordnung gezeigt, die Kaufregel bleibt. (seit 21.11.2026)
+- Thesen, vorab festgelegt (Rendite jeweils 12 Monate nach dem Tag, verglichen mit dem Durchschnitt aller Tage): A) Angst und Gier Aktien rot und VIX rot: S&P 500 danach besser als im Schnitt. B) US-Inflation rot und US-Zins rot: S&P 500 danach schwächer. C) Die Zahl roter Kacheln sagt nichts über den S&P 500 danach. D) Angst und Gier Krypto rot und Bitcoin unter der Power-Law-Mitte: Bitcoin danach besser als im Schnitt. Prüfung rückwirkend, soweit Daten reichen, und vorwärts ab 21.11.2026, erste Bewertung November 2027. Bestätigte Thesen werden nur als Einordnung gezeigt, die Testregel bleibt. (seit 21.11.2026)
 
 ## Taktikmodell 3 Könige (Prüfstand, ohne Handelsrelevanz)
 - Die drei Könige S&P 500, Bitcoin und Gold, in Euro. S&P 500 und Gold spielen fest Trend (200-Tage-Linie); für Bitcoin wird zum Saisonstart aus den Kandidaten gewählt (Rückblick 504 Handelstage). (seit 18.11.2026)
 - Kapitalverteilung nach Schwankung (inverse Volatilität), Bitcoin-Gewicht doppelt, nie mehr als 100 %, kein Hebel. Umgeschichtet wird erst ab 5 Punkten Abweichung. (seit 18.11.2026)
-- Signal zum Schlusskurs; umgeschichtet wird im Chronik erst zum Schlusskurs des nächsten Handelstags (wie real möglich). Jedes Signal wird bis dahin angezeigt und privat per Telegram gemeldet. (seit 21.11.2026)
+- Signal zum Schlusskurs; umgeschichtet wird in der Chronik erst zum Schlusskurs des nächsten Handelstags (wie real möglich). Jedes Signal wird bis dahin angezeigt und privat per Telegram gemeldet. (seit 21.11.2026)
 - Bitcoin-Kandidaten ab der nächsten Saison (Saison 39, ca. Ende Januar 2027) zusätzlich: Trend-Mix aus 50-, 100-, 200- und 300-Tage-Linie, anteilig investiert (je Linie ein Viertel). Gewählt wird wie immer per Rückblick über 504 Handelstage. (seit 21.11.2026)
 - Bitcoin-Linien im Vergleich (nur Information): Halten, Linie 50, 100, 200, 300 und Mix werden nebeneinander geführt, vorwärts ab 20.11.2026 und als Rückblick, alle Ergebnisse, nicht nur das beste. Kosten 0,1 % je Seite. (seit 21.11.2026)
 - Eine Saison dauert 63 Handelstage; Regeln ändern sich nur am Saisonende. (seit 18.11.2026)

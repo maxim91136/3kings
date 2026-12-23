@@ -684,3 +684,10 @@ Decision: everything legally questionable is removed and replaced. (1) The court
 
 ## 2026-12-12: Dreier Crown Jewels Index (wording only)
 The Crown Jewels Index is now called "Dreier Crown Jewels Index", following the common naming scheme of all Dreier Labs models (decision by Steve, 12 Dec). Rules, members and numbers are unchanged. Credit for reuse: "Dreier Crown Jewels Index by Steve Dreier (Dreier Labs), 3kings.dev, CC BY 4.0"; the names are not part of the licence.
+
+## 2026-12-23: Correction to the S&P 500 savings plan chronicle, and wording
+(1) Calculation: the chronicle “S&P 500 savings plan” is now recalculated on every run from its start (Nov 17, 2026) using closing prices in euros, like the other chronicles. Before, it kept a stored position. As a result, two days (Dec 14 and 15) appeared twice in the table, and one purchase stayed booked at a provisional price. The same savings plan therefore showed 1.018 in one case file and 1.022 in another (as of Dec 21). Rule, purchase days and amounts stay the same; only the values of Dec 18 and 21 change, by about 0.3 %.
+(2) Order of the data run: the euro-dollar rate is now fetched before the tactical model and the trend portfolio. Until now both used the previous day’s exchange rate for the latest day. This applies from now on; the past daily values of these two chronicles stay as they are.
+(3) Wording: “never beat” is now “never clearly beat”. Some variants were narrowly ahead in single evaluations, none met the criteria fixed in advance as a whole. In the rule book, “buy rule” is now “test rule” throughout (as on the site since Dec 11). No change to the rules.
+(4) Addendum to the entry of Dec 11, item (3): members and values of the Crown Jewels Index have been back in the case file since the afternoon of the same day (ordered by return, risk next to it, no words of recommendation). This was missing here.
+(5) The case file “Chronicle: S&P 500 savings plan” stayed empty because of an error in the page script; it is shown again.
