@@ -10,7 +10,7 @@
 ## Testregel
 - **Erholung nach Abstürzen** (Test vom 22.11.2026, Regeln vorab): Phasen mit mindestens 20 % Rückgang vom Allzeithoch (S&P 500, Monatsschluss 1927 bis Okt 2026, Kursindex in Dollar). Verglichen: Einmalanlage im Hochmonat gegen Sparplan ohne Pause ab dem Hochmonat, jeweils Monate bis wieder im Plus. Hypothese: Sparplan früher in mindestens zwei Dritteln der Phasen. Blick zurück, keine Empfehlung. (seit 22.11.2026)
 - **Warten war nicht klar besser.** Getestet für S&P 500 (ab 1928), Gold (ab 1975), Bitcoin (ab 2013) und 138 Einzelaktien (ab 2006): Warten auf Rücksetzer, Abstand zum Hoch, günstigere Bewertung, Angst-Signale, Einstieg in Stufen oder eine Crash-Reserve brachten in keinem Test klar mehr. (seit 18.11.2026)
-- **Fundament ist der S&P 500** (König der Könige). Kein getesteter Herausforderer schlug ihn dauerhaft: FTSE All-World, Welt inklusive Schwellenländer, nur die Größten, Faktor-ETFs, Trendfilter, Regel-Auswahl der Kronjuwelen. (seit 21.11.2026)
+- **Maßstab ist der S&P 500** (König der Könige), gemeint sind die rund 500 größten US-Firmen. Kein getesteter Herausforderer schlug ihn dauerhaft: FTSE All-World, Welt inklusive Schwellenländer, nur die Größten, Faktor-ETFs, Trendfilter, Regel-Auswahl der Kronjuwelen. (seit 21.11.2026)
 - Bitcoin und Gold laufen als Prüflinge neben dem S&P 500. Gerechnet wird Bitcoin direkt und ohne Hebel.
 - Eine Aufteilung schlägt die Seite nicht vor. Der frühere Rechner dafür ist seit 11.12.2026 entfernt; die Rückblick-Tests zur Mischung stehen unter „Fragen und Antworten“.
 
