@@ -49,13 +49,14 @@ def main():
               "gold_euro_je_unze": euro(lies("gold_spot", "value"), fx)}
     with open("data/elite_members.json") as f:
         mitglieder = json.load(f)
-    werte = [euro(lies("elite", m), fx) for m in mitglieder]
+    werte = {m: euro(lies("elite", m), fx) for m in mitglieder}
     out = {"bis": letzter, "monate": {}}
     for monat in sorted({d[:7] for d in btc})[-2:]:
-        teile = [z["monat"] for z in (zahlen(w, monat) for w in werte) if z]
+        teile = {m: z["monat"] for m, z in ((m, zahlen({d: v for d, v in w.items() if d <= letzter}, monat)) for m, w in werte.items()) if z}
         out["monate"][monat] = {
             **{n: zahlen({d: v for d, v in r.items() if d <= letzter}, monat) for n, r in reihen.items()},
-            "kronjuwelen_gleich_gewichtet": {"werte": len(teile), "monat": round(sum(teile) / len(teile), 4)} if teile else None}
+            "kronjuwelen_gleich_gewichtet": {"werte": len(teile), "monat": round(sum(teile.values()) / len(teile), 4),
+                                             **{n: {"symbol": m, "monat": teile[m]} for n, m in (("bester", max(teile, key=teile.get)), ("schwaechster", min(teile, key=teile.get)))}} if teile else None}
     with open("data/monat.json", "w") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     print("monat.json:", ", ".join(out["monate"]), "bis", letzter)
