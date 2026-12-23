@@ -695,3 +695,4 @@ Der Kronjuwelen-Index heißt jetzt „Dreier-Kronjuwelen-Index“, nach dem einh
 - Nachtrag zum Eintrag vom 11.12., Punkt (3): Mitglieder und Werte des Kronjuwelen-Index stehen seit dem Nachmittag desselben Tages wieder in der Akte (Reihenfolge nach Rendite, Risiko daneben, ohne Empfehlungsworte). Das war hier nicht eingetragen.
 - Die Akte „Chronik Sparplan S&P 500“ blieb wegen eines Fehlers im Seitenskript leer; sie wird wieder angezeigt.
 - Zweiter Durchgang: Im Regelbuch heißt „Sofort statt warten“ jetzt „Warten war nicht klar besser“, der Hinweis auf den entfernten Rechner ist ersetzt. Das Testergebnis auf der Startseite erklärt den S&P 500 in einem Halbsatz. Nur Wortlaut.
+- Überschriften der Mischungs-Tests ohne „am besten“ und „sicher genug“: Sie nennen jetzt, was gemessen wurde. „Sicherheits-Test“ heißt auf der Seite „strengerer Test“. Zahlen und Regeln unverändert.
