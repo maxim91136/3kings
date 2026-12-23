@@ -50,6 +50,7 @@ jobs:
       - run: timeout 120 python macro.py || true
       - run: python powerlaw.py || true
       - run: python goldvs.py || true
+      - run: python kronen.py || true     # nach fetch_spx, fetch_spot und fetch_prices
       - run: python calendar_.py || true
       - run: python assets.py || true
       - run: python barometer.py || true
