@@ -39,10 +39,10 @@ OFFLINE = {
     "calendar_.py", "einmal.py", "elite_neustart.py", "eliteretro.py", "fetch_candidates.py", "elite_review.py", "elite_steady.py", "elitecheck.py", "elitescreen.py", "erholung.py",
     "eurtest.py", "feed.py", "fragen.py", "fragen10.py", "fragen2.py", "fragen3.py", "fragen4.py", "fragen5.py", "fragen6.py",
     "fragen7.py", "fragen8.py", "fragen9.py", "fragenbasis.py", "fragenbasis2.py", "fragenbasis8.py", "fragenbasis9.py",
-    "fundamentals.py", "goldtest.py", "goldvs.py", "heartbeat.py", "horizon.py", "horizonlong.py", "indicators.py",
+    "fundamentals.py", "goldtest.py", "goldvs.py", "heartbeat.py", "horizon.py", "horizonlong.py", "indicators.py", "kronen.py",
     "longchart.py", "longtest.py", "macro.py", "marktlage.py", "netz.py", "powerlaw.py", "review.py", "run_dip.py",
     "run_sma100.py", "scout.py", "seiten.py", "sparplan.py", "staged.py", "strength.py", "thesen.py", "tilt.py",
-    "totalreturn.py", "valuation.py", "watch.py", "watchdog.py",
+    "totalreturn.py", "valuation.py", "watch.py", "watchdog.py", "zeitmaschine.py",
 }
 # Dateien, die von der Uhrzeit oder von Live-Quellen abhängen.
 # calendar.json, thesen.json, news.json und archive/news-2026-11.json rechnen mit date.today() (Kalender, 30-Tage-Grenze des News-Archivs):
