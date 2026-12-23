@@ -260,7 +260,7 @@ fetch("heartbeat.json?"+Date.now()).then(r=>r.json()).then(h=>{
  {const K=[["FTSE All-World (Welt)","FTSE All-World (world)","2013–2026","11,8 % vs. 15,2 % pro Jahr","11.8 % vs 15.2 % per year"],
   ["Welt inkl. Schwellenländer (MSCI ACWI)","World incl. emerging markets (MSCI ACWI)","2000–2026","7,9 % vs. 9,0 %, über 20 Jahre in 0 von 71 Zeiträumen vorn, tieferer Absturz","7.9 % vs 9.0 %, ahead in 0 of 71 twenty-year periods, deeper crash"],
   ["Nur die Größten (Top 50 / S&amp;P 100)","Only the largest (Top 50 / S&amp;P 100)","2005–2026","praktisch gleich, vor 2015 schlechter","practically equal, worse before 2015"],
-  ["Faktor-ETFs (Qualität, Momentum, Min. Schwankung, Tech)","Factor ETFs (quality, momentum, min. volatility, tech)","seit 2013","keiner besteht die Regeln","none passes the rules"],
+  ["Faktor-ETFs (Qualität, Momentum, Min. Schwankung, Tech)","Factor ETFs (quality, momentum, min. volatility, tech)",T("seit 2013","since 2013"),"keiner besteht die Regeln","none passes the rules"],
   ["Trendfilter (Linie 50 bis 300 Tage)","Trend filter (50 to 300-day line)","2017–2026","7–10,5 % vs. 13,9 %, dafür halber Rückgang","7–10.5 % vs 13.9 %, but half the drawdown"],
   ["Regel-Auswahl Kronjuwelen (nur Kursregeln)","Crown Jewels rule selection (price rules only)","2016–2026","Einmalanlage 14,0 % vs. 14,3 %, Sparplan 11,3 % vs. 13,9 %","lump sum 14.0 % vs 14.3 %, savings plan 11.3 % vs 13.9 %"],
   ["Timing: Rücksetzer, Bewertung, Angst, Stufen","Timing: dips, valuation, fear, stages","ab 1928","in keinem Test klar besser als die sofortige Einmalanlage","never clearly better than an immediate lump sum"]];
