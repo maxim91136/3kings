@@ -34,28 +34,44 @@ class Zeitmaschine(unittest.TestCase):
     def test_browser_rechnet_wie_python(self):
         js = (ROOT / "site/js/zeitmaschine.js").read_text(encoding="utf-8")
         kern = js[js.index("function zeitmaschine"):js.index("(function(){")]
-        p = [v for _, v in zm.kurse()]
+        p, a, b = zm.reihen(zm.shiller())
         for x, j in ((0.1, 10), (0.2, 20), (0.3, 30)):
-            code = kern + f"process.stdout.write(JSON.stringify(zeitmaschine({json.dumps(p)},{x},{j * 12}).filter(Boolean)))"
-            browser = json.loads(subprocess.run(["node", "-e", code], capture_output=True, text=True, check=True).stdout)
-            soll = zm.vergleich(p, x, j)
-            self.assertEqual(len(browser), len(soll))
-            for i, (b, (s, w, k)) in enumerate(zip(browser, soll, strict=True)):
-                self.assertAlmostEqual(b["s"], s)
-                self.assertAlmostEqual(b["w"], w)
-                self.assertEqual(b["k"], -1 if k is None else i + k)
+            code = kern + f"process.stdout.write(JSON.stringify(zeitmaschine({json.dumps(p)},{x},{j * 12},{json.dumps(a)},{json.dumps(b)}).filter(Boolean)))"
+            browser = json.loads(subprocess.run(["node", "-"], input=code, capture_output=True, text=True, check=True).stdout)
+            for i, (z, (s, w, k)) in enumerate(zip(browser, zm.vergleich(p, x, j, a, b), strict=True)):
+                self.assertAlmostEqual(z["s"], s)
+                self.assertAlmostEqual(z["w"], w)
+                self.assertEqual(z["k"], -1 if k is None else i + k)
 
-    def test_gegenprobe_im_text_stimmt(self):
-        p = [v for _, v in zm.kurse()]
-        z = zm.vergleich(p, 0.2, 20, *zm.mit_dividenden(zm.kurse()))
-        n = zm.zaehlung(z)
+    def test_gegenproben_im_text_stimmen(self):
         js = (ROOT / "site/js/zeitmaschine.js").read_text(encoding="utf-8")
-        self.assertIn(f"in {n['warten']} Monaten, sofort in {n['sofort']}, gleich {n['gleich']}", js)
-        mittel = [f"{sum(r[i] for r in z) / len(z):.2f}" for i in (1, 0)]
-        self.assertIn(f"{mittel[0]} versus {mittel[1]}", js)
-        q = [w / s for s, w, _ in z]
-        self.assertIn(f"brought {max(q) - 1:.0%}".replace("%", " %"), js)
-        self.assertIn(f"the worst {1 - min(q):.0%}".replace("%", " %"), js)
+        proben = zm.gegenproben()
+        for name in ("kurzer Zins", "Monatsschluss", "Monatsschluss ohne Dividenden und Zins"):
+            z = proben[name]
+            self.assertIn(f"sofort {z['sofort']}, warten {z['warten']}", js)
+            self.assertIn(f"at once {z['sofort']}, waiting {z['warten']}", js)
+        self.assertTrue(all(z["mittel_warten"] <= z["mittel_sofort"] for z in proben.values()))
+
+    def test_schritt_fuer_schritt_kommt_dasselbe_heraus(self):
+        """Zweiter Rechenweg: zwei Konten, Monat für Monat."""
+        d = zm.shiller()
+        p, a, b = zm.reihen(d)
+        soll = zm.vergleich(p, 0.2, 20, a, b)
+        for i in range(0, len(soll), 37):
+            anteile, konto, gekauft = 1 / p[i], 1.0, 0.0
+            hoch = max(p[:i + 1])
+            if p[i] <= hoch * 0.8:
+                gekauft, konto = konto / p[i], 0.0
+            for t in range(i + 1, i + 241):
+                je_anteil = d[t][2] / 12
+                anteile += anteile * je_anteil / p[t]
+                gekauft += gekauft * je_anteil / p[t]
+                konto *= 1 + d[t][3] / 1200
+                hoch = max(hoch, p[t])
+                if konto and p[t] <= hoch * 0.8:
+                    gekauft, konto = konto / p[t], 0.0
+            self.assertAlmostEqual(anteile * p[i + 240], soll[i][0], places=6)
+            self.assertAlmostEqual(gekauft * p[i + 240] + konto, soll[i][1], places=6)
 
 
 class Kronen(unittest.TestCase):
