@@ -180,7 +180,7 @@ fetch("heartbeat.json?"+Date.now()).then(r=>r.json()).then(h=>{
    return `<div class="card" style="--c:${K.c}"><h3><img class="kav" src="img/${K.img}-k.webp" alt="" width="30" height="30">${K.name}</h3><div class="px">${px}</div><dl>
     <dt>${T("Tag","Day")}</dt><dd style="color:${col(a.chg1d)}">${sgn(a.chg1d)}</dd>
     <dt>${T("1 Jahr","1 year")}</dt><dd style="color:${col(a.chg1y)}">${a.chg1y==null?"–":sgn(a.chg1y,0)}</dd>
-    <dt>${T("Zum Hoch","To high")}</dt><dd>${a.dd_ath<0.005?T("am Hoch","at high"):"−"+fx(a.dd_ath*100,0)+" %"}</dd></dl></div>`}).join("");
+    <dt>${T("Zum Hoch","From high")}</dt><dd>${a.dd_ath<0.005?T("am Hoch","at high"):"−"+fx(a.dd_ath*100,0)+" %"}</dd></dl></div>`}).join("");
   const d=A.SPY?A.SPY.date:h.data_date;
   const bd=A.BTC&&A.BTC.date&&A.BTC.date!==d?A.BTC.date:null;document.getElementById("cardnote").textContent=T(`Schlusskurse vom ${fmtDay(d)}${bd?`, Bitcoin vom ${fmtDay(bd)} (handelt auch am Wochenende)`:""}, Veränderungen in Euro. S&P 500 in Punkten, Gold je Feinunze.`,`Closing prices of ${fmtDay(d)}${bd?`, bitcoin of ${fmtDay(bd)} (trades on weekends too)`:""}, changes in euros. S&P 500 in points, gold per troy ounce.`)}).catch(()=>{});
  fetch("reports.json",{cache:"no-store"}).then(r=>r.json()).then(n=>{n=CLEAN(n);const it=(n.items||[]);if(!it.length){const s=document.getElementById("reports");s.innerHTML=`<div class="mute" style="font-size:12.5px">${T("Der erste Monatsbericht erscheint am 1. Dezember 2026 (für November), der erste Jahresbericht am 1. Januar 2027.","The first monthly report appears on December 1, 2026 (for November), the first annual report on January 1, 2027.")}</div>`;s.hidden=false;return}
