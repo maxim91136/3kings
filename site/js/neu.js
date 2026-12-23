@@ -3,7 +3,7 @@
   var app=document.getElementById("app");if(!app)return;
   var EN=(document.documentElement.lang||"de")==="en";
   function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
-  function tag(s){var p=s.split("-");return EN?p[0]+"-"+p[1]+"-"+p[2]:p[2]+"."+p[1]+"."+p[0]}
+  function tag(s){var p=s.split("-");return EN?["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][p[1]-1]+" "+(+p[2])+", "+p[0]:p[2]+"."+p[1]+"."+p[0]}
   function ok(u){return /^https:\/\/3kings\.dev\//.test(u)}
   fetch("neu.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){
     var it=(d.items||[]).filter(function(i){return i&&i.date&&i.title&&ok(i.link)}).slice(0,3);

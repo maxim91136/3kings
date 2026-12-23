@@ -275,7 +275,7 @@ details.more.zl>summary .ic.s-eingestellt{background-image:url(img/siegel-einges
 .saal{top:-5px;width:min(470px,100vw);height:auto;opacity:.82;transform:translateX(-46.8%);-webkit-mask-image:radial-gradient(ellipse 56% 50% at 46.8% 46%,#000 50%,transparent 100%);mask-image:radial-gradient(ellipse 56% 50% at 46.8% 46%,#000 50%,transparent 100%)}
 .saalj{top:62px;left:calc(50% + 138px);transform:none;width:180px;height:auto;opacity:1;z-index:1;-webkit-mask-image:radial-gradient(ellipse 52% 52% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 52% 52% at 50% 50%,#000 55%,transparent 100%)}
 body.nacht .saal{opacity:.9}
-@media(max-width:899px){.saal{width:350px;top:-2px}.saalj{width:128px;top:86px;left:calc(50% + 62px)}}
+@media(max-width:899px){.saal{width:min(350px,93vw);top:-2px}.saalj{width:min(120px,calc(50vw - 100px));top:94px;left:calc(50% + 100px)}}
 
 /* Kopf in zwei Zonen: oben nur Kunst (Saal, Logo, Spruch), darunter eine ruhige Leiste mit Hinweisen und Eule */
 #app .motto{margin-bottom:0!important}
@@ -448,3 +448,16 @@ details[open] details:not([open])>summary::after{content:" ▾"}
 #duell>p{margin:11px 0 0}
 @media(max-width:899px){#duell{order:50;padding:16px 14px}}
 @media(max-width:600px){#duell>a{grid-template-columns:1fr auto}.du-b{grid-column:1/-1;grid-row:2}.du-k{width:100%;margin:0 0 4px}}
+/* Handy: Der Kasten „Marktlage“ besteht aus zwei Teilen und darf keine Fuge haben */
+@media(max-width:899px){#glance>h4{margin:0!important}}
+@media(max-width:350px){.card .px{font-size:16px}.card{padding:8px 7px 6px}}
+.legend .dot{position:static}
+.verdict.small{text-align:left}
+.kjx{gap:4px 14px}.kjx>span:last-child{flex:none;white-space:nowrap}
+details.more.zl[open]{padding-bottom:16px}
+#books .pf td:last-child{white-space:nowrap}
+@media(max-width:480px){table.pf th{white-space:normal}#erhol table.pf,#btcl table.pf{font-size:12px!important}#erhol table.pf :is(td,th),#btcl table.pf :is(td,th),#fq10 table.pf :is(td,th){padding-left:2px;padding-right:2px}}
+#pl details .mute{font-size:13.5px;line-height:1.6}
+#glance table.pf .mute{font-size:12.5px;line-height:1.4}
+#reports details p,#reports details .lesen,#reports details p~div,#glance details.more>:is(p,div){font-size:13.5px!important;line-height:1.5!important}
+.joker+table.pf{margin-top:24px}

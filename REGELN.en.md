@@ -676,7 +676,7 @@ The bat at the lantern is now called "Court Detective Bruce" (short and easy to 
 ## 2026-12-11: Header area slimmed down (layout and wording only)
 Below the header art there are now only the note "Experiment · Not investment advice", "What is 3Kings? A quick guide" and the owl. The intro text now sits in the quick guide, without "Made for anyone who invests long term". The pill "Rules first, then compute" is dropped (it is a paragraph in the quick guide). The Telegram note sits in the Court Report. Further sentences no longer address the reader as an investor: "Every decision is yours" is dropped, "for euro investors" becomes "measured in euros", bitcoin and gold are "test subjects" instead of "satellites" in the idea.
 
-## 2026-12-11: Implementing the DL 04 review (letter #253, wording and notes only)
+## 2026-12-11: Implementing the legal review (wording and notes only)
 New in the footer: disclosure (creator, simulations and look-backs, no payment or cooperation, not investment advice, possible conflict of interest from private holdings without details), linked from the Crown Jewels card and the tactical model simulation. Crown Jewels: described as "index under fixed rules, look-back and ongoing measurement"; fixed euro amounts ("€100 per month, € … paid in") replaced by "value per euro paid in", also in the comparison with the FTSE All-World. Two joker lines without "I buy" and "works". Note "no recommendation to buy or sell" instead of "not a recommendation to buy any single security". English home page: "simulation" instead of "signal". Quick guide: the measurement is designed for many years and has no end date. In the entry on the name "Bruce" the reason now reads "short and easy to say".
 
 ## 2026-12-11: Crown Jewels Index (wording only)
