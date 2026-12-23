@@ -695,3 +695,4 @@ The Crown Jewels Index is now called "Dreier Crown Jewels Index", following the 
 - Addendum to the entry of Dec 11, item (3): members and values of the Crown Jewels Index have been back in the case file since the afternoon of the same day (ordered by return, risk next to it, no words of recommendation). This was missing here.
 - The case file “Chronicle: S&P 500 savings plan” stayed empty because of an error in the page script; it is shown again.
 - Translation added: the entry of 2026-12-10 on the look-back test was missing in this English log.
+- Second pass: in the rule book “immediately instead of waiting” is now “waiting was not clearly better”, the note on the removed calculator is replaced. The test result on the start page explains the S&P 500 in half a sentence. Wording only.
