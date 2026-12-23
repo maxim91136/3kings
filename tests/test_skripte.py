@@ -4,7 +4,9 @@ Jedes Skript läuft mit gesperrtem Netz in einer Kopie von data/ und site/ (das 
 Danach gilt:
 - Skripte, die ohne Netz auskommen, laufen ohne Fehler durch.
 - Skripte, die Daten abrufen, scheitern ohne Netz sauber und lassen die alten Daten unverändert (das versprechen ihre Meldungen).
-- Alle Dateien, die aus den Daten folgen, stimmen nach dem Lauf mit dem eingecheckten Stand überein (Rechnung reproduzierbar).
+- Die Rohkurse liegen nicht im Repo, gerechnet wird mit künstlichen Kursen (testkurse.py). Dateien, die aus Kursen folgen (AUS_KURSEN),
+  müssen dieselben Bestandteile haben wie der eingecheckte Stand; ihre Zahlen schreibt der Datenlauf.
+- Alle übrigen Dateien, die aus den Daten folgen, stimmen nach dem Lauf mit dem eingecheckten Stand überein (Rechnung reproduzierbar).
   Ausgenommen sind Dateien, die von der Uhrzeit oder von Live-Quellen abhängen (VOLATIL).
 Ohne numpy wird das Modul übersprungen (die Rechenskripte brauchen numpy).
 """
@@ -30,6 +32,9 @@ try:
 except ImportError as e:  # pragma: no cover
     raise unittest.SkipTest("numpy fehlt, Rechenskripte nicht prüfbar") from e
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import testkurse  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 SKRIPTE = sorted(p.name for p in ROOT.glob("*.py") if not p.name.startswith("test_"))
 
@@ -40,15 +45,20 @@ OFFLINE = {
     "eurtest.py", "feed.py", "fragen.py", "fragen10.py", "fragen2.py", "fragen3.py", "fragen4.py", "fragen5.py", "fragen6.py",
     "fragen7.py", "fragen8.py", "fragen9.py", "fragenbasis.py", "fragenbasis2.py", "fragenbasis8.py", "fragenbasis9.py",
     "fundamentals.py", "goldtest.py", "goldvs.py", "heartbeat.py", "horizon.py", "horizonlong.py", "indicators.py", "kronen.py",
-    "longchart.py", "longtest.py", "macro.py", "marktlage.py", "netz.py", "powerlaw.py", "review.py", "run_dip.py",
+    "longchart.py", "longtest.py", "macro.py", "marktlage.py", "monat.py", "netz.py", "powerlaw.py", "review.py", "run_dip.py",
     "run_sma100.py", "scout.py", "seiten.py", "sparplan.py", "staged.py", "strength.py", "thesen.py", "tilt.py",
     "totalreturn.py", "valuation.py", "watch.py", "watchdog.py", "zeitmaschine.py",
 }
 # Dateien, die von der Uhrzeit oder von Live-Quellen abhängen.
 # calendar.json, thesen.json, news.json und archive/news-2026-11.json rechnen mit date.today() (Kalender, 30-Tage-Grenze des News-Archivs):
 # der eingecheckte Stand ist der des letzten Datenlaufs, ein Test an einem anderen Tag liefert zwangsläufig andere Werte.
-VOLATIL = {"site/calendar.json", "site/thesen.json", "site/news.json", "site/archive/news-2026-11.json", "site/fragen.json", "site/heartbeat.json", "site/macro.json", "site/watch.json", "data/candidates.csv",
+VOLATIL = {"site/calendar.json", "site/thesen.json", "site/news.json", "site/archive/news-2026-11.json", "site/fragen.json", "site/heartbeat.json", "site/macro.json", "site/watch.json",
            "data/elite_neustart.json", "data/elite_retro.json"}
+
+# Folgen aus den Rohkursen: Zahlen weichen mit künstlichen Kursen ab, der Aufbau nicht.
+AUS_KURSEN = {"data/barometer.csv", "data/monat.json", "data/sparplan.json", "data/state.json", "site/assets.json", "site/barometer_hist.json",
+              "site/btclines.json", "site/elite_check.json", "site/en/dip-buying.html", "site/erholung.json", "site/indicators.json", "site/kronen.json",
+              "site/nachkaufen.html", "site/powerlaw.json", "site/sparplan.json"}
 
 
 ARGUMENTE = {"lookup.py": ["SPY"], "tg.py": ["test"]}
@@ -62,6 +72,14 @@ def _hash_baum(wurzel):
             if p.is_file():
                 out[p.relative_to(wurzel).as_posix()] = hashlib.sha256(p.read_bytes()).hexdigest()
     return out
+
+
+def _aufbau(pfad):
+    """Feldnamen der obersten Ebene, bei Listen von Blöcken deren Kennungen (z. B. alle Kacheln der Marktlage)."""
+    inhalt = json.loads(pfad.read_text(encoding="utf-8"))
+    if isinstance(inhalt, list):
+        return type(inhalt)
+    return {k: [x["key"] for x in v if isinstance(x, dict) and "key" in x] if isinstance(v, list) else None for k, v in inhalt.items()}
 
 
 def _kern_sichern():
@@ -117,9 +135,11 @@ class _Basis(unittest.TestCase):
         cls.tmp = tempfile.mkdtemp(prefix="skripte-")
         for ordner in ("data", "site"):
             shutil.copytree(ROOT / ordner, Path(cls.tmp) / ordner)
+        testkurse.schreibe(cls.tmp)
+        cls.roh_vorher = {rel: (Path(cls.tmp) / rel).read_bytes() for rel in testkurse.ROHKURSE}
         cls.echt_vorher = _hash_baum(ROOT)
         cls.alt_cwd = os.getcwd()
-        cls.ergebnis = {}
+        cls.ergebnis, cls.roh_geaendert = {}, set()
         sys.path[:0] = [str(ROOT), str(ROOT / "core")]
         for name in SKRIPTE:
             if (cls.mit_testdaten and name in OFFLINE) or (cls.nur and name not in cls.nur):
@@ -182,6 +202,9 @@ class _Basis(unittest.TestCase):
             _kern_zurueck(kern)
             for rel in VOLATIL:  # die nächsten Skripte rechnen wieder mit dem Stand aus dem Repo
                 shutil.copyfile(ROOT / rel, Path(cls.tmp) / rel)
+            for rel, inhalt in cls.roh_vorher.items():
+                cls.roh_geaendert |= {(name, rel)} if (Path(cls.tmp) / rel).read_bytes() != inhalt else set()
+                (Path(cls.tmp) / rel).write_bytes(inhalt)
             random.setstate(zufall[0])
             numpy.random.set_state(zufall[1])
 
@@ -207,17 +230,20 @@ class Skripte(_Basis):
     def test_rechnung_ist_reproduzierbar(self):
         nachher = _hash_baum(self.tmp)
         for rel, h in sorted(self.echt_vorher.items()):
-            if rel in VOLATIL:
+            if rel in VOLATIL | AUS_KURSEN:
                 continue
             with self.subTest(datei=rel):
                 self.assertEqual(nachher.get(rel), h, "weicht vom eingecheckten Stand ab")
 
+    def test_dateien_aus_kursen_behalten_ihren_aufbau(self):
+        for rel in sorted(r for r in AUS_KURSEN if r.endswith(".json")):
+            with self.subTest(datei=rel):
+                self.assertEqual(_aufbau(Path(self.tmp) / rel), _aufbau(ROOT / rel))
+
     def test_alte_daten_bleiben_ohne_netz(self):
         # Die Abrufskripte melden „alte Daten bleiben unverändert“: Preisreihen müssen nach dem Lauf gleich sein.
-        nachher = _hash_baum(self.tmp)
-        for rel in ("data/prices.csv", "data/spx_long.csv", "data/gold_spot.csv"):
-            if rel in self.echt_vorher:
-                self.assertEqual(nachher[rel], self.echt_vorher[rel], rel)
+        # Ausnahme: fetch_candidates.py überspringt fehlende Reihen und schreibt trotzdem (nur Workflow „candidates“).
+        self.assertEqual({(n, r) for n, r in self.roh_geaendert if r != "data/candidates.csv"}, set())
 
 
 class SkripteMitTestdaten(_Basis):

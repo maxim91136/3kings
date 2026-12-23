@@ -1,0 +1,121 @@
+{
+ "bis": "2026-12-21",
+ "monate": {
+  "2026-11": {
+   "sp500_punkte": {
+    "datum": "2026-11-30",
+    "ende": 7344.73,
+    "monat": -0.031,
+    "jahr": 0.0729,
+    "tief": 6910.39,
+    "hoch": 7688.62,
+    "abstand_hoch": 0.0606,
+    "hoch_am": "2026-10-06",
+    "jahr_tief": 6343.72,
+    "jahr_hoch": 7818.93,
+    "jahr_rueckgang": 0.1162
+   },
+   "sp500_euro": {
+    "datum": "2026-11-30",
+    "ende": 6717.95,
+    "monat": -0.0089,
+    "jahr": 0.1528,
+    "tief": 6299.35,
+    "hoch": 6860.55,
+    "abstand_hoch": 0.0397,
+    "hoch_am": "2026-10-12",
+    "jahr_tief": 5521.33,
+    "jahr_hoch": 6995.73,
+    "jahr_rueckgang": 0.0995
+   },
+   "bitcoin_euro": {
+    "datum": "2026-11-30",
+    "ende": 54458.52,
+    "monat": -0.2109,
+    "jahr": -0.2689,
+    "tief": 53614.39,
+    "hoch": 71766.14,
+    "abstand_hoch": 0.4887,
+    "hoch_am": "2025-10-06",
+    "jahr_tief": 51278.31,
+    "jahr_hoch": 83273.35,
+    "jahr_rueckgang": 0.3842
+   },
+   "gold_euro_je_unze": {
+    "datum": "2026-11-30",
+    "ende": 3352.97,
+    "monat": -0.0383,
+    "jahr": -0.0927,
+    "tief": 3204.56,
+    "hoch": 3691.13,
+    "abstand_hoch": 0.2577,
+    "hoch_am": "2026-03-02",
+    "jahr_tief": 3204.56,
+    "jahr_hoch": 4517.05,
+    "jahr_rueckgang": 0.2906
+   },
+   "kronjuwelen_gleich_gewichtet": {
+    "werte": 9,
+    "monat": 0.0232
+   }
+  },
+  "2026-12": {
+   "sp500_punkte": {
+    "datum": "2026-12-21",
+    "ende": 7349.16,
+    "monat": 0.0006,
+    "jahr": 0.0736,
+    "tief": 6893.46,
+    "hoch": 7405.98,
+    "abstand_hoch": 0.0601,
+    "hoch_am": "2026-10-06",
+    "jahr_tief": 6343.72,
+    "jahr_hoch": 7818.93,
+    "jahr_rueckgang": 0.1184
+   },
+   "sp500_euro": {
+    "datum": "2026-12-21",
+    "ende": 6880.59,
+    "monat": 0.0242,
+    "jahr": 0.1807,
+    "tief": 6416.7,
+    "hoch": 6880.59,
+    "abstand_hoch": 0.0165,
+    "hoch_am": "2026-10-12",
+    "jahr_tief": 5521.33,
+    "jahr_hoch": 6995.73,
+    "jahr_rueckgang": 0.0995
+   },
+   "bitcoin_euro": {
+    "datum": "2026-12-21",
+    "ende": 42127.13,
+    "monat": -0.2264,
+    "jahr": -0.4344,
+    "tief": 40875.77,
+    "hoch": 54788.7,
+    "abstand_hoch": 0.6045,
+    "hoch_am": "2025-10-06",
+    "jahr_tief": 40875.77,
+    "jahr_hoch": 83273.35,
+    "jahr_rueckgang": 0.5091
+   },
+   "gold_euro_je_unze": {
+    "datum": "2026-12-21",
+    "ende": 3404.08,
+    "monat": 0.0152,
+    "jahr": -0.0789,
+    "tief": 3333.36,
+    "hoch": 3499.44,
+    "abstand_hoch": 0.2464,
+    "hoch_am": "2026-03-02",
+    "jahr_tief": 3204.56,
+    "jahr_hoch": 4517.05,
+    "jahr_rueckgang": 0.2906
+   },
+   "kronjuwelen_gleich_gewichtet": {
+    "werte": 9,
+    "monat": 0.0022
+   }
+  }
+ }
+}

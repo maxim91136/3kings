@@ -42,6 +42,10 @@ if cand and spy:
         rows.append(dict(key=k, name=names[k], name_en=names_en[k], cagr=round(st["cagr"], 4), mdd=round(st["mdd"], 3), sharpe=round(st["sharpe"], 2), beta=round(b, 2), corr=round(c, 2)))
     out["factor"] = dict(since=dates[0], until=dates[-1], rows=rows)
 
+elif os.path.exists("site/watch.json"):  # Kandidatenkurse nur im Workflow 'candidates': sonst bleibt die Tabelle mit ihrem Stand stehen
+    alt = json.load(open("site/watch.json")).get("factor")
+    if alt: out["factor"] = alt
+
 # ---------------- Elite 6 (2026-11-18: 5 aus Liste + IDEXX aus Screening)
 el = load("data/elite.csv")
 BR_EN = {"RACE": "Luxury cars", "MA": "Payments duopoly", "V": "Payments duopoly", "CTAS": "Recurring services", "MSFT": "Cloud and AI", "IDXX": "Veterinary diagnostics"}

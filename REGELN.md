@@ -717,3 +717,9 @@ Beide zeigen nur Vergangenes, ändern keine Regel und lösen nichts aus.
 - **Ergebnis 1.1** (−20 %, 20 Jahre, 907 Einstiegsmonate bis 06/2003): sofort 281-mal vorn, warten 273-mal, gleich 353-mal. Im Mittel wurden aus 1 bei sofort 9,18, bei Warten 8,80. Bester Fall des Wartens 52 % mehr, schlechtester 61 % weniger.
 - **Gegenproben zu 1.1:** kurzer Zins (FRED: M1329AUSM193NNBR bis 1933, danach TB3MS) sofort 293, warten 261; Monatsschlusskurse sofort 248, warten 299. Die Häufigkeit kippt also mit der Datenbasis, im Mittel lag Warten bei −20 % und 20 Jahren nie vorn. Alles steht auf der Seite.
 - **Nachgerechnet:** zweiter, getrennt geschriebener Rechenweg (zwei Konten, Monat für Monat) mit gleichem Ergebnis, ebenso die Sparplan-Korrektur vom selben Tag.
+
+## 2026-12-23: Rohkurse nicht mehr im Repository
+- Die Tageskurse Dritter (Bitcoin, SPY, GLD, S&P 500 ab 1927, die Aktien des Kronjuwelen-Index, Kandidaten für den Faktor-Vergleich, Gold je Unze, Wilshire 5000, Euro-Dollar) liegen nicht mehr im öffentlichen Repository. Grund: Sie gehören den Datenanbietern. Jeder Datenlauf holt sie jetzt zu Beginn neu (`kurse_holen.py`), rechnet damit und speichert nur die Ergebnisse.
+- Regeln, Rechenwege und Ergebnisse ändern sich nicht. Fehlt beim Abruf eine nötige Reihe, bricht der Lauf ab und die Seite behält den alten Stand.
+- Nachrechnen geht weiter: zuerst `python3 kurse_holen.py`, dann das jeweilige Skript. Ältere Fassungen des Repositorys enthalten die Kurse noch, weil sein Verlauf nicht umgeschrieben wird.
+- Der Faktor-Vergleich bleibt auf seinem Stand vom 17.11.2026, bis er von Hand neu gerechnet wird. Neu ist `data/monat.json` mit den Monatszahlen für den Monatsbericht.

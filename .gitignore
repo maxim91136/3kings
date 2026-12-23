@@ -2,3 +2,13 @@ __pycache__/
 *.pyc
 
 .coverage
+
+# Rohkurse Dritter: holt kurse_holen.py bei jedem Lauf, nie einchecken (tests/test_kurse_holen.py)
+data/prices.csv
+data/spx_long.csv
+data/elite.csv
+data/elite_home.csv
+data/candidates.csv
+data/gold_spot.csv
+data/ind_W5000.csv
+data/ind_EURUSD.csv

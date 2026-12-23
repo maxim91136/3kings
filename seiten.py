@@ -1,6 +1,6 @@
 """Baut die Seiten site/nachkaufen.html, site/en/dip-buying.html und site/en/index.html.
 
-Die Zahlen kommen direkt aus accumulate.py (Daten data/prices.csv), nichts ist von Hand eingetragen.
+Die Zahlen kommen direkt aus accumulate.py (Kurse data/prices.csv, vorher holen: python3 kurse_holen.py), nichts ist von Hand eingetragen.
 Aufruf: python3 seiten.py   (Test: tests/test_seiten.py prüft, dass die Dateien zum Rechenstand passen)
 """
 import sys
@@ -21,8 +21,8 @@ VAR = {"de": {"A": "Einmalanlage (Halten)", "B": "Gestaffelter Dip-Einstieg", "C
        "en": {"A": "Lump sum (hold)", "B": "Staged dip entry", "C": "12-month instalments", "D": "Combination"}}
 
 
-def rechnen():
-    dates, names, P = lab.load_prices(str(ROOT / "data" / "prices.csv"))
+def rechnen(kurse=ROOT / "data" / "prices.csv"):
+    dates, names, P = lab.load_prices(str(kurse))
     out = {}
     for i, nm in enumerate(names):
         p, cost = P[:, i], (0.0010 if nm == "BTC" else 0.0005)
@@ -75,7 +75,7 @@ T = {
          "Kurse in US-Dollar. ETF-Kurse mit Dividenden bereinigt (Yahoo, adjclose), Bitcoin von Coinbase. Steuern, Spreads und Mindestorders sind nicht berücksichtigt.",
          "Ein Rückblick ist kein Beleg für die Zukunft. Keine Anlageberatung."],
   "nr_h": "Nachrechnen",
-  "nr": "Befehl <code>python3 accumulate.py</code> im Repository, Daten in <code>data/prices.csv</code>, Quelltext <code>accumulate.py</code>. Diese Seite wird aus demselben Code gebaut (<code>seiten.py</code>).",
+  "nr": "Im Repository zuerst <code>python3 kurse_holen.py</code> (holt die Kurse, sie liegen nicht im Repository), dann <code>python3 accumulate.py</code>. Diese Seite wird aus demselben Code gebaut (<code>seiten.py</code>).",
   "lang_label": "English", "lang_href": "/en/dip-buying", "self": "https://3kings.dev/nachkaufen", "alt_de": "https://3kings.dev/nachkaufen", "alt_en": "https://3kings.dev/en/dip-buying",
   "css": "/seite.css", "home": "/",
  },
@@ -105,7 +105,7 @@ T = {
          "Prices in US dollars. ETF prices adjusted for dividends (Yahoo, adjclose), Bitcoin from Coinbase. Taxes, spreads and minimum orders are not included.",
          "A backtest is no evidence for the future. Not investment advice."],
   "nr_h": "Recompute",
-  "nr": "Run <code>python3 accumulate.py</code> in the repository; data in <code>data/prices.csv</code>, source <code>accumulate.py</code>. This page is built from the same code (<code>seiten.py</code>).",
+  "nr": "In the repository run <code>python3 kurse_holen.py</code> first (it fetches the prices, which are not in the repository), then <code>python3 accumulate.py</code>. This page is built from the same code (<code>seiten.py</code>).",
   "lang_label": "Deutsch", "lang_href": "/nachkaufen", "self": "https://3kings.dev/en/dip-buying", "alt_de": "https://3kings.dev/nachkaufen", "alt_en": "https://3kings.dev/en/dip-buying",
   "css": "/seite.css", "home": "/en/",
  },

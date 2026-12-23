@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with: { python-version: "3.12" }
-      - run: python ftse.py
+      - run: python kurse_holen.py ind_EURUSD && python ftse.py
       - name: Ergebnis committen
         run: |
           git config user.name "3kings-heartbeat"

@@ -1,25 +1,49 @@
-"""Seiten aus seiten.py: im Gleichklang mit der Rechnung, zweisprachig verlinkt, ohne Skripte und Fremdes."""
+"""Seiten aus seiten.py: im Gleichklang mit dem Code, zweisprachig verlinkt, ohne Skripte und Fremdes.
+
+Die Rohkurse liegen nicht im Repo. Deshalb wird die Seite hier mit künstlichen Kursen gebaut und ohne Zahlen und Daten
+verglichen; die echten Zahlen schreibt der Datenlauf. Ob sie zum Text passen, prüft der Test an den Tabellen der Seite.
+"""
 import re
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
-sys.path.insert(0, str(ROOT))
+sys.path[:0] = [str(ROOT), str(ROOT / "tests")]
 import seiten  # noqa: E402
+import testkurse  # noqa: E402
 
 DATEIEN = [SITE / "nachkaufen.html", SITE / "en" / "dip-buying.html", SITE / "en" / "index.html"]
+
+
+def ohne_zahlen(html):
+    monate = "Jan(?:uar|uary)?|Feb(?:ruar|ruary)?|März|Mar(?:ch)?|Apr(?:il)?|Mai|May|Jun[ie]?|Jul[iy]?|Aug(?:ust)?|Sep(?:tember)?|O[kc]t(?:ober)?|Nov(?:ember)?|De[zc](?:ember)?"
+    return re.sub(r"[−+-]?#(?:[.,]#)*", "#", re.sub(rf"\d+|\b(?:{monate})\b", "#", html))
+
+
+def tabellen(html):
+    """{Spieler: {Variante: Endwert}} aus der deutschen Seite."""
+    out = {}
+    for nm, t in zip(("BTC", "SPY", "GLD"), re.findall(r"<tbody>(.*?)</tbody>", html, re.S), strict=True):
+        werte = [float(re.findall(r"<td>(.*?)</td>", z)[1].replace(".", "").replace(",", ".")) for z in re.findall(r"<tr>(.*?)</tr>", t)]
+        out[nm] = dict(zip("ABCD", werte, strict=True))
+    return out
 
 
 class Seiten(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.d = seiten.rechnen()
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "data").mkdir()
+            testkurse.schreibe(tmp)
+            cls.d = seiten.rechnen(Path(tmp) / "data" / "prices.csv")
+        cls.werte = tabellen((SITE / "nachkaufen.html").read_text(encoding="utf-8"))
 
     def test_seiten_sind_aktuell(self):
-        self.assertEqual((SITE / "nachkaufen.html").read_text(encoding="utf-8"), seiten.seite_nachkaufen("de", self.d), "python3 seiten.py")
-        self.assertEqual((SITE / "en" / "dip-buying.html").read_text(encoding="utf-8"), seiten.seite_nachkaufen("en", self.d), "python3 seiten.py")
+        for datei, sp in (("nachkaufen.html", "de"), ("en/dip-buying.html", "en")):
+            self.assertEqual(ohne_zahlen((SITE / datei).read_text(encoding="utf-8")), ohne_zahlen(seiten.seite_nachkaufen(sp, self.d)), "python3 seiten.py")
         self.assertEqual((SITE / "en" / "index.html").read_text(encoding="utf-8"), seiten.EN_INDEX)
 
     def test_ohne_skripte_und_fremde_adressen(self):
@@ -38,14 +62,13 @@ class Seiten(unittest.TestCase):
 
     def test_ergebnis_ohne_siegerbehauptung_gegen_die_zahlen(self):
         # Die Lesart sagt: Bitcoin Dip-Nachkauf praktisch gleichauf. Das gilt nur, solange der Abstand klein bleibt.
-        a, b = (self.d["spieler"]["BTC"]["rows"][v][0] for v in "AB")
+        a, b = (self.werte["BTC"][v] for v in "AB")
         self.assertLess(abs(b / a - 1), 0.05, "Text zu Bitcoin prüfen")
         for nm in ("SPY", "GLD"):
-            r = self.d["spieler"][nm]["rows"]
-            self.assertTrue(all(r["A"][0] >= r[v][0] for v in "BCD"), f"{nm}: Text „Einmalanlage vorn“ prüfen")
-        for nm in self.d["spieler"]:
-            r = self.d["spieler"][nm]["rows"]
-            self.assertTrue(r["C"][0] < r["A"][0] and r["D"][0] < r["A"][0], f"{nm}: Text zu Sparplan prüfen")
+            r = self.werte[nm]
+            self.assertTrue(all(r["A"] >= r[v] for v in "BCD"), f"{nm}: Text „Einmalanlage vorn“ prüfen")
+        for nm, r in self.werte.items():
+            self.assertTrue(r["C"] < r["A"] and r["D"] < r["A"], f"{nm}: Text zu Sparplan prüfen")
 
     def test_offen_fuer_ki_und_lizenz(self):
         robots = (SITE / "robots.txt").read_text(encoding="utf-8")
