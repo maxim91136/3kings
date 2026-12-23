@@ -8,10 +8,10 @@
 - Information only: no orders are placed, no investment advice. The site shows no personal holdings. (since Nov 19, 2026)
 
 ## Test rule
-- **Immediately instead of waiting.** Tested for the S&P 500 (from 1928), gold (from 1975), bitcoin (from 2013) and 138 single stocks (from 2006): waiting for dips, distance to the high, cheaper valuations, fear signals, buying in stages or a crash reserve never clearly did better. (since Nov 18, 2026)
+- **Waiting was not clearly better.** Tested for the S&P 500 (from 1928), gold (from 1975), bitcoin (from 2013) and 138 single stocks (from 2006): waiting for dips, distance to the high, cheaper valuations, fear signals, buying in stages or a crash reserve never clearly did better. (since Nov 18, 2026)
 - **The foundation is the S&P 500** (King of Kings). No tested challenger beat it lastingly: FTSE All-World, world incl. emerging markets, only the largest, factor ETFs, trend filters, the Crown Jewels rule selection. (since Nov 21, 2026)
-- Bitcoin and gold are satellites. Bitcoin only directly, without leverage.
-- The split in the calculator is freely selectable, one third each by default, deliberately neutral: the site does not want to influence anyone, not even where test results show another split. Another default only if all safety conditions set in advance are met (RULES Nov 22, 2026). The test results on the split stand below the calculator. (since Nov 22, 2026)
+- Bitcoin and gold run as test subjects next to the S&P 500. Bitcoin is calculated directly and without leverage.
+- The site does not suggest a split. The earlier calculator for it was removed on Dec 11, 2026; the look-back tests on blends are under “Questions and answers”.
 
 ## Crown Jewels (own index)
 - **Universe:** current S&P 500 members and a fixed European list, renewed every season. (since Nov 21, 2026)
