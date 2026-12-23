@@ -681,30 +681,6 @@
      "url": "https://coinmarketcap.com/currencies/bitcoin/btc/eur/"
     }
    ]
-  },
-  {
-   "date": "2026-11-22",
-   "published": "22.11., 07:50 Uhr",
-   "published_en": "Nov 22, 7:50 AM CET",
-   "move": false,
-   "headline": "Wochenende: Bitcoin ohne größere Bewegung, +1,7 % in 24 Stunden",
-   "headline_en": "Weekend: no major bitcoin move, +1.7 % in 24 hours",
-   "lines": [
-    "Bitcoin 54.800 € (+1,7 % in 24 h, Stand 22.11., 07:45 Uhr, laut CoinMarketCap)"
-   ],
-   "lines_en": [
-    "Bitcoin €54,800 (+1.7 % in 24 h, as of Nov 22, 7:45 AM CET, per CoinMarketCap)"
-   ],
-   "sources": [
-    {
-     "title": "CoinMarketCap: Bitcoin in Euro",
-     "url": "https://coinmarketcap.com/currencies/bitcoin/btc/eur/"
-    },
-    {
-     "title": "Paybis: BTC to EUR",
-     "url": "https://paybis.com/btc-to-eur/"
-    }
-   ]
   }
  ]
 }
