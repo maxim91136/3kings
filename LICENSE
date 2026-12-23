@@ -36,6 +36,10 @@ Zwei Lizenzen, je nach Inhalt / Two licences, by content type:
 Nicht von dieser Lizenz erfasst / Not covered by this licence:
 - Kursdaten und Nachrichten Dritter (z. B. Yahoo, Coinbase) und daraus
   abgeleitete Rohdaten in data/. Price data and news from third parties.
+- data/shiller.csv und die daraus gerechnete Reihe in site/spx_long.json: Robert Shiller,
+  Datensatz "s-and-p-500" (datahub.io/core/s-and-p-500), ODC PDDL 1.0; Zeilen nach 06/2023
+  stammen dort von FRED und sind nicht offen lizenziert. / Robert Shiller, data set
+  "s-and-p-500", ODC PDDL 1.0; rows after 06/2023 come from FRED and are not openly licensed.
 - Die Schriften in site/fonts/ behalten ihre eigenen Lizenzen (LICENSE-*.txt dort).
   The fonts in site/fonts/ keep their own licences.
 - Namen und Logos / Names and logos (3Kings, Dreier-Kronjuwelen-Index / Dreier Crown

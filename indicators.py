@@ -63,7 +63,7 @@ for key, nm, sub in (("FNG", "Fear & Greed Aktien", "CNN, 0 = extreme Angst, 100
         lab = "extreme Angst" if x <= 25 else "Angst" if x <= 45 else "neutral" if x < 55 else "Gier" if x < 75 else "extreme Gier"
         out.append(dict(key=key.lower(), name=nm, value=f"{x:.0f} · {lab}", pct=None, since=None,
                         light="gruen" if x <= 25 else "rot" if x >= 75 else "gelb",
-                        text=sub + " Extreme Angst war oft eine Kaufgelegenheit.", note=f"Stand {k}", higher=None))
+                        text=sub + "", note=f"Stand {k}", higher=None))
 if c:
     k = max(c); e = 1 / c[k]
     out.append(dict(key="expect", name="Erwartete Rendite pro Jahr", value=f"≈ {e*100:.1f} %", pct=None, since=None, light=None,
@@ -74,7 +74,7 @@ if v:
     k = max(v); p = pct(v.values(), v[k])
     out.append(dict(key="vix", name="Angst-Index VIX", value=f"{v[k]:.1f}", pct=round(p, 3), since=min(v)[:4],
                     light="gruen" if p >= 0.8 else "rot" if p <= 0.2 else "gelb",
-                    text="Erwartete Schwankung. Viel Angst war oft eine Kaufgelegenheit, sehr wenig Angst heißt Sorglosigkeit.",
+                    text="Erwartete Schwankung. Hoch heißt viel Angst, sehr niedrig heißt Sorglosigkeit.",
                     note=f"Stand {k}", higher="ängstlicher"))
 y, ylab = load("T10Y2Y"), "Zinskurve 10 J − 2 J"
 if not y: y, ylab = load("CURVE"), "Zinskurve 10 J − 3 M"
@@ -94,9 +94,9 @@ def _en_date(m):
     return _d(int(m.group(1)), int(m.group(2)), int(m.group(3))).strftime("%b %d, %Y").replace(" 0", " ")
 EN = {"buffett": ("Buffett Indicator", "Market value of US companies relative to economic output (GDP). High means expensive."),
       "cape": ("Shiller P/E (CAPE)", "Price divided by average earnings of the last 10 years. High means expensive."),
-      "fng": ("Fear & Greed (stocks)", "CNN, 0 = extreme fear, 100 = extreme greed. Extreme fear was often a buying opportunity."),
-      "cfng": ("Fear & Greed (crypto)", "alternative.me, 0 = extreme fear, 100 = extreme greed. Extreme fear was often a buying opportunity."),
-      "vix": ("Fear index VIX", "Expected volatility. High fear was often a buying opportunity; very low fear signals complacency."),
+      "fng": ("Fear & Greed (stocks)", "CNN, 0 = extreme fear, 100 = extreme greed."),
+      "cfng": ("Fear & Greed (crypto)", "alternative.me, 0 = extreme fear, 100 = extreme greed."),
+      "vix": ("Fear index VIX", "Expected volatility. High means a lot of fear, very low means complacency."),
       "curve": (None, "Below zero (inverted) often preceded recessions, typically by 6 to 24 months."),
       "rate": ("US money market rate", "Interest on short-term cash in the US. Rough guide for savings rates.")}
 LAB = [("extreme Angst", "extreme fear"), ("extreme Gier", "extreme greed"), ("Angst", "fear"), ("Gier", "greed")]

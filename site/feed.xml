@@ -4,7 +4,14 @@
 <id>https://3kings.dev/</id>
 <link rel="self" href="https://3kings.dev/feed.xml"/>
 <link rel="alternate" href="https://3kings.dev/"/>
-<updated>2026-12-10T00:00:00Z</updated>
+<updated>2026-12-23T00:00:00Z</updated>
+<entry>
+<title>Korrektur: Sparplan-Chronik S&amp;P 500</title>
+<id>https://3kings.dev/protokoll#2026-12-23</id>
+<link href="https://3kings.dev/protokoll"/>
+<updated>2026-12-23T00:00:00Z</updated>
+<summary>Zwei Tage standen doppelt, ein Kauf war zu einem vorläufigen Kurs gebucht. Jetzt wird jeden Tag neu gerechnet, die Regel bleibt.</summary>
+</entry>
 <entry>
 <title>Einmalanlage oder Nachkaufen? Rückblick-Test</title>
 <id>https://3kings.dev/nachkaufen#2026-12-10</id>
