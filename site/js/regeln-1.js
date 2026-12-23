@@ -16,4 +16,6 @@ function md(t){let o="",list=false,para=[];
   if(list&&/^\s{2,}/.test(raw)){o=o.replace(/<\/li>$/," "+inl(l.trim())+"</li>");continue}
   fl();para.push(l.trim())}
  fp();fl();return o}
-fetch(EN?"REGELBUCH.en.md":"REGELBUCH.md",{cache:"no-store"}).then(r=>r.text()).then(t=>{document.getElementById("doc").innerHTML=md(t)+`<h2>${EN?"Log":"Protokoll"}</h2><p><a href="protokoll?lang=${EN?"en":"de"}">${EN?"All decisions, tests and earlier versions with dates":"Alle Entscheidungen, Tests und früheren Fassungen mit Datum"} →</a></p>`}).catch(()=>{document.getElementById("doc").textContent=EN?"Rule book could not be loaded.":"Regelbuch konnte nicht geladen werden."});
+fetch(EN?"REGELBUCH.en.md":"REGELBUCH.md",{cache:"no-store"}).then(r=>r.text()).then(t=>{const doc=document.getElementById("doc");doc.innerHTML=md(t)+`<h2>${EN?"Log":"Protokoll"}</h2><p><a href="protokoll?lang=${EN?"en":"de"}">${EN?"All decisions, tests and earlier versions with dates":"Alle Entscheidungen, Tests und früheren Fassungen mit Datum"} →</a></p>`;
+ const H=[...doc.querySelectorAll("h2")],nav=document.createElement("nav");nav.className="inhalt";nav.setAttribute("aria-label",EN?"Contents":"Inhalt");
+ H.forEach((h,i)=>{h.id="r"+i;const a=document.createElement("a");a.href="#r"+i;a.textContent=h.textContent;nav.append(a)});doc.prepend(nav)}).catch(()=>{document.getElementById("doc").textContent=EN?"Rule book could not be loaded.":"Regelbuch konnte nicht geladen werden."});

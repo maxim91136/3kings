@@ -14,7 +14,7 @@ for m, xs in move.items():
     json.dump({"month": m, "items": allx}, open(p, "w"), ensure_ascii=False, indent=1)
 if move:
     n["items"] = keep; json.dump(n, open("site/news.json", "w"), ensure_ascii=False, indent=1)
-# Schattenbücher je Monat (vollständige Tageswerte; Startseite zeigt nur 30 Tage)
+# Chroniken je Monat (vollständige Tageswerte; Startseite zeigt nur 30 Tage)
 import csv
 sh = {}
 if os.path.exists("data/ledger.csv"):
@@ -32,5 +32,5 @@ months = {f[5:12] for f in os.listdir("site/archive") if f.startswith("news-")} 
 months |= {x["date"][:7] for x in keep if x.get("date")}
 r = json.load(open("site/reports.json")) if os.path.exists("site/reports.json") else {"items": []}
 months |= {x["period"][:7] for x in r.get("items", []) if x.get("type") == "month"}
-json.dump({"months": sorted(months, reverse=True)}, open("site/archive/index.json", "w"))
+json.dump({"months": sorted(months, reverse=True), "news": sorted((f[5:12] for f in os.listdir("site/archive") if f.startswith("news-")), reverse=True)}, open("site/archive/index.json", "w"))
 print(f"Archiv: {sum(len(v) for v in move.values())} Meldungen verschoben, Monate: {sorted(months, reverse=True)}")

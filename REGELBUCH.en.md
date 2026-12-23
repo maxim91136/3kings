@@ -7,11 +7,11 @@
 - Calculations in euros, with dividends where available. (since Nov 18, 2026)
 - Information only: no orders are placed, no investment advice. The site shows no personal holdings. (since Nov 19, 2026)
 
-## Buy rule
-- **Buy as soon as there is money.** Tested for the S&P 500 (from 1928), gold (from 1975), bitcoin (from 2013) and 138 single stocks (from 2006): waiting for dips, distance to the high, cheaper valuations, fear signals, buying in stages or a crash reserve never did better. (since Nov 18, 2026)
-- **The foundation is the S&P 500** (King of Kings). No tested challenger beat it lastingly: FTSE All-World, world incl. emerging markets, only the largest, factor ETFs, trend filters, the Crown Jewels rule selection. (since Nov 21, 2026)
-- Bitcoin and gold are satellites. Bitcoin only directly, without leverage.
-- The split in the calculator is freely selectable, one third each by default, deliberately neutral: the site does not want to influence anyone, not even where test results show another split. Another default only if all safety conditions set in advance are met (RULES Nov 22, 2026). The test results on the split stand below the calculator. (since Nov 22, 2026)
+## Test rule
+- **Waiting was not clearly better.** Tested for the S&P 500 (from 1928), gold (from 1975), bitcoin (from 2013) and 138 single stocks (from 2006): waiting for dips, distance to the high, cheaper valuations, fear signals, buying in stages or a crash reserve never clearly did better. (since Nov 18, 2026)
+- **The benchmark is the S&P 500** (King of Kings), roughly the 500 largest US companies. No tested challenger beat it lastingly: FTSE All-World, world incl. emerging markets, only the largest, factor ETFs, trend filters, the Crown Jewels rule selection. (since Nov 21, 2026)
+- Bitcoin and gold run as test subjects next to the S&P 500. Bitcoin is calculated directly and without leverage.
+- The site does not suggest a split. The earlier calculator for it was removed on Dec 11, 2026; the look-back tests on blends are under “Questions and answers”.
 
 ## Crown Jewels (own index)
 - **Universe:** current S&P 500 members and a fixed European list, renewed every season. (since Nov 21, 2026)
@@ -31,18 +31,18 @@
 
 ## Bitcoin: power law check
 - Midline: 1.0117e-17 × days since Jan 3, 2009 to the power of 5.82 (dollars). Floor: 0.42 × midline (matches the red line on bitbo). (since Nov 21, 2026)
-- Only the monthly close is checked. A close below the floor = floor broken this month. Information only, the buy rule is unaffected. (since Nov 21, 2026)
+- Only the monthly close is checked. A close below the floor = floor broken this month. Information only, the test rule is unaffected. (since Nov 21, 2026)
 
 ## Market barometer (traffic lights in "At a glance")
-- Green calm, yellow moderate, red stressed. Information only, not a buy or sell signal; the buy rule is unaffected. (since Nov 21, 2026)
+- Green calm, yellow moderate, red stressed. Information only, not a buy or sell signal; the test rule is unaffected. (since Nov 21, 2026)
 - Fear & Greed: green from 50, yellow 25–49, red below 25. VIX: green below 20, yellow 20–30, red above 30. (since Nov 21, 2026)
 - Daily change S&P 500 and gold: green when up, yellow down to −2 %, red below; bitcoin: yellow down to −5 %. Oil (month): green up to +5 %, yellow up to +15 %, red above. (since Nov 21, 2026)
 - US 10-yr yield: green below 4 %, yellow up to 4.75 %, red above. ECB deposit rate: green up to 2.25 %, yellow up to 3 %, red above. Inflation US and euro area: green up to 2.5 %, yellow up to 3.5 %, red above. Euro in dollars: no colour. (since Nov 21, 2026)
 - Also Shiller P/E: green below 20, yellow up to 30, red above. Buffett indicator: green below 100 %, yellow up to 150 %, red above. Yield curve 10y − 2y: green from +0.5 percentage points, yellow 0 to 0.5, red negative. (since Nov 21, 2026)
-- One "Market conditions" block at the top of the page: tiles, below them details on all indicators as text without own colours. Indicators change the buy rule only if they pass a test against "buy immediately"; none has so far. (since Nov 21, 2026)
+- One "Market conditions" block at the top of the page: tiles, below them details on all indicators as text without own colours. Indicators change the test rule only if they pass a test against "buy immediately"; none has so far. (since Nov 21, 2026)
 - Bitcoin vs power-law midline (price divided by midline): red below the floor (42 %), green up to 100 %, yellow up to 200 %, red above. Sixteen tiles so the grid is even. (since Nov 21, 2026)
 - Colours and values are recorded daily in data/barometer.csv (forward test of the hypotheses). (since Nov 21, 2026)
-- Hypotheses, fixed in advance (return 12 months after the day, compared with the average of all days): A) Fear & Greed stocks red and VIX red: S&P 500 better than average afterwards. B) US inflation red and US yield red: S&P 500 weaker afterwards. C) The number of red tiles says nothing about the S&P 500 afterwards. D) Fear & Greed crypto red and bitcoin below the power-law midline: bitcoin better than average afterwards. Tested backwards as far as data allow and forwards from Nov 21, 2026, first verdict November 2027. Confirmed hypotheses are only shown as context; the buy rule stays. (since Nov 21, 2026)
+- Hypotheses, fixed in advance (return 12 months after the day, compared with the average of all days): A) Fear & Greed stocks red and VIX red: S&P 500 better than average afterwards. B) US inflation red and US yield red: S&P 500 weaker afterwards. C) The number of red tiles says nothing about the S&P 500 afterwards. D) Fear & Greed crypto red and bitcoin below the power-law midline: bitcoin better than average afterwards. Tested backwards as far as data allow and forwards from Nov 21, 2026, first verdict November 2027. Confirmed hypotheses are only shown as context; the test rule stays. (since Nov 21, 2026)
 
 ## Tactical model 3 Kings (test bench, no trading relevance)
 - Three kings: S&P 500, bitcoin, gold, in euros. S&P 500 and gold play trend (200-day line) fixed; for bitcoin a strategy is chosen from the candidates at the start of each season (look-back 504 trading days). (since Nov 18, 2026)

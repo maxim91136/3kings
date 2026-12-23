@@ -18,8 +18,16 @@ function md(t){let o="",list=false,para=[];
   if(list&&/^\s{2,}/.test(raw)){o=o.replace(/<\/li>$/," "+inl(l.trim())+"</li>");continue}
   fl();para.push(l.trim())}
  fp();fl();return o}
+/* Neueste Einträge zuerst, nach Tagen gruppiert und zugeklappt; das Suchfeld filtert und klappt Treffer auf */
 fetch(EN?"REGELN.en.md":"REGELN.md",{cache:"no-store"}).then(r=>r.text()).then(t=>{
- const parts=t.split(/\n(?=## )/),head=parts.shift(),secs=parts.reverse();   // neueste Einträge zuerst
- const last=(secs[0]||"").match(/^## (\d{4}-\d{2}-\d{2})/);
- document.getElementById("doc").innerHTML=`<h2 style="border-top:0;padding-top:0;margin-top:0">${EN?"Preface":"Vorbemerkung"}</h2>`+md(head)+(last?`<h2>${EN?"Entries, newest first":"Einträge, neueste zuerst"}</h2><p class="lead" style="margin:0 0 8px">${EN?"Latest entry: ":"Letzter Eintrag: "}${last[1].split("-").reverse().join(".")}</p>`:"")+md(secs.join("\n"))})
- .catch(()=>{document.getElementById("doc").textContent=EN?"Rule book could not be loaded.":"Regelbuch konnte nicht geladen werden."});
+ const teile=t.split(/\n(?=## )/),kopf=teile.shift(),doc=document.getElementById("doc"),tage=new Map();
+ teile.reverse().forEach(x=>{const m=x.match(/^## (\d{4}-\d{2}-\d{2}):?\s*(.*)/)||[0,"",x.split("\n")[0].replace(/^## /,"")];if(!tage.has(m[1]))tage.set(m[1],[]);tage.get(m[1]).push([m[2],x.slice(x.indexOf("\n")+1||x.length)])});
+ const tag=d=>{const[a,b,c]=d.split("-");return EN?new Date(+a,+b-1,+c).toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"}):c+"."+b+"."+a};let n=0;
+ doc.innerHTML=md(kopf)+`<p class="suche"><input type="search" id="q" autocomplete="off" placeholder="${EN?"Search the log, e.g. gold":"Protokoll durchsuchen, z. B. Gold"}" aria-label="${EN?"Search the log":"Protokoll durchsuchen"}"><span id="qn" role="status">${teile.length} ${EN?"entries, newest first":"Einträge, neueste zuerst"}</span></p>`+
+  [...tage].map(([d,E])=>`<section><h2>${d?tag(d):""}</h2>${E.map(([ti,tx])=>`<details class="ein"${n++<1?" open":""}><summary>${inl(ti)}</summary>${md(tx)}</details>`).join("")}</section>`).join("");
+ const alle=[...doc.querySelectorAll("details.ein")].map(e=>[e,e.textContent.toLowerCase(),e.open]),qn=document.getElementById("qn"),start=qn.textContent;
+ document.getElementById("q").addEventListener("input",ev=>{const q=ev.target.value.trim().toLowerCase();let k=0;
+  alle.forEach(([e,tx,auf])=>{const ok=!q||tx.includes(q);e.hidden=!ok;e.open=q.length>2?ok:auf;if(ok)k++});
+  doc.querySelectorAll("section").forEach(s=>s.hidden=!s.querySelector("details.ein:not([hidden])"));
+  qn.textContent=q?k+" "+(EN?"of ":"von ")+alle.length+(EN?" entries":" Einträgen"):start})})
+ .catch(()=>{document.getElementById("doc").textContent=EN?"The log could not be loaded.":"Das Protokoll konnte nicht geladen werden."});

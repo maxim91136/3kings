@@ -8,7 +8,7 @@ Texte, Regeln und Grafiken stehen unter CC BY 4.0, Code unter MIT. Eigenes Model
 - [Einmalanlage oder Nachkaufen? Rückblick-Test](https://3kings.dev/nachkaufen): Bitcoin, S&P 500, Gold, drei Jahre Frist, mit Grenzen
 - [Lump sum or buy more later? (English)](https://3kings.dev/en/dip-buying)
 - [English overview](https://3kings.dev/en/)
-- [Startseite: Signale, Charts, Marktlage](https://3kings.dev/)
+- [Startseite: Kurse, Charts, Marktlage](https://3kings.dev/)
 - [Regelbuch](https://3kings.dev/regeln): was heute gilt
 - [Protokoll](https://3kings.dev/protokoll): jede Entscheidung, jeder Test, jede Änderung mit Datum
 - [Archiv](https://3kings.dev/archiv): tägliche Berichte
