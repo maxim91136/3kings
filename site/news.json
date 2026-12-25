@@ -1,624 +1,641 @@
 {
- "items": [
-  {
-   "date": "2026-12-23",
-   "published": "24.12., 06:46 Uhr",
-   "published_en": "Dec 24, 6:46 AM CET",
-   "move": false,
-   "headline": "Keine größeren Bewegungen",
-   "headline_en": "No major moves",
-   "lines": [
-    "S&P 500 7.378 Pkt. (+0,8 % in €) · Bitcoin 43.916 € (−2,0 %) · Gold 3.381 € je Unze (+0,5 %)",
-    "Chronik: Kronjuwelen 1,022 · S&P 500 1,034 (Einmalanlage, in €, seit 17.11.2026)"
-   ],
-   "lines_en": [
-    "S&P 500 7,378 pts (+0.8 % in €) · Bitcoin €43,916 (−2.0 %) · Gold €3,381 per ounce (+0.5 %)",
-    "Chronicle: Crown Jewels 1.022 · S&P 500 1.034 (lump sum, in €, since Nov 17, 2026)"
-   ],
-   "sources": []
-  },
-  {
-   "date": "2026-12-21",
-   "published": "22.12., 06:55 Uhr",
-   "published_en": "Dec 22, 6:55 AM CET",
-   "move": false,
-   "headline": "Keine größeren Bewegungen",
-   "headline_en": "No major moves",
-   "lines": [
-    "S&P 500 7.349 Pkt. (+1,0 % in €) · Bitcoin 42.127 € (−1,1 %) · Gold 3.404 € je Unze (−0,3 %)",
-    "Chronik: Kronjuwelen 1,012 · S&P 500 1,032 (Einmalanlage, in €, seit 17.11.2026)"
-   ],
-   "lines_en": [
-    "S&P 500 7,349 pts (+1.0 % in €) · Bitcoin €42,127 (−1.1 %) · Gold €3,404 per ounce (−0.3 %)",
-    "Chronicle: Crown Jewels 1.012 · S&P 500 1.032 (lump sum, in €, since Nov 17, 2026)"
-   ],
-   "sources": []
-  },
-  {
-   "date": "2026-12-21",
-   "published": "21.12., 07:11 Uhr",
-   "published_en": "Dec 21, 7:11 AM CET",
-   "move": false,
-   "headline": "Wochenende: Bitcoin keine größere Bewegung",
-   "headline_en": "Weekend: Bitcoin no major move",
-   "lines": [
-    "Bitcoin 42.792 € (−1,7 % in 24 h, Stand 06:59 Uhr)"
-   ],
-   "lines_en": [
-    "Bitcoin €42,792 (−1.7 % in 24 h, as of 6:59 AM CET)"
-   ],
-   "sources": [
+  "items": [
     {
-     "title": "BTC-ECHO: Bitcoin-Kurs in Euro",
-     "url": "https://www.btc-echo.de/kurs/bitcoin"
+      "date": "2026-12-24",
+      "published": "25.12., 06:48 Uhr",
+      "published_en": "Dec 25, 6:48 AM CET",
+      "move": false,
+      "headline": "Keine größeren Bewegungen",
+      "headline_en": "No major moves",
+      "lines": [
+        "S&P 500 7.431 Pkt. (+1,1 % in €) · Bitcoin 46.072 € (+4,9 %) · Gold 3.416 € je Unze (+0,6 %)",
+        "Chronik: Kronjuwelen 1,039 · S&P 500 1,045 (Einmalanlage, in €, seit 17.11.2026)"
+      ],
+      "lines_en": [
+        "S&P 500 7,431 pts (+1.1 % in €) · Bitcoin €46,072 (+4.9 %) · Gold €3,416 per ounce (+0.6 %)",
+        "Chronicle: Crown Jewels 1.039 · S&P 500 1.045 (lump sum, in €, since Nov 17, 2026)"
+      ],
+      "sources": []
+    },
+    {
+      "date": "2026-12-23",
+      "published": "24.12., 06:46 Uhr",
+      "published_en": "Dec 24, 6:46 AM CET",
+      "move": false,
+      "headline": "Keine größeren Bewegungen",
+      "headline_en": "No major moves",
+      "lines": [
+        "S&P 500 7.378 Pkt. (+0,8 % in €) · Bitcoin 43.916 € (−2,0 %) · Gold 3.381 € je Unze (+0,5 %)",
+        "Chronik: Kronjuwelen 1,022 · S&P 500 1,034 (Einmalanlage, in €, seit 17.11.2026)"
+      ],
+      "lines_en": [
+        "S&P 500 7,378 pts (+0.8 % in €) · Bitcoin €43,916 (−2.0 %) · Gold €3,381 per ounce (+0.5 %)",
+        "Chronicle: Crown Jewels 1.022 · S&P 500 1.034 (lump sum, in €, since Nov 17, 2026)"
+      ],
+      "sources": []
+    },
+    {
+      "date": "2026-12-21",
+      "published": "22.12., 06:55 Uhr",
+      "published_en": "Dec 22, 6:55 AM CET",
+      "move": false,
+      "headline": "Keine größeren Bewegungen",
+      "headline_en": "No major moves",
+      "lines": [
+        "S&P 500 7.349 Pkt. (+1,0 % in €) · Bitcoin 42.127 € (−1,1 %) · Gold 3.404 € je Unze (−0,3 %)",
+        "Chronik: Kronjuwelen 1,012 · S&P 500 1,032 (Einmalanlage, in €, seit 17.11.2026)"
+      ],
+      "lines_en": [
+        "S&P 500 7,349 pts (+1.0 % in €) · Bitcoin €42,127 (−1.1 %) · Gold €3,404 per ounce (−0.3 %)",
+        "Chronicle: Crown Jewels 1.012 · S&P 500 1.032 (lump sum, in €, since Nov 17, 2026)"
+      ],
+      "sources": []
+    },
+    {
+      "date": "2026-12-21",
+      "published": "21.12., 07:11 Uhr",
+      "published_en": "Dec 21, 7:11 AM CET",
+      "move": false,
+      "headline": "Wochenende: Bitcoin keine größere Bewegung",
+      "headline_en": "Weekend: Bitcoin no major move",
+      "lines": [
+        "Bitcoin 42.792 € (−1,7 % in 24 h, Stand 06:59 Uhr)"
+      ],
+      "lines_en": [
+        "Bitcoin €42,792 (−1.7 % in 24 h, as of 6:59 AM CET)"
+      ],
+      "sources": [
+        {
+          "title": "BTC-ECHO: Bitcoin-Kurs in Euro",
+          "url": "https://www.btc-echo.de/kurs/bitcoin"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "published": "20.12., 06:55 Uhr",
+      "published_en": "Dec 20, 6:55 AM CET",
+      "move": false,
+      "headline": "Wochenende: Bitcoin keine größere Bewegung",
+      "headline_en": "Weekend: Bitcoin no major move",
+      "lines": [
+        "Bitcoin 43.969 € (±0,0 % in 24 h, Stand ca. 03:00 Uhr)"
+      ],
+      "lines_en": [
+        "Bitcoin €43,969 (±0.0 % in 24 h, as of approx. 3:00 AM CET)"
+      ],
+      "sources": [
+        {
+          "title": "CoinMarketCap: Bitcoin (BTC) Kurs in Euro",
+          "url": "https://coinmarketcap.com/de/currencies/bitcoin/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "published": "19.12., 06:44 Uhr",
+      "published_en": "Dec 19, 6:44 AM CET",
+      "move": false,
+      "headline": "Keine größeren Bewegungen",
+      "headline_en": "No major moves",
+      "lines": [
+        "S&P 500 7.301 Pkt. (+0,9 % in €) · Bitcoin 42.584 € (+1,5 %) · Gold 3.427 € je Unze (−2,1 %)",
+        "Chronik: Kronjuwelen 0,998 · S&P 500 1,021 (Einmalanlage, in €, seit 17.11.2026)"
+      ],
+      "lines_en": [
+        "S&P 500 7,301 pts (+0.9 % in €) · Bitcoin €42,584 (+1.5 %) · Gold €3,427 per ounce (−2.1 %)",
+        "Chronicle: Crown Jewels 0.998 · S&P 500 1.021 (lump sum, in €, since Nov 17, 2026)"
+      ],
+      "sources": []
+    },
+    {
+      "date": "2026-12-17",
+      "published": "18.12., 06:47 Uhr",
+      "published_en": "Dec 18, 6:47 AM CET",
+      "move": true,
+      "headline": "S&P 500 +4,2 % auf 7.197 Punkte: Technologie- und Chipwerte erholen sich",
+      "headline_en": "S&P 500 jumps 4.2 % to 7,197 pts: tech and chip stocks rebound",
+      "lines": [
+        "S&P 500 7.197 Pkt. (+4,2 % in €) · Bitcoin 41.952 € (+2,6 %) · Gold 3.499 € je Unze (+2,1 %)",
+        "Chronik: Kronjuwelen 0,990 · S&P 500 1,012 (Einmalanlage, in €, seit 17.11.2026)",
+        "S&P 500: Der Index stieg auf 7.197 Punkte (+4,2 % in €, +3,2 % in US-Dollar). Technologie- und Chipwerte erholten sich nach Wochen starker Verluste; Berichte über mögliche Lockerungen der US-Exportregeln für Chips stützten die Stimmung. Die Sorgen um hohe Zinsen und Bewertungen bestehen laut Marktbeobachtern weiter.",
+        "Bitcoin: 41.952 € (+2,6 %). Der Kurs erholte sich zusammen mit den Technologiewerten, zudem hatte die US-Börsenaufsicht SEC Regeln für Kreditgeschäfte im dezentralen Finanzwesen klargestellt. Zuvor war er auf ein Zweiwochentief gefallen.",
+        "Gold: 3.499 € je Unze (+2,1 %). Der Goldpreis erholte sich von einem Zweiwochentief, da der US-Dollar nachgab (in Dollar rund +1,3 %). Sorgen um weitere Zinserhöhungen der US-Notenbank begrenzten die Gewinne."
+      ],
+      "lines_en": [
+        "S&P 500 7,197 pts (+4.2 % in €) · Bitcoin €41,952 (+2.6 %) · Gold €3,499 per ounce (+2.1 %)",
+        "Chronicle: Crown Jewels 0.990 · S&P 500 1.012 (lump sum, in €, since Nov 17, 2026)",
+        "S&P 500: The index rose to 7,197 points (+4.2 % in €, +3.2 % in US dollars). Tech and chip stocks rebounded after weeks of heavy losses; reports of possible easing of US chip export rules supported sentiment. Market observers say concerns over high interest rates and valuations remain.",
+        "Bitcoin: €41,952 (+2.6 %). The price recovered alongside tech stocks, and the US securities regulator SEC clarified rules for decentralized-finance lending. It had previously fallen to a two-week low.",
+        "Gold: €3,499 per ounce (+2.1 %). Gold rebounded from a two-week low as the US dollar eased (about +1.3 % in dollars). Concerns over further US Federal Reserve rate hikes capped the gains."
+      ],
+      "sources": [
+        {
+          "title": "The Motley Fool: Stock Market Today, Dec. 17",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/"
+        },
+        {
+          "title": "The Motley Fool: Crypto Market Today, Dec. 17",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/"
+        },
+        {
+          "title": "CNBC: Gold rises from two-week low as dollar eases",
+          "url": "https://www.cnbc.com/2026/12/17/gold-price-today-federal-reserve-metals.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "published": "17.12., 06:46 Uhr",
+      "published_en": "Dec 17, 6:46 AM CET",
+      "move": false,
+      "headline": "Keine größeren Bewegungen",
+      "headline_en": "No major moves",
+      "lines": [
+        "S&P 500 6.974 Pkt. (+0,9 % in €) · Bitcoin 40.876 € (−0,7 %) · Gold 3.382 € je Unze (−1,4 %)",
+        "Chronik: Kronjuwelen 0,974 · S&P 500 0,972 (Einmalanlage, in €, seit 17.11.2026)"
+      ],
+      "lines_en": [
+        "S&P 500 6,974 pts (+0.9 % in €) · Bitcoin €40,876 (−0.7 %) · Gold €3,382 per ounce (−1.4 %)",
+        "Chronicle: Crown Jewels 0.974 · S&P 500 0.972 (lump sum, in €, since Nov 17, 2026)"
+      ],
+      "sources": []
+    },
+    {
+      "date": "2026-12-15",
+      "published": "16.12., 06:46 Uhr",
+      "published_en": "Dec 16, 6:46 AM CET",
+      "move": false,
+      "headline": "Keine größeren Bewegungen",
+      "headline_en": "No major moves",
+      "lines": [
+        "S&P 500 6.893 Pkt. (−0,9 % in €) · Bitcoin 41.178 € (−2,8 %) · Gold 3.421 € je Unze (+1,5 %)",
+        "Chronik: Kronjuwelen 0,976 · S&P 500 0,962 (Einmalanlage, in €, seit 17.11.2026)"
+      ],
+      "lines_en": [
+        "S&P 500 6,893 pts (−0.9 % in €) · Bitcoin €41,178 (−2.8 %) · Gold €3,421 per ounce (+1.5 %)",
+        "Chronicle: Crown Jewels 0.976 · S&P 500 0.962 (lump sum, in €, since Nov 17, 2026)"
+      ],
+      "sources": []
+    },
+    {
+      "date": "2026-12-14",
+      "published": "15.12., 06:46 Uhr",
+      "published_en": "Dec 15, 6:46 AM CET",
+      "move": false,
+      "headline": "Keine größeren Bewegungen",
+      "headline_en": "No major moves",
+      "lines": [
+        "S&P 500 6.985 Pkt. (−1,3 % in €) · Bitcoin 42.376 € (−2,8 %) · Gold 3.421 € je Unze (−1,8 %)",
+        "Chronik: Kronjuwelen 0,987 · S&P 500 0,971 (Einmalanlage, in €, seit 17.11.2026)"
+      ],
+      "lines_en": [
+        "S&P 500 6,985 pts (−1.3 % in €) · Bitcoin €42,376 (−2.8 %) · Gold €3,421 per ounce (−1.8 %)",
+        "Chronicle: Crown Jewels 0.987 · S&P 500 0.971 (lump sum, in €, since Nov 17, 2026)"
+      ],
+      "sources": []
+    },
+    {
+      "date": "2026-12-14",
+      "published": "14.12., 06:44 Uhr",
+      "published_en": "Dec 14, 6:44 AM CET",
+      "move": false,
+      "headline": "Wochenende: Bitcoin −2,3 % auf 43.854 €, keine größere Bewegung",
+      "headline_en": "Weekend: Bitcoin −2.3 % to €43,854, no major move",
+      "lines": [
+        "Bitcoin 43.854 € (−2,3 % in 24 h, Stand 06:30 Uhr)"
+      ],
+      "lines_en": [
+        "Bitcoin €43,854 (−2.3 % in 24 h, as of 6:30 AM CET)"
+      ],
+      "sources": [
+        {
+          "title": "BTC-ECHO: Bitcoin-Kurs in Euro",
+          "url": "https://www.btc-echo.de/kurs/bitcoin/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "published": "13.12., 07:15 Uhr",
+      "published_en": "Dec 13, 7:15 AM CET",
+      "move": false,
+      "headline": "Wochenende: Bitcoin +2,1 % auf 44.910 €, keine größere Bewegung",
+      "headline_en": "Weekend: Bitcoin +2.1 % to €44,910, no major move",
+      "lines": [
+        "Bitcoin 44.910 € (+2,1 % in 24 h, Stand 07:00 Uhr)"
+      ],
+      "lines_en": [
+        "Bitcoin €44,910 (+2.1 % in 24 h, as of 7:00 AM CET)"
+      ],
+      "sources": [
+        {
+          "title": "BTC-ECHO: Bitcoin-Kurs in Euro",
+          "url": "https://www.btc-echo.de/kurs/bitcoin"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "published": "12.12., 06:46 Uhr",
+      "published_en": "Dec 12, 6:46 AM CET",
+      "move": false,
+      "headline": "Keine größeren Bewegungen",
+      "headline_en": "No major moves",
+      "lines": [
+        "S&P 500 7.066 Pkt. (+1,5 % in €) · Bitcoin 43.611 € (+1,3 %) · Gold 3.479 € je Unze (+2,0 %)",
+        "Chronik: Kronjuwelen 1,004 · S&P 500 0,984 (Einmalanlage, in €, seit 17.11.2026)"
+      ],
+      "lines_en": [
+        "S&P 500 7,066 pts (+1.5 % in €) · Bitcoin €43,611 (+1.3 %) · Gold €3,479 per ounce (+2.0 %)",
+        "Chronicle: Crown Jewels 1.004 · S&P 500 0.984 (lump sum, in €, since Nov 17, 2026)"
+      ],
+      "sources": []
+    },
+    {
+      "date": "2026-12-10",
+      "published": "11.12., 06:47 Uhr",
+      "published_en": "Dec 11, 6:47 AM CET",
+      "move": true,
+      "headline": "Kursrutsch: S&P 500 −3,2 %, Bitcoin −7,3 %, Gold −4,4 % nach Inflationsdaten und Zinssorgen",
+      "headline_en": "Sell-off: S&P 500 −3.2 %, Bitcoin −7.3 %, Gold −4.4 % after inflation data and rate worries",
+      "lines": [
+        "S&P 500 7.047 Pkt. (−3,2 % in €) · Bitcoin 43.044 € (−7,3 %) · Gold 3.439 € je Unze (−4,4 %)",
+        "Chronik: Kronjuwelen 1,021 · S&P 500 1,002 (Einmalanlage, in €, seit 17.11.2026)",
+        "S&P 500 fällt um 3,2 % in € auf 7.047 Punkte, rund 95 % der Werte im Index gaben nach. Die US-Verbraucherpreise lagen im November 3,7 % über dem Vorjahr, etwa wie erwartet, aber weiter deutlich zu hoch. Dazu kommen die Zinserhöhung der US-Notenbank vom Vortag mit zwei weiteren angekündigten Schritten für 2027, steigende Anleiherenditen (zehnjährige US-Staatsanleihen zeitweise 4,99 %) und anhaltende Sorgen um hohe Bewertungen bei KI-Aktien.",
+        "Bitcoin fällt um 7,3 % auf 43.044 € und gibt einen Großteil des Vortagesgewinns wieder ab. Belastet haben die hohe Inflation, die Aussicht auf weitere Zinserhöhungen und der Ausverkauf an den Aktienmärkten.",
+        "Gold fällt um 4,4 % auf 3.439 € je Unze, der stärkste Tagesverlust seit Ende November. Die Aussicht auf weiter steigende Zinsen macht zinslose Anlagen wie Gold weniger attraktiv.",
+        "Moody's (Kronjuwelen) fällt um 4,7 % auf 437 €. Einen eigenen Anlass wie Zahlen oder eine Prognose gab es nicht; die Aktie fiel mit dem Gesamtmarkt und setzt ihre schwächere Phase fort (rund −7 % in einem Monat in US-Dollar)."
+      ],
+      "lines_en": [
+        "S&P 500 7,047 pts (−3.2 % in €) · Bitcoin €43,044 (−7.3 %) · Gold €3,439 per ounce (−4.4 %)",
+        "Chronicle: Crown Jewels 1.021 · S&P 500 1.002 (lump sum, in €, since Nov 17, 2026)",
+        "The S&P 500 falls 3.2 % in € to 7,047 points, with about 95 % of the index's stocks lower. US consumer prices in November were 3.7 % higher than a year earlier, roughly as expected but still well too high. Added to this were the US central bank's rate increase the day before, with two more signaled for 2027, rising bond yields (10-year US government bonds briefly at 4.99 %) and ongoing worries about high valuations of AI stocks.",
+        "Bitcoin falls 7.3 % to €43,044, giving back most of the previous day's gain. High inflation, the prospect of further rate increases and the stock market sell-off weighed on the price.",
+        "Gold falls 4.4 % to €3,439 per ounce, its biggest daily loss since late November. The prospect of further rising interest rates makes non-interest-bearing assets such as gold less attractive.",
+        "Moody's (Crown Jewels) falls 4.7 % to €437. There was no company-specific trigger such as results or a forecast; the stock fell with the broader market, extending a weaker stretch (about −7 % over a month in US dollars)."
+      ],
+      "sources": [
+        {
+          "title": "CP24 (AP): The S&P 500 tumbles, and the Dow drops in a near wipeout on Wall Street",
+          "url": "https://www.cp24.com/news/money/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/"
+        },
+        {
+          "title": "The Motley Fool: Crypto Market Today, Dec. 10",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/crypto-market-today-dec-10-bitcoin-falls-back-below-usd50-000-as-sticky-inflation-and-quantum-computing-fears-rattle-crypto/"
+        },
+        {
+          "title": "Kitco (Reuters): Gold falls as Fed signals higher-rate outlook",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-10/gold-falls-fed-signals-higher-rate-outlook-cpi-data-focus"
+        },
+        {
+          "title": "GuruFocus: Moody's Corp (MCO) Stock Down 4.5%",
+          "url": "https://www.gurufocus.com/news/9251402/moodys-corp-mco-stock-down-45-now-undervalued-gf-score-94100"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "published": "10.12., 06:46 Uhr",
+      "published_en": "Dec 10, 6:46 AM CET",
+      "move": true,
+      "headline": "Bitcoin +6,7 % auf 46.419 €: Erleichterungen der US-Aufsicht für Kryptowährungen",
+      "headline_en": "Bitcoin +6.7 % to €46,419: US regulators ease rules for cryptocurrencies",
+      "lines": [
+        "S&P 500 7.258 Pkt. (+0,1 % in €) · Bitcoin 46.419 € (+6,7 %) · Gold 3.499 € je Unze (+2,4 %)",
+        "Chronik: Kronjuwelen 1,027 · S&P 500 1,001 (Einmalanlage, in €, seit 17.11.2026)",
+        "Bitcoin steigt um 6,7 % auf 46.419 €. Das US-Arbeitsministerium will Kryptowährungen in betrieblichen Altersvorsorgeplänen leichter zugänglich machen, und die US-Börsenaufsicht SEC schlägt lockerere Verwahrungsregeln für Broker vor. Beides stützte den Kurs, obwohl die US-Notenbank am selben Tag die Zinsen anhob.",
+        "S&P 500 schließt mit 7.258 Punkten fast unverändert (+0,1 % in €). Die US-Notenbank Fed erhöhte den Leitzins wie erwartet um 0,25 Prozentpunkte auf 4,00 bis 4,25 % und stellte für 2027 zwei weitere Erhöhungen in Aussicht. Gewinne bei Chipherstellern glichen Verluste anderswo aus.",
+        "Gold steigt um 2,4 % auf 3.499 € je Unze. Nach dem Zinsentscheid gaben die Renditen von US-Staatsanleihen und der Dollar nach, was Gold für Käufer außerhalb der USA günstiger macht."
+      ],
+      "lines_en": [
+        "S&P 500 7,258 pts (+0.1 % in €) · Bitcoin €46,419 (+6.7 %) · Gold €3,499 per ounce (+2.4 %)",
+        "Chronicle: Crown Jewels 1.027 · S&P 500 1.001 (lump sum, in €, since Nov 17, 2026)",
+        "Bitcoin rises 6.7 % to €46,419. The US Department of Labor wants to make cryptocurrencies easier to hold in workplace retirement plans, and the US Securities and Exchange Commission (SEC) proposed looser custody rules for brokers. Both supported the price even though the US central bank raised interest rates the same day.",
+        "The S&P 500 closes almost unchanged at 7,258 points (+0.1 % in €). The US Federal Reserve raised its key rate by 0.25 percentage points to 4.00 to 4.25 %, as expected, and signaled two more increases in 2027. Gains in chipmakers offset losses elsewhere.",
+        "Gold rises 2.4 % to €3,499 per ounce. After the rate decision, US government bond yields and the dollar eased, making gold cheaper for buyers outside the US."
+      ],
+      "sources": [
+        {
+          "title": "The Motley Fool: Crypto Market Today, Dec. 9",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/1-crypto-market-today-dec-9-bitcoin-climbs-past-usd50-000-as-fed-raises-rates-and-wall-street-gets-a-major-crypto-policy-boost/"
+        },
+        {
+          "title": "The Motley Fool: Stock Market Today, Dec. 9",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/"
+        },
+        {
+          "title": "The Rio Times: Gold Rises 1.9% and Silver Rebounds",
+          "url": "https://www.riotimesonline.com/gold-silver-precious-metals-wednesday-december-9-2026/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "published": "09.12., 06:46 Uhr",
+      "published_en": "Dec 9, 6:46 AM CET",
+      "move": false,
+      "headline": "Keine größeren Bewegungen",
+      "headline_en": "No major moves",
+      "lines": [
+        "S&P 500 7.257 Pkt. (0,0 % in €) · Bitcoin 43.495 € (−0,7 %) · Gold 3.493 € je Unze (−1,0 %)",
+        "Chronik: Kronjuwelen 1,022 · S&P 500 1,001 (Einmalanlage, in €, seit 17.11.2026)"
+      ],
+      "lines_en": [
+        "S&P 500 7,257 pts (0.0 % in €) · Bitcoin €43,495 (−0.7 %) · Gold €3,493 per ounce (−1.0 %)",
+        "Chronicle: Crown Jewels 1.022 · S&P 500 1.001 (lump sum, in €, since Nov 17, 2026)"
+      ],
+      "sources": []
+    },
+    {
+      "date": "2026-12-07",
+      "published": "08.12., 06:45 Uhr",
+      "published_en": "Dec 8, 6:45 AM CET",
+      "move": false,
+      "headline": "Keine größeren Bewegungen",
+      "headline_en": "No major moves",
+      "lines": [
+        "S&P 500 7.223 Pkt. (−1,0 % in €) · Bitcoin 43.799 € (+4,2 %) · Gold 3.497 € je Unze (−0,2 %)",
+        "Chronik: Kronjuwelen 1,022 · S&P 500 1,001 (Einmalanlage, in €, seit 17.11.2026)"
+      ],
+      "lines_en": [
+        "S&P 500 7,223 pts (−1.0 % in €) · Bitcoin €43,799 (+4.2 %) · Gold €3,497 per ounce (−0.2 %)",
+        "Chronicle: Crown Jewels 1.022 · S&P 500 1.001 (lump sum, in €, since Nov 17, 2026)"
+      ],
+      "sources": []
+    },
+    {
+      "date": "2026-12-07",
+      "published": "07.12., 06:49 Uhr",
+      "published_en": "Dec 7, 6:49 AM CET",
+      "move": true,
+      "headline": "Wochenende: Bitcoin +8,1 % auf 43.946 €: Entwarnung von KI-Firmen zur Verschlüsselung",
+      "headline_en": "Weekend: Bitcoin +8.1 % to €43,946: AI companies ease encryption fears",
+      "lines": [
+        "Bitcoin 43.946 € (+8,1 % in 24 h, Stand 06:44 Uhr)",
+        "Bitcoin erholte sich nach dem tiefsten Stand seit Anfang 2024 am Samstag. Die KI-Firmen Anthropic und OpenAI erklärten, die zuletzt bekannt gewordenen Schwachstellen in Verschlüsselungsverfahren seien keine unmittelbare Gefahr für die Öffentlichkeit; das dämpfte die Sorgen um die Sicherheit von Bitcoin. Verstärkt wurde der Anstieg durch automatische Zwangskäufe bei Anlegern, die auf fallende Kurse gesetzt hatten. Am Mittwoch entscheidet die US-Notenbank über die Zinsen; erwartet wird eine Erhöhung."
+      ],
+      "lines_en": [
+        "Bitcoin €43,946 (+8.1 % in 24 h, as of 6:44 AM CET)",
+        "Bitcoin recovered after hitting its lowest level since early 2024 on Saturday. AI companies Anthropic and OpenAI said the recently reported weaknesses in encryption methods are not an immediate threat to the public, easing concerns about Bitcoin's security. The rise was amplified by automatic forced purchases among investors who had bet on falling prices. The US Federal Reserve announces its interest rate decision on Wednesday; a hike is expected."
+      ],
+      "sources": [
+        {
+          "title": "CoinMarketCap: BTC to EUR",
+          "url": "https://coinmarketcap.com/currencies/bitcoin/btc/eur/"
+        },
+        {
+          "title": "Bitcoin Magazine: Bitcoin price rebounds above $47,000 a day after flirting with $40,000",
+          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000"
+        },
+        {
+          "title": "The Motley Fool: Crypto market today, Dec. 6: Crypto rally as OpenAI and Anthropic calm crypto security fears",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/06/crypto-market-today-dec-6-crypto-rally-as-openai-and-anthropic-calm-crypto-security-fears/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "published": "06.12., 06:49 Uhr",
+      "published_en": "Dec 6, 6:49 AM CET",
+      "move": false,
+      "headline": "Wochenende: Bitcoin ohne größere Bewegung",
+      "headline_en": "Weekend: No major Bitcoin move",
+      "lines": [
+        "Bitcoin 40.513 € (+2,2 % in 24 h, Stand 06:47 Uhr)"
+      ],
+      "lines_en": [
+        "Bitcoin €40,513 (+2.2 % in 24 h, as of 6:47 AM CET)"
+      ],
+      "sources": [
+        {
+          "title": "Google Finance: BTC to EUR",
+          "url": "https://www.google.com/finance?q=BTCEUR"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "published": "05.12., 06:46 Uhr",
+      "published_en": "Dec 5, 6:46 AM CET",
+      "move": true,
+      "headline": "Bitcoin −13,6 % auf 42.026 €: Sorgen um Verschlüsselung und Zwangsverkäufe",
+      "headline_en": "Bitcoin −13.6 % to €42,026: encryption worries and forced selling",
+      "lines": [
+        "S&P 500 7.297 Pkt. (−1,2 % in €) · Bitcoin 42.026 € (−13,6 %) · Gold 3.499 € je Unze (+1,5 %)",
+        "Chronik: Kronjuwelen 1,018 · S&P 500 1,022 (Einmalanlage, in €, seit 17.11.2026)",
+        "Bitcoin fiel um 13,6 % auf 42.026 € und lag zeitweise erstmals seit rund zwei Jahren unter 50.000 Dollar; vom Rekordhoch ist der Kurs rund 60 % entfernt. Weiter belasteten Sorgen, Fortschritte bei künstlicher Intelligenz könnten die Verschlüsselung von Bitcoin gefährden, nachdem die NSA zur Umstellung auf quantensichere Verfahren gedrängt hatte; ein solcher Angriff ist bisher nur theoretisch. Verstärkt wurde der Rückgang durch automatische Zwangsverkäufe bei Anlegern, die mit geliehenem Geld auf steigende Kurse gesetzt hatten.",
+        "Der S&P 500 schloss mit 7.297 Punkten 1,5 % tiefer (−1,2 % in €). Belastet haben ein Bericht, wonach OpenAI seine Umsatzziele deutlich verfehlt, ein Kurssturz der Nvidia-Aktie um 7,8 % sowie ein unerwartet schwacher US-Arbeitsmarktbericht: Im November gingen 6.000 Stellen verloren, erwartet war ein Plus von rund 90.000.",
+        "Gold stieg um 1,5 % auf 3.499 € je Unze. Nach anfänglichen Verlusten drehte der Preis ins Plus, weil die schwachen Arbeitsmarktdaten die Renditen von US-Staatsanleihen und den Dollar drückten."
+      ],
+      "lines_en": [
+        "S&P 500 7,297 pts (−1.2 % in €) · Bitcoin €42,026 (−13.6 %) · Gold €3,499 per ounce (+1.5 %)",
+        "Chronicle: Crown Jewels 1.018 · S&P 500 1.022 (lump sum, in €, since Nov 17, 2026)",
+        "Bitcoin fell 13.6 % to €42,026, dropping below 50,000 dollars for the first time in about two years; it is now roughly 60 % below its record high. Worries continued that advances in artificial intelligence could threaten Bitcoin's encryption, after the NSA urged a switch to quantum-safe methods; such an attack remains theoretical so far. The decline was amplified by automatic forced sales among investors who had bet on rising prices with borrowed money.",
+        "The S&P 500 closed 1.5 % lower at 7,297 points (−1.2 % in €). It was weighed down by a report that OpenAI is falling well short of its revenue targets, a 7.8 % drop in Nvidia shares and an unexpectedly weak US jobs report: 6,000 jobs were lost in November, against an expected gain of about 90,000.",
+        "Gold rose 1.5 % to €3,499 per ounce. After early losses the price turned higher as the weak jobs data pushed down US government bond yields and the dollar."
+      ],
+      "sources": [
+        {
+          "title": "CoinDesk: Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+          "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
+        },
+        {
+          "title": "Yahoo Finance: Stock market today, Friday, December 4",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+        },
+        {
+          "title": "Kitco: Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals",
+          "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "published": "04.12., 06:44 Uhr",
+      "published_en": "Dec 4, 6:44 AM CET",
+      "move": true,
+      "headline": "Bitcoin −10,3 % auf 48.647 €: Warnung vor Risiken für die Verschlüsselung",
+      "headline_en": "Bitcoin −10.3 % to €48,647: warning about risks to encryption",
+      "lines": [
+        "S&P 500 7.406 Pkt. (+0,2 % in €) · Bitcoin 48.647 € (−10,3 %) · Gold 3.477 € je Unze (+2,3 %)",
+        "Chronik: Kronjuwelen 1,018 · S&P 500 1,022 (Einmalanlage, in €, seit 17.11.2026)",
+        "Bitcoin fiel um 10,3 % auf 48.647 € und erreichte zeitweise den tiefsten Stand seit August 2024. Auslöser war eine Anweisung des US-Geheimdienstes NSA, wegen neuer Erkenntnisse von KI-Firmen schneller auf Verschlüsselung umzustellen, die auch gegen künftige Quantencomputer sicher ist; große Technologiekonzerne unterstützten die Warnung. Das weckte Sorgen um die Sicherheit von Bitcoin, obwohl Bitcoin in den Mitteilungen nicht genannt wurde; zusätzlich belasteten ein starker Dollar und Spekulationen über eine Zinserhöhung der US-Notenbank.",
+        "Der S&P 500 schloss fast unverändert bei 7.406 Punkten (+0,2 % in €). Die Kurse schwankten, während der Chef von Nvidia vor dem US-Senat befragt wurde; Aktien von Sicherheitsfirmen wie Cloudflare stiegen kräftig, Krypto-Aktien fielen.",
+        "Gold stieg um 2,3 % auf 3.477 € je Unze und setzte die Erholung nach den Verlusten im November fort. Gestützt wurde der Preis durch wieder steigende Nachfrage von Anlegern, Spannungen nach einer gemeldeten Tanker-Explosion in der Straße von Hormus und gemischte Daten vom US-Arbeitsmarkt."
+      ],
+      "lines_en": [
+        "S&P 500 7,406 pts (+0.2 % in €) · Bitcoin €48,647 (−10.3 %) · Gold €3,477 per ounce (+2.3 %)",
+        "Chronicle: Crown Jewels 1.018 · S&P 500 1.022 (lump sum, in €, since Nov 17, 2026)",
+        "Bitcoin fell 10.3 % to €48,647, briefly reaching its lowest level since August 2024. The trigger was an instruction from the US National Security Agency to speed up the switch to encryption that is safe even against future quantum computers, after AI companies reported new findings; major technology companies backed the warning. This raised concerns about Bitcoin's security, although Bitcoin was not named in the statements; a strong dollar and speculation about a US Federal Reserve rate hike added pressure.",
+        "The S&P 500 closed almost unchanged at 7,406 points (+0.2 % in €). Prices swung as Nvidia's chief executive was questioned by the US Senate; shares of security firms such as Cloudflare rose sharply, while crypto stocks fell.",
+        "Gold rose 2.3 % to €3,477 per ounce, extending its recovery after November's losses. The price was supported by renewed investor demand, tensions after a reported tanker explosion in the Strait of Hormuz, and mixed US labor market data."
+      ],
+      "sources": [
+        {
+          "title": "Yahoo Finance: Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm",
+          "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html"
+        },
+        {
+          "title": "CoinDesk: Bitcoin below $57,000 as Fed rate hike talk returns",
+          "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
+        },
+        {
+          "title": "AP via Yahoo Finance: How major US stock indexes fared Thursday 12/3/2026",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html"
+        },
+        {
+          "title": "Kitco: Gold and silver rally as weak services hiring offsets resilient U.S. growth",
+          "url": "https://www.kitco.com/news/article/2026-12-03/gold-and-silver-rally-weak-services-hiring-offsets-resilient-us-growth"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "published": "03.12., 06:44 Uhr",
+      "published_en": "Dec 3, 6:44 AM CET",
+      "move": false,
+      "headline": "Keine größeren Bewegungen",
+      "headline_en": "No major moves",
+      "lines": [
+        "S&P 500 7.401 Pkt. (+0,2 % in €) · Bitcoin 54.206 € (−1,1 %) · Gold 3.389 € je Unze (+1,7 %)",
+        "Chronik: Kronjuwelen 1,005 · S&P 500 1,020 (Einmalanlage, in €, seit 17.11.2026)"
+      ],
+      "lines_en": [
+        "S&P 500 7,401 pts (+0.2 % in €) · Bitcoin €54,206 (−1.1 %) · Gold €3,389 per ounce (+1.7 %)",
+        "Chronicle: Crown Jewels 1.005 · S&P 500 1.020 (lump sum, in €, since Nov 17, 2026)"
+      ],
+      "sources": []
+    },
+    {
+      "date": "2026-12-01",
+      "published": "02.12., 06:48 Uhr",
+      "published_en": "Dec 2, 6:48 AM CET",
+      "move": false,
+      "headline": "Keine größeren Bewegungen",
+      "headline_en": "No major moves",
+      "lines": [
+        "S&P 500 7.404 Pkt. (+1,3 % in €) · Bitcoin 54.789 € (+0,6 %) · Gold 3.333 € je Unze (0,0 %)",
+        "Chronik: Kronjuwelen 1,012 · S&P 500 1,007 (Einmalanlage, in €, seit 17.11.2026)"
+      ],
+      "lines_en": [
+        "S&P 500 7,404 pts (+1.3 % in €) · Bitcoin €54,789 (+0.6 %) · Gold €3,333 per ounce (0.0 %)",
+        "Chronicle: Crown Jewels 1.012 · S&P 500 1.007 (lump sum, in €, since Nov 17, 2026)"
+      ],
+      "sources": []
+    },
+    {
+      "date": "2026-11-30",
+      "published": "01.12., 06:47 Uhr",
+      "published_en": "Dec 1, 6:47 AM CET",
+      "move": false,
+      "headline": "Keine größeren Bewegungen",
+      "headline_en": "No major moves",
+      "lines": [
+        "S&P 500 7.345 Pkt. (+1,0 % in €) · Bitcoin 54.459 € (−0,2 %) · Gold 3.353 € je Unze (−0,3 %)",
+        "Chronik: Kronjuwelen 1,018 · S&P 500 0,997 (Einmalanlage, in €, seit 17.11.2026)"
+      ],
+      "lines_en": [
+        "S&P 500 7,345 pts (+1.0 % in €) · Bitcoin €54,459 (−0.2 %) · Gold €3,353 per ounce (−0.3 %)",
+        "Chronicle: Crown Jewels 1.018 · S&P 500 0.997 (lump sum, in €, since Nov 17, 2026)"
+      ],
+      "sources": []
+    },
+    {
+      "date": "2026-11-30",
+      "published": "30.11., 06:44 Uhr",
+      "published_en": "Nov 30, 6:44 AM CET",
+      "move": false,
+      "headline": "Wochenende: Bitcoin ohne größere Bewegung",
+      "headline_en": "Weekend: No major Bitcoin move",
+      "lines": [
+        "Bitcoin 55.426 € (+2,0 % in 24 h, Stand 06:44 Uhr)"
+      ],
+      "lines_en": [
+        "Bitcoin €55,426 (+2.0 % in 24 h, as of 6:44 AM CET)"
+      ],
+      "sources": [
+        {
+          "title": "CoinMarketCap: BTC to EUR",
+          "url": "https://coinmarketcap.com/currencies/bitcoin/btc/eur/"
+        },
+        {
+          "title": "CoinGlass: Bitcoin Price in EUR",
+          "url": "https://www.coinglass.com/currencies/BTC/eur"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "published": "29.11., 06:47 Uhr",
+      "published_en": "Nov 29, 6:47 AM CET",
+      "move": false,
+      "headline": "Wochenende: Bitcoin ohne größere Bewegung",
+      "headline_en": "Weekend: No major Bitcoin move",
+      "lines": [
+        "Bitcoin 54.026 € (−3,8 % in 24 h, Stand 06:45 Uhr)"
+      ],
+      "lines_en": [
+        "Bitcoin €54,026 (−3.8 % in 24 h, as of 6:45 AM CET)"
+      ],
+      "sources": [
+        {
+          "title": "Kraken: BTC to EUR",
+          "url": "https://www.kraken.com/convert/btc/eur"
+        },
+        {
+          "title": "CoinMarketCap: BTC to EUR",
+          "url": "https://coinmarketcap.com/currencies/bitcoin/btc/eur/"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "published": "28.11., 06:58 Uhr",
+      "published_en": "Nov 28, 6:58 AM CET",
+      "move": false,
+      "headline": "Keine größeren Bewegungen",
+      "headline_en": "No major moves",
+      "lines": [
+        "S&P 500 7.297 Pkt. (+1,5 % in €) · Bitcoin 54.556 € (−1,0 %) · Gold 3.317 € je Unze (+2,0 %)",
+        "Chronik: Kronjuwelen 1,010 · S&P 500 0,982 (Einmalanlage, in €, seit 17.11.2026)",
+        "Hinweis: Wegen des Thanksgiving-Feiertags am Donnerstag beziehen sich die Veränderungen bei Aktien auf Mittwoch bis Freitag; am Freitag wurde in den USA nur verkürzt gehandelt."
+      ],
+      "lines_en": [
+        "S&P 500 7,297 pts (+1.5 % in €) · Bitcoin €54,556 (−1.0 %) · Gold €3,317 per ounce (+2.0 %)",
+        "Chronicle: Crown Jewels 1.010 · S&P 500 0.982 (lump sum, in €, since Nov 17, 2026)",
+        "Note: Because of the Thanksgiving holiday on Thursday, stock changes cover Wednesday to Friday; US trading ended early on Friday."
+      ],
+      "sources": [
+        {
+          "title": "NYSE: Holidays & Trading Hours",
+          "url": "https://www.nyse.com/trade/hours-calendars"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "published": "27.11., 06:47 Uhr",
+      "published_en": "Nov 27, 6:47 AM CET",
+      "move": false,
+      "headline": "Keine größeren Bewegungen",
+      "headline_en": "No major moves",
+      "lines": [
+        "S&P 500 7.183 Pkt. (−0,8 % in €) · Bitcoin 55.084 € (+0,6 %) · Gold 3.226 € je Unze (+0,1 %)",
+        "Chronik: Kronjuwelen 1,010 · S&P 500 0,982 (Einmalanlage, in €, seit 17.11.2026)",
+        "Hinweis: Am Donnerstag, 26.11., blieb die US-Börse wegen Thanksgiving geschlossen, daher gibt es keine neueren Aktienkurse. Heute, am 27.11., wird nur verkürzt bis 19:00 Uhr (deutscher Zeit) gehandelt."
+      ],
+      "lines_en": [
+        "S&P 500 7,183 pts (−0.8 % in €) · Bitcoin €55,084 (+0.6 %) · Gold €3,226 per ounce (+0.1 %)",
+        "Chronicle: Crown Jewels 1.010 · S&P 500 0.982 (lump sum, in €, since Nov 17, 2026)",
+        "Note: US stock markets were closed on Thursday, Nov 26, for Thanksgiving, so there are no newer stock prices. Today, Nov 27, trading ends early at 1:00 PM New York time (7:00 PM CET)."
+      ],
+      "sources": [
+        {
+          "title": "NYSE: Holidays & Trading Hours",
+          "url": "https://www.nyse.com/trade/hours-calendars"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "published": "20.12., 06:55 Uhr",
-   "published_en": "Dec 20, 6:55 AM CET",
-   "move": false,
-   "headline": "Wochenende: Bitcoin keine größere Bewegung",
-   "headline_en": "Weekend: Bitcoin no major move",
-   "lines": [
-    "Bitcoin 43.969 € (±0,0 % in 24 h, Stand ca. 03:00 Uhr)"
-   ],
-   "lines_en": [
-    "Bitcoin €43,969 (±0.0 % in 24 h, as of approx. 3:00 AM CET)"
-   ],
-   "sources": [
-    {
-     "title": "CoinMarketCap: Bitcoin (BTC) Kurs in Euro",
-     "url": "https://coinmarketcap.com/de/currencies/bitcoin/"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "published": "19.12., 06:44 Uhr",
-   "published_en": "Dec 19, 6:44 AM CET",
-   "move": false,
-   "headline": "Keine größeren Bewegungen",
-   "headline_en": "No major moves",
-   "lines": [
-    "S&P 500 7.301 Pkt. (+0,9 % in €) · Bitcoin 42.584 € (+1,5 %) · Gold 3.427 € je Unze (−2,1 %)",
-    "Chronik: Kronjuwelen 0,998 · S&P 500 1,021 (Einmalanlage, in €, seit 17.11.2026)"
-   ],
-   "lines_en": [
-    "S&P 500 7,301 pts (+0.9 % in €) · Bitcoin €42,584 (+1.5 %) · Gold €3,427 per ounce (−2.1 %)",
-    "Chronicle: Crown Jewels 0.998 · S&P 500 1.021 (lump sum, in €, since Nov 17, 2026)"
-   ],
-   "sources": []
-  },
-  {
-   "date": "2026-12-17",
-   "published": "18.12., 06:47 Uhr",
-   "published_en": "Dec 18, 6:47 AM CET",
-   "move": true,
-   "headline": "S&P 500 +4,2 % auf 7.197 Punkte: Technologie- und Chipwerte erholen sich",
-   "headline_en": "S&P 500 jumps 4.2 % to 7,197 pts: tech and chip stocks rebound",
-   "lines": [
-    "S&P 500 7.197 Pkt. (+4,2 % in €) · Bitcoin 41.952 € (+2,6 %) · Gold 3.499 € je Unze (+2,1 %)",
-    "Chronik: Kronjuwelen 0,990 · S&P 500 1,012 (Einmalanlage, in €, seit 17.11.2026)",
-    "S&P 500: Der Index stieg auf 7.197 Punkte (+4,2 % in €, +3,2 % in US-Dollar). Technologie- und Chipwerte erholten sich nach Wochen starker Verluste; Berichte über mögliche Lockerungen der US-Exportregeln für Chips stützten die Stimmung. Die Sorgen um hohe Zinsen und Bewertungen bestehen laut Marktbeobachtern weiter.",
-    "Bitcoin: 41.952 € (+2,6 %). Der Kurs erholte sich zusammen mit den Technologiewerten, zudem hatte die US-Börsenaufsicht SEC Regeln für Kreditgeschäfte im dezentralen Finanzwesen klargestellt. Zuvor war er auf ein Zweiwochentief gefallen.",
-    "Gold: 3.499 € je Unze (+2,1 %). Der Goldpreis erholte sich von einem Zweiwochentief, da der US-Dollar nachgab (in Dollar rund +1,3 %). Sorgen um weitere Zinserhöhungen der US-Notenbank begrenzten die Gewinne."
-   ],
-   "lines_en": [
-    "S&P 500 7,197 pts (+4.2 % in €) · Bitcoin €41,952 (+2.6 %) · Gold €3,499 per ounce (+2.1 %)",
-    "Chronicle: Crown Jewels 0.990 · S&P 500 1.012 (lump sum, in €, since Nov 17, 2026)",
-    "S&P 500: The index rose to 7,197 points (+4.2 % in €, +3.2 % in US dollars). Tech and chip stocks rebounded after weeks of heavy losses; reports of possible easing of US chip export rules supported sentiment. Market observers say concerns over high interest rates and valuations remain.",
-    "Bitcoin: €41,952 (+2.6 %). The price recovered alongside tech stocks, and the US securities regulator SEC clarified rules for decentralized-finance lending. It had previously fallen to a two-week low.",
-    "Gold: €3,499 per ounce (+2.1 %). Gold rebounded from a two-week low as the US dollar eased (about +1.3 % in dollars). Concerns over further US Federal Reserve rate hikes capped the gains."
-   ],
-   "sources": [
-    {
-     "title": "The Motley Fool: Stock Market Today, Dec. 17",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/"
-    },
-    {
-     "title": "The Motley Fool: Crypto Market Today, Dec. 17",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/"
-    },
-    {
-     "title": "CNBC: Gold rises from two-week low as dollar eases",
-     "url": "https://www.cnbc.com/2026/12/17/gold-price-today-federal-reserve-metals.html"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "published": "17.12., 06:46 Uhr",
-   "published_en": "Dec 17, 6:46 AM CET",
-   "move": false,
-   "headline": "Keine größeren Bewegungen",
-   "headline_en": "No major moves",
-   "lines": [
-    "S&P 500 6.974 Pkt. (+0,9 % in €) · Bitcoin 40.876 € (−0,7 %) · Gold 3.382 € je Unze (−1,4 %)",
-    "Chronik: Kronjuwelen 0,974 · S&P 500 0,972 (Einmalanlage, in €, seit 17.11.2026)"
-   ],
-   "lines_en": [
-    "S&P 500 6,974 pts (+0.9 % in €) · Bitcoin €40,876 (−0.7 %) · Gold €3,382 per ounce (−1.4 %)",
-    "Chronicle: Crown Jewels 0.974 · S&P 500 0.972 (lump sum, in €, since Nov 17, 2026)"
-   ],
-   "sources": []
-  },
-  {
-   "date": "2026-12-15",
-   "published": "16.12., 06:46 Uhr",
-   "published_en": "Dec 16, 6:46 AM CET",
-   "move": false,
-   "headline": "Keine größeren Bewegungen",
-   "headline_en": "No major moves",
-   "lines": [
-    "S&P 500 6.893 Pkt. (−0,9 % in €) · Bitcoin 41.178 € (−2,8 %) · Gold 3.421 € je Unze (+1,5 %)",
-    "Chronik: Kronjuwelen 0,976 · S&P 500 0,962 (Einmalanlage, in €, seit 17.11.2026)"
-   ],
-   "lines_en": [
-    "S&P 500 6,893 pts (−0.9 % in €) · Bitcoin €41,178 (−2.8 %) · Gold €3,421 per ounce (+1.5 %)",
-    "Chronicle: Crown Jewels 0.976 · S&P 500 0.962 (lump sum, in €, since Nov 17, 2026)"
-   ],
-   "sources": []
-  },
-  {
-   "date": "2026-12-14",
-   "published": "15.12., 06:46 Uhr",
-   "published_en": "Dec 15, 6:46 AM CET",
-   "move": false,
-   "headline": "Keine größeren Bewegungen",
-   "headline_en": "No major moves",
-   "lines": [
-    "S&P 500 6.985 Pkt. (−1,3 % in €) · Bitcoin 42.376 € (−2,8 %) · Gold 3.421 € je Unze (−1,8 %)",
-    "Chronik: Kronjuwelen 0,987 · S&P 500 0,971 (Einmalanlage, in €, seit 17.11.2026)"
-   ],
-   "lines_en": [
-    "S&P 500 6,985 pts (−1.3 % in €) · Bitcoin €42,376 (−2.8 %) · Gold €3,421 per ounce (−1.8 %)",
-    "Chronicle: Crown Jewels 0.987 · S&P 500 0.971 (lump sum, in €, since Nov 17, 2026)"
-   ],
-   "sources": []
-  },
-  {
-   "date": "2026-12-14",
-   "published": "14.12., 06:44 Uhr",
-   "published_en": "Dec 14, 6:44 AM CET",
-   "move": false,
-   "headline": "Wochenende: Bitcoin −2,3 % auf 43.854 €, keine größere Bewegung",
-   "headline_en": "Weekend: Bitcoin −2.3 % to €43,854, no major move",
-   "lines": [
-    "Bitcoin 43.854 € (−2,3 % in 24 h, Stand 06:30 Uhr)"
-   ],
-   "lines_en": [
-    "Bitcoin €43,854 (−2.3 % in 24 h, as of 6:30 AM CET)"
-   ],
-   "sources": [
-    {
-     "title": "BTC-ECHO: Bitcoin-Kurs in Euro",
-     "url": "https://www.btc-echo.de/kurs/bitcoin/"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "published": "13.12., 07:15 Uhr",
-   "published_en": "Dec 13, 7:15 AM CET",
-   "move": false,
-   "headline": "Wochenende: Bitcoin +2,1 % auf 44.910 €, keine größere Bewegung",
-   "headline_en": "Weekend: Bitcoin +2.1 % to €44,910, no major move",
-   "lines": [
-    "Bitcoin 44.910 € (+2,1 % in 24 h, Stand 07:00 Uhr)"
-   ],
-   "lines_en": [
-    "Bitcoin €44,910 (+2.1 % in 24 h, as of 7:00 AM CET)"
-   ],
-   "sources": [
-    {
-     "title": "BTC-ECHO: Bitcoin-Kurs in Euro",
-     "url": "https://www.btc-echo.de/kurs/bitcoin"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "published": "12.12., 06:46 Uhr",
-   "published_en": "Dec 12, 6:46 AM CET",
-   "move": false,
-   "headline": "Keine größeren Bewegungen",
-   "headline_en": "No major moves",
-   "lines": [
-    "S&P 500 7.066 Pkt. (+1,5 % in €) · Bitcoin 43.611 € (+1,3 %) · Gold 3.479 € je Unze (+2,0 %)",
-    "Chronik: Kronjuwelen 1,004 · S&P 500 0,984 (Einmalanlage, in €, seit 17.11.2026)"
-   ],
-   "lines_en": [
-    "S&P 500 7,066 pts (+1.5 % in €) · Bitcoin €43,611 (+1.3 %) · Gold €3,479 per ounce (+2.0 %)",
-    "Chronicle: Crown Jewels 1.004 · S&P 500 0.984 (lump sum, in €, since Nov 17, 2026)"
-   ],
-   "sources": []
-  },
-  {
-   "date": "2026-12-10",
-   "published": "11.12., 06:47 Uhr",
-   "published_en": "Dec 11, 6:47 AM CET",
-   "move": true,
-   "headline": "Kursrutsch: S&P 500 −3,2 %, Bitcoin −7,3 %, Gold −4,4 % nach Inflationsdaten und Zinssorgen",
-   "headline_en": "Sell-off: S&P 500 −3.2 %, Bitcoin −7.3 %, Gold −4.4 % after inflation data and rate worries",
-   "lines": [
-    "S&P 500 7.047 Pkt. (−3,2 % in €) · Bitcoin 43.044 € (−7,3 %) · Gold 3.439 € je Unze (−4,4 %)",
-    "Chronik: Kronjuwelen 1,021 · S&P 500 1,002 (Einmalanlage, in €, seit 17.11.2026)",
-    "S&P 500 fällt um 3,2 % in € auf 7.047 Punkte, rund 95 % der Werte im Index gaben nach. Die US-Verbraucherpreise lagen im November 3,7 % über dem Vorjahr, etwa wie erwartet, aber weiter deutlich zu hoch. Dazu kommen die Zinserhöhung der US-Notenbank vom Vortag mit zwei weiteren angekündigten Schritten für 2027, steigende Anleiherenditen (zehnjährige US-Staatsanleihen zeitweise 4,99 %) und anhaltende Sorgen um hohe Bewertungen bei KI-Aktien.",
-    "Bitcoin fällt um 7,3 % auf 43.044 € und gibt einen Großteil des Vortagesgewinns wieder ab. Belastet haben die hohe Inflation, die Aussicht auf weitere Zinserhöhungen und der Ausverkauf an den Aktienmärkten.",
-    "Gold fällt um 4,4 % auf 3.439 € je Unze, der stärkste Tagesverlust seit Ende November. Die Aussicht auf weiter steigende Zinsen macht zinslose Anlagen wie Gold weniger attraktiv.",
-    "Moody's (Kronjuwelen) fällt um 4,7 % auf 437 €. Einen eigenen Anlass wie Zahlen oder eine Prognose gab es nicht; die Aktie fiel mit dem Gesamtmarkt und setzt ihre schwächere Phase fort (rund −7 % in einem Monat in US-Dollar)."
-   ],
-   "lines_en": [
-    "S&P 500 7,047 pts (−3.2 % in €) · Bitcoin €43,044 (−7.3 %) · Gold €3,439 per ounce (−4.4 %)",
-    "Chronicle: Crown Jewels 1.021 · S&P 500 1.002 (lump sum, in €, since Nov 17, 2026)",
-    "The S&P 500 falls 3.2 % in € to 7,047 points, with about 95 % of the index's stocks lower. US consumer prices in November were 3.7 % higher than a year earlier, roughly as expected but still well too high. Added to this were the US central bank's rate increase the day before, with two more signaled for 2027, rising bond yields (10-year US government bonds briefly at 4.99 %) and ongoing worries about high valuations of AI stocks.",
-    "Bitcoin falls 7.3 % to €43,044, giving back most of the previous day's gain. High inflation, the prospect of further rate increases and the stock market sell-off weighed on the price.",
-    "Gold falls 4.4 % to €3,439 per ounce, its biggest daily loss since late November. The prospect of further rising interest rates makes non-interest-bearing assets such as gold less attractive.",
-    "Moody's (Crown Jewels) falls 4.7 % to €437. There was no company-specific trigger such as results or a forecast; the stock fell with the broader market, extending a weaker stretch (about −7 % over a month in US dollars)."
-   ],
-   "sources": [
-    {
-     "title": "CP24 (AP): The S&P 500 tumbles, and the Dow drops in a near wipeout on Wall Street",
-     "url": "https://www.cp24.com/news/money/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/"
-    },
-    {
-     "title": "The Motley Fool: Crypto Market Today, Dec. 10",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/crypto-market-today-dec-10-bitcoin-falls-back-below-usd50-000-as-sticky-inflation-and-quantum-computing-fears-rattle-crypto/"
-    },
-    {
-     "title": "Kitco (Reuters): Gold falls as Fed signals higher-rate outlook",
-     "url": "https://www.kitco.com/news/off-the-wire/2026-12-10/gold-falls-fed-signals-higher-rate-outlook-cpi-data-focus"
-    },
-    {
-     "title": "GuruFocus: Moody's Corp (MCO) Stock Down 4.5%",
-     "url": "https://www.gurufocus.com/news/9251402/moodys-corp-mco-stock-down-45-now-undervalued-gf-score-94100"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "published": "10.12., 06:46 Uhr",
-   "published_en": "Dec 10, 6:46 AM CET",
-   "move": true,
-   "headline": "Bitcoin +6,7 % auf 46.419 €: Erleichterungen der US-Aufsicht für Kryptowährungen",
-   "headline_en": "Bitcoin +6.7 % to €46,419: US regulators ease rules for cryptocurrencies",
-   "lines": [
-    "S&P 500 7.258 Pkt. (+0,1 % in €) · Bitcoin 46.419 € (+6,7 %) · Gold 3.499 € je Unze (+2,4 %)",
-    "Chronik: Kronjuwelen 1,027 · S&P 500 1,001 (Einmalanlage, in €, seit 17.11.2026)",
-    "Bitcoin steigt um 6,7 % auf 46.419 €. Das US-Arbeitsministerium will Kryptowährungen in betrieblichen Altersvorsorgeplänen leichter zugänglich machen, und die US-Börsenaufsicht SEC schlägt lockerere Verwahrungsregeln für Broker vor. Beides stützte den Kurs, obwohl die US-Notenbank am selben Tag die Zinsen anhob.",
-    "S&P 500 schließt mit 7.258 Punkten fast unverändert (+0,1 % in €). Die US-Notenbank Fed erhöhte den Leitzins wie erwartet um 0,25 Prozentpunkte auf 4,00 bis 4,25 % und stellte für 2027 zwei weitere Erhöhungen in Aussicht. Gewinne bei Chipherstellern glichen Verluste anderswo aus.",
-    "Gold steigt um 2,4 % auf 3.499 € je Unze. Nach dem Zinsentscheid gaben die Renditen von US-Staatsanleihen und der Dollar nach, was Gold für Käufer außerhalb der USA günstiger macht."
-   ],
-   "lines_en": [
-    "S&P 500 7,258 pts (+0.1 % in €) · Bitcoin €46,419 (+6.7 %) · Gold €3,499 per ounce (+2.4 %)",
-    "Chronicle: Crown Jewels 1.027 · S&P 500 1.001 (lump sum, in €, since Nov 17, 2026)",
-    "Bitcoin rises 6.7 % to €46,419. The US Department of Labor wants to make cryptocurrencies easier to hold in workplace retirement plans, and the US Securities and Exchange Commission (SEC) proposed looser custody rules for brokers. Both supported the price even though the US central bank raised interest rates the same day.",
-    "The S&P 500 closes almost unchanged at 7,258 points (+0.1 % in €). The US Federal Reserve raised its key rate by 0.25 percentage points to 4.00 to 4.25 %, as expected, and signaled two more increases in 2027. Gains in chipmakers offset losses elsewhere.",
-    "Gold rises 2.4 % to €3,499 per ounce. After the rate decision, US government bond yields and the dollar eased, making gold cheaper for buyers outside the US."
-   ],
-   "sources": [
-    {
-     "title": "The Motley Fool: Crypto Market Today, Dec. 9",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/1-crypto-market-today-dec-9-bitcoin-climbs-past-usd50-000-as-fed-raises-rates-and-wall-street-gets-a-major-crypto-policy-boost/"
-    },
-    {
-     "title": "The Motley Fool: Stock Market Today, Dec. 9",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/"
-    },
-    {
-     "title": "The Rio Times: Gold Rises 1.9% and Silver Rebounds",
-     "url": "https://www.riotimesonline.com/gold-silver-precious-metals-wednesday-december-9-2026/"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "published": "09.12., 06:46 Uhr",
-   "published_en": "Dec 9, 6:46 AM CET",
-   "move": false,
-   "headline": "Keine größeren Bewegungen",
-   "headline_en": "No major moves",
-   "lines": [
-    "S&P 500 7.257 Pkt. (0,0 % in €) · Bitcoin 43.495 € (−0,7 %) · Gold 3.493 € je Unze (−1,0 %)",
-    "Chronik: Kronjuwelen 1,022 · S&P 500 1,001 (Einmalanlage, in €, seit 17.11.2026)"
-   ],
-   "lines_en": [
-    "S&P 500 7,257 pts (0.0 % in €) · Bitcoin €43,495 (−0.7 %) · Gold €3,493 per ounce (−1.0 %)",
-    "Chronicle: Crown Jewels 1.022 · S&P 500 1.001 (lump sum, in €, since Nov 17, 2026)"
-   ],
-   "sources": []
-  },
-  {
-   "date": "2026-12-07",
-   "published": "08.12., 06:45 Uhr",
-   "published_en": "Dec 8, 6:45 AM CET",
-   "move": false,
-   "headline": "Keine größeren Bewegungen",
-   "headline_en": "No major moves",
-   "lines": [
-    "S&P 500 7.223 Pkt. (−1,0 % in €) · Bitcoin 43.799 € (+4,2 %) · Gold 3.497 € je Unze (−0,2 %)",
-    "Chronik: Kronjuwelen 1,022 · S&P 500 1,001 (Einmalanlage, in €, seit 17.11.2026)"
-   ],
-   "lines_en": [
-    "S&P 500 7,223 pts (−1.0 % in €) · Bitcoin €43,799 (+4.2 %) · Gold €3,497 per ounce (−0.2 %)",
-    "Chronicle: Crown Jewels 1.022 · S&P 500 1.001 (lump sum, in €, since Nov 17, 2026)"
-   ],
-   "sources": []
-  },
-  {
-   "date": "2026-12-07",
-   "published": "07.12., 06:49 Uhr",
-   "published_en": "Dec 7, 6:49 AM CET",
-   "move": true,
-   "headline": "Wochenende: Bitcoin +8,1 % auf 43.946 €: Entwarnung von KI-Firmen zur Verschlüsselung",
-   "headline_en": "Weekend: Bitcoin +8.1 % to €43,946: AI companies ease encryption fears",
-   "lines": [
-    "Bitcoin 43.946 € (+8,1 % in 24 h, Stand 06:44 Uhr)",
-    "Bitcoin erholte sich nach dem tiefsten Stand seit Anfang 2024 am Samstag. Die KI-Firmen Anthropic und OpenAI erklärten, die zuletzt bekannt gewordenen Schwachstellen in Verschlüsselungsverfahren seien keine unmittelbare Gefahr für die Öffentlichkeit; das dämpfte die Sorgen um die Sicherheit von Bitcoin. Verstärkt wurde der Anstieg durch automatische Zwangskäufe bei Anlegern, die auf fallende Kurse gesetzt hatten. Am Mittwoch entscheidet die US-Notenbank über die Zinsen; erwartet wird eine Erhöhung."
-   ],
-   "lines_en": [
-    "Bitcoin €43,946 (+8.1 % in 24 h, as of 6:44 AM CET)",
-    "Bitcoin recovered after hitting its lowest level since early 2024 on Saturday. AI companies Anthropic and OpenAI said the recently reported weaknesses in encryption methods are not an immediate threat to the public, easing concerns about Bitcoin's security. The rise was amplified by automatic forced purchases among investors who had bet on falling prices. The US Federal Reserve announces its interest rate decision on Wednesday; a hike is expected."
-   ],
-   "sources": [
-    {
-     "title": "CoinMarketCap: BTC to EUR",
-     "url": "https://coinmarketcap.com/currencies/bitcoin/btc/eur/"
-    },
-    {
-     "title": "Bitcoin Magazine: Bitcoin price rebounds above $47,000 a day after flirting with $40,000",
-     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000"
-    },
-    {
-     "title": "The Motley Fool: Crypto market today, Dec. 6: Crypto rally as OpenAI and Anthropic calm crypto security fears",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/06/crypto-market-today-dec-6-crypto-rally-as-openai-and-anthropic-calm-crypto-security-fears/"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "published": "06.12., 06:49 Uhr",
-   "published_en": "Dec 6, 6:49 AM CET",
-   "move": false,
-   "headline": "Wochenende: Bitcoin ohne größere Bewegung",
-   "headline_en": "Weekend: No major Bitcoin move",
-   "lines": [
-    "Bitcoin 40.513 € (+2,2 % in 24 h, Stand 06:47 Uhr)"
-   ],
-   "lines_en": [
-    "Bitcoin €40,513 (+2.2 % in 24 h, as of 6:47 AM CET)"
-   ],
-   "sources": [
-    {
-     "title": "Google Finance: BTC to EUR",
-     "url": "https://www.google.com/finance?q=BTCEUR"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "published": "05.12., 06:46 Uhr",
-   "published_en": "Dec 5, 6:46 AM CET",
-   "move": true,
-   "headline": "Bitcoin −13,6 % auf 42.026 €: Sorgen um Verschlüsselung und Zwangsverkäufe",
-   "headline_en": "Bitcoin −13.6 % to €42,026: encryption worries and forced selling",
-   "lines": [
-    "S&P 500 7.297 Pkt. (−1,2 % in €) · Bitcoin 42.026 € (−13,6 %) · Gold 3.499 € je Unze (+1,5 %)",
-    "Chronik: Kronjuwelen 1,018 · S&P 500 1,022 (Einmalanlage, in €, seit 17.11.2026)",
-    "Bitcoin fiel um 13,6 % auf 42.026 € und lag zeitweise erstmals seit rund zwei Jahren unter 50.000 Dollar; vom Rekordhoch ist der Kurs rund 60 % entfernt. Weiter belasteten Sorgen, Fortschritte bei künstlicher Intelligenz könnten die Verschlüsselung von Bitcoin gefährden, nachdem die NSA zur Umstellung auf quantensichere Verfahren gedrängt hatte; ein solcher Angriff ist bisher nur theoretisch. Verstärkt wurde der Rückgang durch automatische Zwangsverkäufe bei Anlegern, die mit geliehenem Geld auf steigende Kurse gesetzt hatten.",
-    "Der S&P 500 schloss mit 7.297 Punkten 1,5 % tiefer (−1,2 % in €). Belastet haben ein Bericht, wonach OpenAI seine Umsatzziele deutlich verfehlt, ein Kurssturz der Nvidia-Aktie um 7,8 % sowie ein unerwartet schwacher US-Arbeitsmarktbericht: Im November gingen 6.000 Stellen verloren, erwartet war ein Plus von rund 90.000.",
-    "Gold stieg um 1,5 % auf 3.499 € je Unze. Nach anfänglichen Verlusten drehte der Preis ins Plus, weil die schwachen Arbeitsmarktdaten die Renditen von US-Staatsanleihen und den Dollar drückten."
-   ],
-   "lines_en": [
-    "S&P 500 7,297 pts (−1.2 % in €) · Bitcoin €42,026 (−13.6 %) · Gold €3,499 per ounce (+1.5 %)",
-    "Chronicle: Crown Jewels 1.018 · S&P 500 1.022 (lump sum, in €, since Nov 17, 2026)",
-    "Bitcoin fell 13.6 % to €42,026, dropping below 50,000 dollars for the first time in about two years; it is now roughly 60 % below its record high. Worries continued that advances in artificial intelligence could threaten Bitcoin's encryption, after the NSA urged a switch to quantum-safe methods; such an attack remains theoretical so far. The decline was amplified by automatic forced sales among investors who had bet on rising prices with borrowed money.",
-    "The S&P 500 closed 1.5 % lower at 7,297 points (−1.2 % in €). It was weighed down by a report that OpenAI is falling well short of its revenue targets, a 7.8 % drop in Nvidia shares and an unexpectedly weak US jobs report: 6,000 jobs were lost in November, against an expected gain of about 90,000.",
-    "Gold rose 1.5 % to €3,499 per ounce. After early losses the price turned higher as the weak jobs data pushed down US government bond yields and the dollar."
-   ],
-   "sources": [
-    {
-     "title": "CoinDesk: Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-     "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
-    },
-    {
-     "title": "Yahoo Finance: Stock market today, Friday, December 4",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
-    },
-    {
-     "title": "Kitco: Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals",
-     "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "published": "04.12., 06:44 Uhr",
-   "published_en": "Dec 4, 6:44 AM CET",
-   "move": true,
-   "headline": "Bitcoin −10,3 % auf 48.647 €: Warnung vor Risiken für die Verschlüsselung",
-   "headline_en": "Bitcoin −10.3 % to €48,647: warning about risks to encryption",
-   "lines": [
-    "S&P 500 7.406 Pkt. (+0,2 % in €) · Bitcoin 48.647 € (−10,3 %) · Gold 3.477 € je Unze (+2,3 %)",
-    "Chronik: Kronjuwelen 1,018 · S&P 500 1,022 (Einmalanlage, in €, seit 17.11.2026)",
-    "Bitcoin fiel um 10,3 % auf 48.647 € und erreichte zeitweise den tiefsten Stand seit August 2024. Auslöser war eine Anweisung des US-Geheimdienstes NSA, wegen neuer Erkenntnisse von KI-Firmen schneller auf Verschlüsselung umzustellen, die auch gegen künftige Quantencomputer sicher ist; große Technologiekonzerne unterstützten die Warnung. Das weckte Sorgen um die Sicherheit von Bitcoin, obwohl Bitcoin in den Mitteilungen nicht genannt wurde; zusätzlich belasteten ein starker Dollar und Spekulationen über eine Zinserhöhung der US-Notenbank.",
-    "Der S&P 500 schloss fast unverändert bei 7.406 Punkten (+0,2 % in €). Die Kurse schwankten, während der Chef von Nvidia vor dem US-Senat befragt wurde; Aktien von Sicherheitsfirmen wie Cloudflare stiegen kräftig, Krypto-Aktien fielen.",
-    "Gold stieg um 2,3 % auf 3.477 € je Unze und setzte die Erholung nach den Verlusten im November fort. Gestützt wurde der Preis durch wieder steigende Nachfrage von Anlegern, Spannungen nach einer gemeldeten Tanker-Explosion in der Straße von Hormus und gemischte Daten vom US-Arbeitsmarkt."
-   ],
-   "lines_en": [
-    "S&P 500 7,406 pts (+0.2 % in €) · Bitcoin €48,647 (−10.3 %) · Gold €3,477 per ounce (+2.3 %)",
-    "Chronicle: Crown Jewels 1.018 · S&P 500 1.022 (lump sum, in €, since Nov 17, 2026)",
-    "Bitcoin fell 10.3 % to €48,647, briefly reaching its lowest level since August 2024. The trigger was an instruction from the US National Security Agency to speed up the switch to encryption that is safe even against future quantum computers, after AI companies reported new findings; major technology companies backed the warning. This raised concerns about Bitcoin's security, although Bitcoin was not named in the statements; a strong dollar and speculation about a US Federal Reserve rate hike added pressure.",
-    "The S&P 500 closed almost unchanged at 7,406 points (+0.2 % in €). Prices swung as Nvidia's chief executive was questioned by the US Senate; shares of security firms such as Cloudflare rose sharply, while crypto stocks fell.",
-    "Gold rose 2.3 % to €3,477 per ounce, extending its recovery after November's losses. The price was supported by renewed investor demand, tensions after a reported tanker explosion in the Strait of Hormuz, and mixed US labor market data."
-   ],
-   "sources": [
-    {
-     "title": "Yahoo Finance: Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm",
-     "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html"
-    },
-    {
-     "title": "CoinDesk: Bitcoin below $57,000 as Fed rate hike talk returns",
-     "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
-    },
-    {
-     "title": "AP via Yahoo Finance: How major US stock indexes fared Thursday 12/3/2026",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html"
-    },
-    {
-     "title": "Kitco: Gold and silver rally as weak services hiring offsets resilient U.S. growth",
-     "url": "https://www.kitco.com/news/article/2026-12-03/gold-and-silver-rally-weak-services-hiring-offsets-resilient-us-growth"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "published": "03.12., 06:44 Uhr",
-   "published_en": "Dec 3, 6:44 AM CET",
-   "move": false,
-   "headline": "Keine größeren Bewegungen",
-   "headline_en": "No major moves",
-   "lines": [
-    "S&P 500 7.401 Pkt. (+0,2 % in €) · Bitcoin 54.206 € (−1,1 %) · Gold 3.389 € je Unze (+1,7 %)",
-    "Chronik: Kronjuwelen 1,005 · S&P 500 1,020 (Einmalanlage, in €, seit 17.11.2026)"
-   ],
-   "lines_en": [
-    "S&P 500 7,401 pts (+0.2 % in €) · Bitcoin €54,206 (−1.1 %) · Gold €3,389 per ounce (+1.7 %)",
-    "Chronicle: Crown Jewels 1.005 · S&P 500 1.020 (lump sum, in €, since Nov 17, 2026)"
-   ],
-   "sources": []
-  },
-  {
-   "date": "2026-12-01",
-   "published": "02.12., 06:48 Uhr",
-   "published_en": "Dec 2, 6:48 AM CET",
-   "move": false,
-   "headline": "Keine größeren Bewegungen",
-   "headline_en": "No major moves",
-   "lines": [
-    "S&P 500 7.404 Pkt. (+1,3 % in €) · Bitcoin 54.789 € (+0,6 %) · Gold 3.333 € je Unze (0,0 %)",
-    "Chronik: Kronjuwelen 1,012 · S&P 500 1,007 (Einmalanlage, in €, seit 17.11.2026)"
-   ],
-   "lines_en": [
-    "S&P 500 7,404 pts (+1.3 % in €) · Bitcoin €54,789 (+0.6 %) · Gold €3,333 per ounce (0.0 %)",
-    "Chronicle: Crown Jewels 1.012 · S&P 500 1.007 (lump sum, in €, since Nov 17, 2026)"
-   ],
-   "sources": []
-  },
-  {
-   "date": "2026-11-30",
-   "published": "01.12., 06:47 Uhr",
-   "published_en": "Dec 1, 6:47 AM CET",
-   "move": false,
-   "headline": "Keine größeren Bewegungen",
-   "headline_en": "No major moves",
-   "lines": [
-    "S&P 500 7.345 Pkt. (+1,0 % in €) · Bitcoin 54.459 € (−0,2 %) · Gold 3.353 € je Unze (−0,3 %)",
-    "Chronik: Kronjuwelen 1,018 · S&P 500 0,997 (Einmalanlage, in €, seit 17.11.2026)"
-   ],
-   "lines_en": [
-    "S&P 500 7,345 pts (+1.0 % in €) · Bitcoin €54,459 (−0.2 %) · Gold €3,353 per ounce (−0.3 %)",
-    "Chronicle: Crown Jewels 1.018 · S&P 500 0.997 (lump sum, in €, since Nov 17, 2026)"
-   ],
-   "sources": []
-  },
-  {
-   "date": "2026-11-30",
-   "published": "30.11., 06:44 Uhr",
-   "published_en": "Nov 30, 6:44 AM CET",
-   "move": false,
-   "headline": "Wochenende: Bitcoin ohne größere Bewegung",
-   "headline_en": "Weekend: No major Bitcoin move",
-   "lines": [
-    "Bitcoin 55.426 € (+2,0 % in 24 h, Stand 06:44 Uhr)"
-   ],
-   "lines_en": [
-    "Bitcoin €55,426 (+2.0 % in 24 h, as of 6:44 AM CET)"
-   ],
-   "sources": [
-    {
-     "title": "CoinMarketCap: BTC to EUR",
-     "url": "https://coinmarketcap.com/currencies/bitcoin/btc/eur/"
-    },
-    {
-     "title": "CoinGlass: Bitcoin Price in EUR",
-     "url": "https://www.coinglass.com/currencies/BTC/eur"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "published": "29.11., 06:47 Uhr",
-   "published_en": "Nov 29, 6:47 AM CET",
-   "move": false,
-   "headline": "Wochenende: Bitcoin ohne größere Bewegung",
-   "headline_en": "Weekend: No major Bitcoin move",
-   "lines": [
-    "Bitcoin 54.026 € (−3,8 % in 24 h, Stand 06:45 Uhr)"
-   ],
-   "lines_en": [
-    "Bitcoin €54,026 (−3.8 % in 24 h, as of 6:45 AM CET)"
-   ],
-   "sources": [
-    {
-     "title": "Kraken: BTC to EUR",
-     "url": "https://www.kraken.com/convert/btc/eur"
-    },
-    {
-     "title": "CoinMarketCap: BTC to EUR",
-     "url": "https://coinmarketcap.com/currencies/bitcoin/btc/eur/"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "published": "28.11., 06:58 Uhr",
-   "published_en": "Nov 28, 6:58 AM CET",
-   "move": false,
-   "headline": "Keine größeren Bewegungen",
-   "headline_en": "No major moves",
-   "lines": [
-    "S&P 500 7.297 Pkt. (+1,5 % in €) · Bitcoin 54.556 € (−1,0 %) · Gold 3.317 € je Unze (+2,0 %)",
-    "Chronik: Kronjuwelen 1,010 · S&P 500 0,982 (Einmalanlage, in €, seit 17.11.2026)",
-    "Hinweis: Wegen des Thanksgiving-Feiertags am Donnerstag beziehen sich die Veränderungen bei Aktien auf Mittwoch bis Freitag; am Freitag wurde in den USA nur verkürzt gehandelt."
-   ],
-   "lines_en": [
-    "S&P 500 7,297 pts (+1.5 % in €) · Bitcoin €54,556 (−1.0 %) · Gold €3,317 per ounce (+2.0 %)",
-    "Chronicle: Crown Jewels 1.010 · S&P 500 0.982 (lump sum, in €, since Nov 17, 2026)",
-    "Note: Because of the Thanksgiving holiday on Thursday, stock changes cover Wednesday to Friday; US trading ended early on Friday."
-   ],
-   "sources": [
-    {
-     "title": "NYSE: Holidays & Trading Hours",
-     "url": "https://www.nyse.com/trade/hours-calendars"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "published": "27.11., 06:47 Uhr",
-   "published_en": "Nov 27, 6:47 AM CET",
-   "move": false,
-   "headline": "Keine größeren Bewegungen",
-   "headline_en": "No major moves",
-   "lines": [
-    "S&P 500 7.183 Pkt. (−0,8 % in €) · Bitcoin 55.084 € (+0,6 %) · Gold 3.226 € je Unze (+0,1 %)",
-    "Chronik: Kronjuwelen 1,010 · S&P 500 0,982 (Einmalanlage, in €, seit 17.11.2026)",
-    "Hinweis: Am Donnerstag, 26.11., blieb die US-Börse wegen Thanksgiving geschlossen, daher gibt es keine neueren Aktienkurse. Heute, am 27.11., wird nur verkürzt bis 19:00 Uhr (deutscher Zeit) gehandelt."
-   ],
-   "lines_en": [
-    "S&P 500 7,183 pts (−0.8 % in €) · Bitcoin €55,084 (+0.6 %) · Gold €3,226 per ounce (+0.1 %)",
-    "Chronicle: Crown Jewels 1.010 · S&P 500 0.982 (lump sum, in €, since Nov 17, 2026)",
-    "Note: US stock markets were closed on Thursday, Nov 26, for Thanksgiving, so there are no newer stock prices. Today, Nov 27, trading ends early at 1:00 PM New York time (7:00 PM CET)."
-   ],
-   "sources": [
-    {
-     "title": "NYSE: Holidays & Trading Hours",
-     "url": "https://www.nyse.com/trade/hours-calendars"
-    }
-   ]
-  }
- ]
+  ]
 }
