@@ -1,12 +1,12 @@
 {
  "start": "2026-11-20",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "rows": [
   {
    "name": "Halten",
-   "fwd": -0.1809,
+   "fwd": -0.1407,
    "w_now": 1.0,
-   "cagr": 0.389,
+   "cagr": 0.395,
    "mdd": 0.827,
    "sharpe": 0.83,
    "switches": 0.0
@@ -33,7 +33,7 @@
    "name": "Linie 200",
    "fwd": 0.0,
    "w_now": 0.0,
-   "cagr": 0.371,
+   "cagr": 0.37,
    "mdd": 0.672,
    "sharpe": 0.85,
    "switches": 6.9
@@ -51,7 +51,7 @@
    "name": "Mix",
    "fwd": 0.0,
    "w_now": 0.0,
-   "cagr": 0.457,
+   "cagr": 0.456,
    "mdd": 0.652,
    "sharpe": 1.01,
    "switches": 7.9

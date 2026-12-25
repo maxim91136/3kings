@@ -1,5 +1,5 @@
 {
- "bis": "2026-12-23",
+ "bis": "2026-12-24",
  "monate": {
   "2026-11": {
    "sp500_punkte": {
@@ -69,52 +69,52 @@
   },
   "2026-12": {
    "sp500_punkte": {
-    "datum": "2026-12-23",
-    "ende": 7378.44,
-    "monat": 0.0046,
-    "jahr": 0.0779,
+    "datum": "2026-12-24",
+    "ende": 7430.93,
+    "monat": 0.0117,
+    "jahr": 0.0855,
     "tief": 6893.46,
-    "hoch": 7405.98,
-    "abstand_hoch": 0.0563,
+    "hoch": 7430.93,
+    "abstand_hoch": 0.0496,
     "hoch_am": "2026-10-06",
     "jahr_tief": 6343.72,
     "jahr_hoch": 7818.93,
     "jahr_rueckgang": 0.1184
    },
    "sp500_euro": {
-    "datum": "2026-12-23",
-    "ende": 6893.81,
-    "monat": 0.0262,
-    "jahr": 0.183,
+    "datum": "2026-12-24",
+    "ende": 6961.06,
+    "monat": 0.0362,
+    "jahr": 0.1945,
     "tief": 6416.7,
-    "hoch": 6893.81,
-    "abstand_hoch": 0.0146,
+    "hoch": 6961.06,
+    "abstand_hoch": 0.005,
     "hoch_am": "2026-10-12",
     "jahr_tief": 5521.33,
     "jahr_hoch": 6995.73,
     "jahr_rueckgang": 0.0995
    },
    "bitcoin_euro": {
-    "datum": "2026-12-23",
-    "ende": 43915.58,
-    "monat": -0.1936,
-    "jahr": -0.4104,
+    "datum": "2026-12-24",
+    "ende": 46071.52,
+    "monat": -0.154,
+    "jahr": -0.3815,
     "tief": 40875.77,
     "hoch": 54788.7,
-    "abstand_hoch": 0.5877,
+    "abstand_hoch": 0.5674,
     "hoch_am": "2025-10-06",
     "jahr_tief": 40875.77,
     "jahr_hoch": 83273.35,
     "jahr_rueckgang": 0.5091
    },
    "gold_euro_je_unze": {
-    "datum": "2026-12-23",
-    "ende": 3380.92,
-    "monat": 0.0083,
-    "jahr": -0.0851,
+    "datum": "2026-12-24",
+    "ende": 3416.11,
+    "monat": 0.0188,
+    "jahr": -0.0756,
     "tief": 3333.36,
     "hoch": 3499.44,
-    "abstand_hoch": 0.2515,
+    "abstand_hoch": 0.2437,
     "hoch_am": "2026-03-02",
     "jahr_tief": 3204.56,
     "jahr_hoch": 4517.05,
@@ -122,14 +122,14 @@
    },
    "kronjuwelen_gleich_gewichtet": {
     "werte": 9,
-    "monat": 0.0122,
+    "monat": 0.0259,
     "bester": {
      "symbol": "V",
-     "monat": 0.0501
+     "monat": 0.0687
     },
     "schwaechster": {
      "symbol": "MSFT",
-     "monat": -0.0351
+     "monat": -0.0191
     }
    }
   }
