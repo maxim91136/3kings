@@ -40,12 +40,12 @@
    "since": null,
    "light": "gelb",
    "text": "CNN, 0 = extreme Angst, 100 = extreme Gier.",
-   "note": "Stand 25.12.2026",
+   "note": "Stand 26.12.2026",
    "higher": null,
    "name_en": "Fear & Greed (stocks)",
    "text_en": "CNN, 0 = extreme fear, 100 = extreme greed.",
    "value_en": "54 · neutral",
-   "note_en": "As of Dec 25, 2026",
+   "note_en": "As of Dec 26, 2026",
    "higher_en": null
   },
   {
@@ -56,12 +56,12 @@
    "since": null,
    "light": "gruen",
    "text": "alternative.me, 0 = extreme Angst, 100 = extreme Gier.",
-   "note": "Stand 25.12.2026",
+   "note": "Stand 26.12.2026",
    "higher": null,
    "name_en": "Fear & Greed (crypto)",
    "text_en": "alternative.me, 0 = extreme fear, 100 = extreme greed.",
    "value_en": "15 · extreme fear",
-   "note_en": "As of Dec 25, 2026",
+   "note_en": "As of Dec 26, 2026",
    "higher_en": null
   },
   {
