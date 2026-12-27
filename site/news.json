@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "date": "2026-12-27",
+   "published": "27.12., 06:46 Uhr",
+   "published_en": "Dec 27, 6:46 AM CET",
+   "move": false,
+   "headline": "Wochenende: Bitcoin ohne größere Bewegung",
+   "headline_en": "Weekend: Bitcoin without major move",
+   "lines": [
+    "Bitcoin 45.905 € (+0,6 % in 24 h, Stand 06:39 Uhr)"
+   ],
+   "lines_en": [
+    "Bitcoin €45,905 (+0.6 % in 24 h, as of 6:39 AM CET)"
+   ],
+   "sources": [
+    {
+     "title": "CoinMarketCap",
+     "url": "https://coinmarketcap.com/currencies/bitcoin/btc/eur/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "published": "26.12., 07:05 Uhr",
    "published_en": "Dec 26, 7:05 AM CET",
