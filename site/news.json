@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "date": "2026-12-28",
+   "published": "28.12., 06:49 Uhr",
+   "published_en": "Dec 28, 6:49 AM CET",
+   "move": false,
+   "headline": "Wochenende: Bitcoin ohne größere Bewegung",
+   "headline_en": "Weekend: Bitcoin without major move",
+   "lines": [
+    "Bitcoin 45.195 € (−1,6 % in 24 h, Stand 06:39 Uhr)"
+   ],
+   "lines_en": [
+    "Bitcoin €45,195 (−1.6 % in 24 h, as of 6:39 AM CET)"
+   ],
+   "sources": [
+    {
+     "title": "BTC-ECHO",
+     "url": "https://www.btc-echo.de/bitcoin-kurs/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "published": "27.12., 06:46 Uhr",
    "published_en": "Dec 27, 6:46 AM CET",
