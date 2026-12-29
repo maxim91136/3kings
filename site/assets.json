@@ -1,1 +1,34 @@
-{"assets": [{"key": "SPY", "chg1d": 0.0105, "chg1y": 0.1979, "dd_ath": 0.0022, "date": "2026-12-24", "price": 7430.93, "unit": "pts", "price_date": "2026-12-24"}, {"key": "BTC", "chg1d": -0.0007, "chg1y": -0.382, "dd_ath": 0.5676, "date": "2026-12-27", "price": 46050, "unit": "eur", "price_date": "2026-12-27", "live": "Kraken"}, {"key": "GLD", "chg1d": 0.006, "chg1y": -0.1082, "dd_ath": 0.2527, "date": "2026-12-24", "price": 3416.0, "unit": "eur_oz", "price_date": "2026-12-24"}]}
+{
+ "assets": [
+  {
+   "key": "SPY",
+   "chg1d": -0.0044,
+   "chg1y": 0.1917,
+   "dd_ath": 0.0066,
+   "date": "2026-12-28",
+   "price": 7418.97,
+   "unit": "pts",
+   "price_date": "2026-12-28"
+  },
+  {
+   "key": "BTC",
+   "chg1d": -0.0065,
+   "chg1y": -0.3821,
+   "dd_ath": 0.5703,
+   "date": "2026-12-28",
+   "price": 45770.0,
+   "unit": "eur",
+   "price_date": "2026-12-28"
+  },
+  {
+   "key": "GLD",
+   "chg1d": -0.0124,
+   "chg1y": -0.1303,
+   "dd_ath": 0.2619,
+   "date": "2026-12-28",
+   "price": 3368.0,
+   "unit": "eur_oz",
+   "price_date": "2026-12-28"
+  }
+ ]
+}
