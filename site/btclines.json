@@ -1,14 +1,14 @@
 {
  "start": "2026-11-20",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "rows": [
   {
    "name": "Halten",
-   "fwd": -0.1609,
+   "fwd": -0.1235,
    "w_now": 1.0,
-   "cagr": 0.392,
+   "cagr": 0.398,
    "mdd": 0.827,
-   "sharpe": 0.83,
+   "sharpe": 0.84,
    "switches": 0.0
   },
   {
@@ -45,7 +45,7 @@
    "cagr": 0.345,
    "mdd": 0.829,
    "sharpe": 0.81,
-   "switches": 4.4
+   "switches": 4.3
   },
   {
    "name": "Mix",
