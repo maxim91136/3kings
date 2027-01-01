@@ -1,14 +1,14 @@
 {
  "start": "2026-11-20",
  "currency": "EUR",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "thresh": -0.2,
  "n_raten": 2,
  "bought_warten": null,
- "dd_ath": -0.0123,
+ "dd_ath": -0.0177,
  "values": {
-  "sofort": 1.0916,
-  "raten": 1.0085,
+  "sofort": 1.0856,
+  "raten": 1.0076,
   "warten": 1.0
  },
  "rows": [
@@ -200,6 +200,13 @@
    "raten": 1.0085,
    "warten": 1.0,
    "dd": -0.0123
+  },
+  {
+   "date": "2026-12-31",
+   "sofort": 1.0856,
+   "raten": 1.0076,
+   "warten": 1.0,
+   "dd": -0.0177
   }
  ]
 }
