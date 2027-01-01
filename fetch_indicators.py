@@ -2,7 +2,7 @@
 Quellen: CBOE (VIX ab 1990), US-Finanzministerium (Zinsen 3 M, 2 J, 10 J), DBnomics (BEA-Wirtschaftsleistung, Fed-Z.1-Boersenwert -> Buffett),
 T10Y2Y (Zinskurve 10J-2J); DTB3 (Geldmarkt 3 Monate, taeglich); TB3MS (monatlich ab 1934, fuer Langzeittests).
 multpl.com: Shiller-KGV (CAPE) monatlich ab 1871. Ausgabe: data/ind_<NAME>.csv (date,value)."""
-import csv, json, os, re, sys, urllib.request
+import csv, json, os, re, sys, urllib.error, urllib.request
 import netz
 from datetime import datetime, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -98,7 +98,13 @@ def treasury():
     for y in (date.today().year - 1, date.today().year):
         url = (f"https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/{y}/all"
                f"?type=daily_treasury_yield_curve&field_tdr_date_value={y}&page&_format=csv")
-        rows = list(csv.reader(get(url, 30).splitlines()))
+        try:
+            rows = list(csv.reader(get(url, 30).splitlines()))
+        except urllib.error.HTTPError as e:
+            # Bis zum ersten Handelstag gibt es die Datei des neuen Jahres noch nicht (404).
+            if e.code == 404 and out:
+                continue
+            raise
         h = rows[0]; i3, i2, i10 = h.index("3 Mo"), h.index("2 Yr"), h.index("10 Yr")
         for r in rows[1:]:
             try:
