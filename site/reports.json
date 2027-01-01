@@ -1,6 +1,170 @@
 {
  "items": [
   {
+   "type": "year",
+   "period": "2026",
+   "title": "2026",
+   "title_en": "2026",
+   "published": "01.01.2027",
+   "lines": [
+    "# Assets",
+    "S&P 500: Jahr +17,7 % in € (in Punkten +6,1 %, Jahresende 7.265,61 Pkt. bzw. 6.856 €) · Jahreshoch 6.996 € (7.818,93 Pkt.), Jahrestief 5.521 € (6.343,72 Pkt.) · größter Rückgang im Jahr 10,0 % in € (in Punkten 11,8 %)",
+    "Bitcoin: Jahr −37,5 % · Jahresende 46.537 € · Jahreshoch 83.273 €, Jahrestief 40.876 € · größter Rückgang im Jahr 50,9 %",
+    "Gold: Jahr −8,2 % · Jahresende 3.394 € je Unze · Jahreshoch 4.517 €, Jahrestief 3.205 € · größter Rückgang im Jahr 29,1 %",
+    "(Hoch und Tief jeweils auf Basis der Schlusskurse.)",
+    "# Power-Law-Check Bitcoin",
+    "Monatsschlüsse 2026 unter der Untergrenze: Juni, November, Dezember (3 von 12 Monaten; zuletzt 2. Monat in Folge).",
+    "Dezember: Monatsschluss 49.316 $ gegen Untergrenze 70.294 $ (Mittellinie 167.366 $). Nur Fakten nach der Regel, keine Prognose.",
+    "# Kronjuwelen",
+    "Einmalanlage seit dem Start am 17.11.2026 (Stand 31.12.2026): 1,025 gegen S&P 500 1,028 (in €). Sparplan, Wert je eingezahltem Euro: 1,034 gegen 1,019. Der Zeitraum ist kurz; ein Urteil folgt erst zu den festgelegten Prüfterminen.",
+    "Änderungen 2026: Start am 17.11.2026; Neustart nach Dauerläufer-Regeln am 20.11.2026: Apple neu aufgenommen, keiner ausgeschieden, keiner verwarnt (seither 9 Werte). Keine Saisonprüfung im Jahr 2026, keine weitere Änderung.",
+    "# Chroniken",
+    "Kronjuwelen Einmalanlage (seit 17.11.2026, Stand 31.12.): 1,025 gegen S&P 500 1,028",
+    "Kronjuwelen Sparplan (Stand 31.12., Wert je eingezahltem Euro): 1,034 gegen S&P-Sparplan 1,019",
+    "Taktikmodell 3 Könige (seit 16.11.2026, Stand 31.12.): 0,995 gegen Halten 0,928 · derzeit 49 % S&P 500, 51 % Bargeld · 18 Handelstage bis Saisonende",
+    "Sparplan S&P 500 (Stand 31.12., Wert je eingezahltem Euro): nach Regel 1,023 · immer sofort 1,018",
+    "Einmalanlage S&P 500 (seit 20.11.2026, Stand 31.12., Wert je Euro): sofort 1,086 · in 12 Raten 1,008 · Warten auf −20 %: 1,000, noch nicht gekauft (Abstand zum Hoch −1,8 %)",
+    "# Wichtigste Ereignisse 2026",
+    "28.02.: Angriffe auf den Iran; Sorgen vor Stagflation durch steigende Energiekosten. S&P 500 erreicht sein Jahrestief Ende März, danach Erholung von rund 20 % bis in den Juni.",
+    "Herbst: KI-Ausverkauf nach den Hochs im Oktober; der S&P 500 fällt bis Mitte Dezember um rund 12 % (in Punkten) vom Oktoberhoch.",
+    "September und 09.12.: Die US-Notenbank erhöht den Leitzins, erstmals seit 2023; im Dezember auf 4,00–4,25 % (Abstimmung 12:0).",
+    "Bitcoin verliert im Jahr rund 38 % in € (fast die Hälfte in US-Dollar); im Dezember Jahrestief nach Sorgen um Verschlüsselungsverfahren.",
+    "# Anstehende Prüftermine",
+    "Kronjuwelen: jedes Saisonende (erste Saisonprüfung Ende Januar 2027), Endbewertung am 17.11.2031.",
+    "Taktikmodell 3 Könige: Saisonende in 18 Handelstagen, Bewertung ca. November 2027.",
+    "Sparplan S&P 500: Jahresprüfung im November 2027. Einmalanlage S&P 500: Bewertung am 20.11.2027.",
+    "Testergebnis unverändert: Warten war in keinem Test klar überlegen. Rückblick, keine Anlageberatung."
+   ],
+   "lines_en": [
+    "# Assets",
+    "S&P 500: year +17.7 % in € (in points +6.1 %, year-end 7,265.61 pts or €6,856) · year high €6,996 (7,818.93 pts), year low €5,521 (6,343.72 pts) · largest drawdown in the year 10.0 % in € (in points 11.8 %)",
+    "Bitcoin: year −37.5 % · year-end €46,537 · year high €83,273, year low €40,876 · largest drawdown in the year 50.9 %",
+    "Gold: year −8.2 % · year-end €3,394 per ounce · year high €4,517, year low €3,205 · largest drawdown in the year 29.1 %",
+    "(High and low based on closing prices.)",
+    "# Bitcoin power law check",
+    "Monthly closes in 2026 below the floor: June, November, December (3 of 12 months; latest: month 2 in a row).",
+    "December: monthly close $49,316 vs floor $70,294 (midline $167,366). Facts under the rule only, no forecast.",
+    "# Crown Jewels",
+    "Lump sum since the start on Nov 17, 2026 (as of Dec 31, 2026): 1.025 vs S&P 500 1.028 (in €). Savings plan, value per euro paid in: 1.034 vs 1.019. The period is short; a verdict follows only at the fixed review dates.",
+    "Changes in 2026: start on Nov 17, 2026; restart under long-runner rules on Nov 20, 2026: Apple added, none removed, none warned (9 stocks since). No season review in 2026, no further change.",
+    "# Chronicles",
+    "Crown Jewels lump sum (since Nov 17, 2026, as of Dec 31): 1.025 vs S&P 500 1.028",
+    "Crown Jewels savings plan (as of Dec 31, value per euro paid in): 1.034 vs S&P savings plan 1.019",
+    "Tactical model 3 Kings (since Nov 16, 2026, as of Dec 31): 0.995 vs hold 0.928 · currently 49 % S&P 500, 51 % cash · 18 trading days to season end",
+    "Savings plan S&P 500 (as of Dec 31, value per euro paid in): by rule 1.023 · always immediately 1.018",
+    "Lump sum S&P 500 (since Nov 20, 2026, as of Dec 31, value per euro): immediately 1.086 · in 12 instalments 1.008 · wait for −20 %: 1.000, not yet bought (distance to high −1.8 %)",
+    "# Key events 2026",
+    "Feb 28: Strikes on Iran; stagflation worries as energy costs rise. The S&P 500 reaches its year low at the end of March, then recovers by about 20 % into June.",
+    "Autumn: AI sell-off after the October highs; the S&P 500 falls about 12 % (in points) from the October high by mid-December.",
+    "September and Dec 9: US Federal Reserve raises the policy rate, its first increases since 2023; in December to 4.00–4.25 % (vote 12–0).",
+    "Bitcoin loses about 38 % in € over the year (almost half in US dollars); year low in December after concern over encryption methods.",
+    "# Upcoming review dates",
+    "Crown Jewels: every season end (first season review end of January 2027), final assessment on Nov 17, 2031.",
+    "Tactical model 3 Kings: season end in 18 trading days, assessment around November 2027.",
+    "Savings plan S&P 500: annual review in November 2027. Lump sum S&P 500: assessment on Nov 20, 2027.",
+    "Test result unchanged: waiting was not clearly better in any test. A look back, not investment advice."
+   ],
+   "sources": [
+    {
+     "title": "Federal Reserve: FOMC statement, December 9, 2026",
+     "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+     "title": "Crypto Briefing: Bitcoin lost nearly half its value in 2026",
+     "url": "https://cryptobriefing.com/bitcoin-loses-nearly-half-value-2026/"
+    },
+    {
+     "title": "ITV/AP: The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
+     "url": "https://www.itv.com/news/2026-12-10/the-sp-500-sinks-29-and-the-dow-drops-1500-in-a-wipeout-on-wall-street-as-inflation-stays-high"
+    },
+    {
+     "title": "Babypips: S&P 500 2026 Year-End Market Review",
+     "url": "https://www.babypips.com/analysis/sp-500-2026-year-end-review"
+    }
+   ]
+  },
+  {
+   "type": "month",
+   "period": "2026-12",
+   "title": "Dezember 2026",
+   "title_en": "December 2026",
+   "published": "01.01.2027",
+   "lines": [
+    "# Assets",
+    "S&P 500: 7.265,61 Pkt. bzw. 6.856 € · Monat +2,1 % (in Punkten −1,1 %) · seit Jahresbeginn +17,7 % (in Punkten +6,1 %) · Spanne 6.417–6.961 € (6.893–7.431 Pkt.) · 2,0 % unter dem Hoch vom 12.10.2026 (in Punkten 7,1 % unter 7.818,93 vom 06.10.2026)",
+    "Bitcoin: 46.537 € · Monat −14,5 % · seit Jahresbeginn −37,5 % · Spanne 40.876–54.789 € · 56,3 % unter dem Hoch vom 06.10.2025",
+    "Gold: 3.394 € je Unze · Monat +1,2 % · seit Jahresbeginn −8,2 % · Spanne 3.324–3.499 € · 24,9 % unter dem Hoch vom 02.03.2026",
+    "# Power-Law-Check Bitcoin",
+    "Monatsschluss 49.316 $ – UNTER der Untergrenze von 70.294 $ (0,29 × Mittellinie 167.366 $). Untergrenze gebrochen, 2. Monat in Folge.",
+    "Monatsschlüsse unter der Untergrenze seit 2015: Juni 2026, November 2026, Dezember 2026.",
+    "# Kronjuwelen",
+    "9 Werte · Monat +1,2 % gleich gewichtet gegen S&P 500 +2,1 % (in €)",
+    "Bester Wert Ferrari +4,7 %, schwächster Wert Microsoft −3,2 % (in €)",
+    "Keine Saisonprüfung im Dezember (erste Saisonprüfung Ende Januar 2027). Keine Änderung: neu aufgenommen keiner, ausgeschieden keiner, verwarnt keiner.",
+    "# Chroniken",
+    "Kronjuwelen Einmalanlage (seit 17.11.2026, Stand 31.12.): 1,025 gegen S&P 500 1,028",
+    "Kronjuwelen Sparplan (Stand 31.12., Wert je eingezahltem Euro): 1,034 gegen S&P-Sparplan 1,019",
+    "Taktikmodell 3 Könige (seit 16.11.2026, Stand 31.12.): 0,995 gegen Halten 0,928 · derzeit 49 % S&P 500, 51 % Bargeld · 18 Handelstage bis Saisonende",
+    "Sparplan S&P 500 (Stand 31.12., Wert je eingezahltem Euro): nach Regel 1,023 · immer sofort 1,018",
+    "Einmalanlage S&P 500 (seit 20.11.2026, Stand 31.12., Wert je Euro): sofort 1,086 · in 12 Raten 1,008 · Warten auf −20 %: 1,000, noch nicht gekauft (Abstand zum Hoch −1,8 %)",
+    "# Marktlage",
+    "Shiller-KGV 36,4 (Stand 20.11.2026, seither nicht aktualisiert; 01.11.: 39,8)",
+    "VIX 17,7 (Ende November 21,9)",
+    "Fear & Greed Aktien 41, Angst (Ende November 30) · Krypto 19, extreme Angst (Ende November 19)",
+    "Zinskurve 10J–2J +0,23 % (Stand 30.12.; Ende November +0,19 %)",
+    "# Wichtigste Ereignisse",
+    "03./04.12.: Bitcoin fällt um 10,3 % bzw. 13,6 % (in €) und liegt zeitweise erstmals seit rund zwei Jahren unter 50.000 $; Auslöser sind Sorgen um die Sicherheit von Verschlüsselungsverfahren.",
+    "09.12.: US-Notenbank erhöht den Leitzins um 0,25 Prozentpunkte auf 4,00–4,25 % (Abstimmung 12:0).",
+    "10.12.: S&P 500 −3,2 % in € (−2,9 % in US-Dollar) nach Inflationsdaten und Sorgen um KI-Ausgaben; rund 95 % der Werte im Index geben nach.",
+    "17.12.: S&P 500 +4,2 % in € (+3,2 % in US-Dollar), Technologie- und Chipwerte erholen sich.",
+    "Testergebnis unverändert: Warten war in keinem Test klar überlegen. Rückblick, keine Anlageberatung."
+   ],
+   "lines_en": [
+    "# Assets",
+    "S&P 500: 7,265.61 pts or €6,856 · month +2.1 % (in points −1.1 %) · year to date +17.7 % (in points +6.1 %) · range €6,417–6,961 (6,893–7,431 pts) · 2.0 % below the high of Oct 12, 2026 (in points 7.1 % below 7,818.93 of Oct 6, 2026)",
+    "Bitcoin: €46,537 · month −14.5 % · year to date −37.5 % · range €40,876–54,789 · 56.3 % below the high of Oct 6, 2025",
+    "Gold: €3,394 per ounce · month +1.2 % · year to date −8.2 % · range €3,324–3,499 · 24.9 % below the high of Mar 2, 2026",
+    "# Bitcoin power law check",
+    "Monthly close $49,316 – BELOW the floor of $70,294 (0.29 × midline $167,366). Floor broken, month 2 in a row.",
+    "Monthly closes below the floor since 2015: June 2026, November 2026, December 2026.",
+    "# Crown Jewels",
+    "9 stocks · month +1.2 % equal-weighted vs S&P 500 +2.1 % (in €)",
+    "Best Ferrari +4.7 %, weakest Microsoft −3.2 % (in €)",
+    "No season review in December (first season review end of January 2027). No change: added none, removed none, warned none.",
+    "# Chronicles",
+    "Crown Jewels lump sum (since Nov 17, 2026, as of Dec 31): 1.025 vs S&P 500 1.028",
+    "Crown Jewels savings plan (as of Dec 31, value per euro paid in): 1.034 vs S&P savings plan 1.019",
+    "Tactical model 3 Kings (since Nov 16, 2026, as of Dec 31): 0.995 vs hold 0.928 · currently 49 % S&P 500, 51 % cash · 18 trading days to season end",
+    "Savings plan S&P 500 (as of Dec 31, value per euro paid in): by rule 1.023 · always immediately 1.018",
+    "Lump sum S&P 500 (since Nov 20, 2026, as of Dec 31, value per euro): immediately 1.086 · in 12 instalments 1.008 · wait for −20 %: 1.000, not yet bought (distance to high −1.8 %)",
+    "# Market conditions",
+    "Shiller P/E 36.4 (as of Nov 20, 2026, not updated since; Nov 1: 39.8)",
+    "VIX 17.7 (end of November 21.9)",
+    "Fear & Greed stocks 41, fear (end of November 30) · crypto 19, extreme fear (end of November 19)",
+    "Yield curve 10y–2y +0.23 % (as of Dec 30; end of November +0.19 %)",
+    "# Key events",
+    "Dec 3–4: Bitcoin falls 10.3 % and 13.6 % (in €) and briefly trades below $50,000 for the first time in about two years; trigger is concern over the security of encryption methods.",
+    "Dec 9: US Federal Reserve raises the policy rate by 0.25 percentage points to 4.00–4.25 % (vote 12–0).",
+    "Dec 10: S&P 500 −3.2 % in € (−2.9 % in US dollars) after inflation data and concern over AI spending; about 95 % of index members fall.",
+    "Dec 17: S&P 500 +4.2 % in € (+3.2 % in US dollars), technology and chip stocks recover.",
+    "Test result unchanged: waiting was not clearly better in any test. A look back, not investment advice."
+   ],
+   "sources": [
+    {
+     "title": "Federal Reserve: FOMC statement, December 9, 2026",
+     "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+     "title": "Crypto Briefing: Bitcoin lost nearly half its value in 2026",
+     "url": "https://cryptobriefing.com/bitcoin-loses-nearly-half-value-2026/"
+    },
+    {
+     "title": "ITV/AP: The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
+     "url": "https://www.itv.com/news/2026-12-10/the-sp-500-sinks-29-and-the-dow-drops-1500-in-a-wipeout-on-wall-street-as-inflation-stays-high"
+    }
+   ]
+  },
+  {
    "type": "month",
    "period": "2026-11",
    "title": "November 2026",
