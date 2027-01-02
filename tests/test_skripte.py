@@ -50,10 +50,12 @@ OFFLINE = {
     "totalreturn.py", "valuation.py", "watch.py", "watchdog.py", "zeitmaschine.py",
 }
 # Dateien, die von der Uhrzeit oder von Live-Quellen abhängen.
-# calendar.json, thesen.json, news.json und archive/news-2026-11.json rechnen mit date.today() (Kalender, 30-Tage-Grenze des News-Archivs):
+# calendar.json, thesen.json, news.json und das News-Archiv rechnen mit date.today() (Kalender, 30-Tage-Grenze des News-Archivs):
 # der eingecheckte Stand ist der des letzten Datenlaufs, ein Test an einem anderen Tag liefert zwangsläufig andere Werte.
-VOLATIL = {"site/calendar.json", "site/thesen.json", "site/news.json", "site/archive/news-2026-11.json", "site/fragen.json", "site/heartbeat.json", "site/macro.json", "site/watch.json",
+VOLATIL = {"site/calendar.json", "site/thesen.json", "site/news.json", "site/fragen.json", "site/heartbeat.json", "site/macro.json", "site/watch.json",
            "data/elite_neustart.json", "data/elite_retro.json"}
+# Am Monatswechsel wandert ein neuer Monat ins Archiv: Monatsdateien und Verzeichnis hängen damit auch am Datum.
+VOLATIL |= {"site/archive/index.json"} | {p.relative_to(ROOT).as_posix() for p in (ROOT / "site/archive").glob("news-*.json")}
 
 # Folgen aus den Rohkursen: Zahlen weichen mit künstlichen Kursen ab, der Aufbau nicht.
 AUS_KURSEN = {"data/barometer.csv", "data/monat.json", "data/sparplan.json", "data/state.json", "site/assets.json", "site/barometer_hist.json",
